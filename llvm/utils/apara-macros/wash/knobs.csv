@@ -1,0 +1,853 @@
+file,line,var,flag,type,default,class_guess,desc
+../clang/lib/CodeGen/BackendUtil.cpp,103,ClSanitizeOnOptimizerEarlyEP,sanitizer-early-opt-ep,bool,false,F?,Insert sanitizers on OptimizerEarlyEP.
+../clang/lib/CodeGen/BackendUtil.cpp,110,ClRelinkBuiltinBitcodePostop,relink-builtin-bitcode-postop,bool,false,F?,Re-link builtin bitcodes after optimization.
+../clang/lib/CodeGen/CGExpr.cpp,57,ClSanitizeDebugDeoptimization,ubsan-unique-traps,bool,false,F?,Deoptimize traps for UBSAN so there is 1 trap per check
+../clang/lib/CodeGen/CodeGenPGO.cpp,26,EnableValueProfiling,enable-value-profiling,bool,false,F?,Enable value profiling
+lib/Analysis/AliasAnalysis.cpp,66,DisableBasicAA,disable-basic-aa,bool,false,F?,
+lib/Analysis/AliasAnalysis.cpp,71,EnableAATrace,aa-trace,bool,false,F?,
+lib/Analysis/AliasSetTracker.cpp,38,SaturationThreshold,alias-set-saturation-threshold,unsigned,250,F?,The maximum total number of memory locations alias sets may contain before degradation
+lib/Analysis/AssumptionCache.cpp,40,VerifyAssumptionCache,verify-assumption-cache,bool,false,F?,Enable verification of assumption cache
+lib/Analysis/BasicAliasAnalysis.cpp,68,EnableRecPhiAnalysis,basic-aa-recphi,bool,true,F?,
+lib/Analysis/BasicAliasAnalysis.cpp,71,EnableSeparateStorageAnalysis,basic-aa-separate-storage,bool,true,F?,
+lib/Analysis/BlockFrequencyInfo.cpp,56,ViewHotFreqPercent,view-hot-freq-percent,unsigned,10,F?,An integer in percent used to specify the hot blocks/edges to be displayed in red: a block or edge whose frequency is no less than the max frequency of the func
+lib/Analysis/BlockFrequencyInfo.cpp,81,PrintBFI,print-bfi,bool,false,F?,Print the block frequency info.
+lib/Analysis/BlockFrequencyInfoImpl.cpp,44,CheckBFIUnknownBlockQueries,check-bfi-unknown-block-queries,bool,false,F?,Check if block frequency is queried for an unknown block for debugging missed BFI updates
+lib/Analysis/BlockFrequencyInfoImpl.cpp,54,IterativeBFIMaxIterationsPerBlock,iterative-bfi-max-iterations-per-block,unsigned,1000,C?,Iterative inference: maximum number of update iterations per block
+lib/Analysis/BlockFrequencyInfoImpl.cpp,59,IterativeBFIPrecision,iterative-bfi-precision,double,1e-12,F?,Iterative inference: delta convergence precision; smaller values typically lead to better results at the cost of worsen runtime
+lib/Analysis/BranchProbabilityInfo.cpp,54,PrintBranchProb,print-bpi,bool,false,F?,Print the branch probability info.
+lib/Analysis/CFG.cpp,24,DefaultMaxBBsToExplore,dom-tree-reachability-max-bbs-to-explore,unsigned,32,F?,Max number of BBs to explore for reachability analysis
+lib/Analysis/CFGPrinter.cpp,37,HideUnreachablePaths,cfg-hide-unreachable-paths,bool,false,F?,
+lib/Analysis/CFGPrinter.cpp,40,HideDeoptimizePaths,cfg-hide-deoptimize-paths,bool,false,F?,
+lib/Analysis/CFGPrinter.cpp,43,HideColdPaths,cfg-hide-cold-paths,double,0.0,F?,Hide blocks with relative frequency below the given value
+lib/Analysis/CFGPrinter.cpp,47,ShowHeatColors,cfg-heat-colors,bool,true,F?,Show heat colors in CFG
+lib/Analysis/CFGPrinter.cpp,51,UseRawEdgeWeight,cfg-raw-weights,bool,false,F?,Use raw weights for labels. Use percentages as default.
+lib/Analysis/CFGPrinter.cpp,56,ShowEdgeWeight,cfg-weights,bool,false,F?,Show edges labeled with weights
+lib/Analysis/CallGraphSCCPass.cpp,47,MaxDevirtIterations,max-devirt-iterations,unsigned,4,F?,
+lib/Analysis/CallPrinter.cpp,37,ShowHeatColors,callgraph-heat-colors,bool,false,F?,Show heat colors in call-graph
+lib/Analysis/CallPrinter.cpp,41,ShowEdgeWeight,callgraph-show-weights,bool,false,F?,Show edges labeled with weights
+lib/Analysis/CallPrinter.cpp,45,CallMultiGraph,callgraph-multigraph,bool,false,F?,Show call-multigraph (do not remove parallel edges)
+lib/Analysis/CaptureTracking.cpp,46,DefaultMaxUsesToExplore,capture-tracking-max-uses-to-explore,unsigned,100,C?,Maximal number of uses to explore.
+lib/Analysis/CostModel.cpp,31,CostKind,cost-kind,TargetTransformInfo::TargetCostKind,TargetTransformInfo::TCK_RecipThroughput,F?,Target cost kind
+lib/Analysis/CostModel.cpp,43,TypeBasedIntrinsicCost,type-based-intrinsic-cost,bool,false,F?,Calculate intrinsics cost based only on argument types
+lib/Analysis/DDG.cpp,19,SimplifyDDG,ddg-simplify,bool,true,F?,Simplify DDG by merging nodes that have less interesting edges.
+lib/Analysis/DDG.cpp,24,CreatePiBlocks,ddg-pi-blocks,bool,true,F?,Create pi-block nodes.
+lib/Analysis/DependenceAnalysis.cpp,108,Delinearize,da-delinearize,bool,true,F?,Try to delinearize array references.
+lib/Analysis/DependenceAnalysis.cpp,119,MIVMaxLevelThreshold,da-miv-max-level-threshold,unsigned,7,C?,Maximum depth allowed for the recursive algorithm used to explore MIV direction vectors.
+lib/Analysis/FunctionPropertiesAnalysis.cpp,29,EnableDetailedFunctionProperties,enable-detailed-function-properties,bool,false,F?,Whether or not to compute detailed function properties.
+lib/Analysis/FunctionPropertiesAnalysis.cpp,33,BigBasicBlockInstructionThreshold,big-basic-block-instruction-threshold,unsigned,500,F?,The minimum number of instructions a basic block should contain before being considered big.
+lib/Analysis/FunctionPropertiesAnalysis.cpp,38,MediumBasicBlockInstructionThreshold,medium-basic-block-instruction-threshold,unsigned,15,F?,The minimum number of instructions a basic block should contain before being considered medium-sized.
+lib/Analysis/FunctionPropertiesAnalysis.cpp,44,CallWithManyArgumentsThreshold,call-with-many-arguments-threshold,unsigned,4,F?,The minimum number of arguments a function call must have before it is considered having many arguments.
+lib/Analysis/GlobalsModRef.cpp,54,EnableUnsafeGlobalsModRefAliasResults,enable-unsafe-globalsmodref-alias-results,bool,false,F?,
+lib/Analysis/IRSimilarityIdentifier.cpp,28,DisableBranches,no-ir-sim-branch-matching,bool,false,F?,"disable similarity matching, and outlining, across branches for debugging purposes."
+lib/Analysis/IRSimilarityIdentifier.cpp,34,DisableIndirectCalls,no-ir-sim-indirect-calls,bool,false,F?,disable outlining indirect calls.
+lib/Analysis/IRSimilarityIdentifier.cpp,39,MatchCallsByName,ir-sim-calls-by-name,bool,false,F?,only allow matching call instructions if the name and type signature match.
+lib/Analysis/IRSimilarityIdentifier.cpp,44,DisableIntrinsics,no-ir-sim-intrinsics,bool,false,F?,Don't match or outline intrinsics
+lib/Analysis/ImportedFunctionsInliningStatistics.cpp,27,InlinerFunctionImportStats,inliner-function-import-stats,InlinerFunctionImportStatsOpts,InlinerFunctionImportStatsOpts::No,F?,Enable inliner stats for imported functions
+lib/Analysis/IndirectCallPromotionAnalysis.cpp,28,ICPRemainingPercentThreshold,icp-remaining-percent-threshold,unsigned,30,F?,The percentage threshold against remaining unpromoted indirect call count for the promotion
+lib/Analysis/IndirectCallPromotionAnalysis.cpp,35,ICPTotalPercentThreshold,icp-total-percent-threshold,unsigned,5,F?,The percentage threshold against total count for the promotion
+lib/Analysis/IndirectCallPromotionAnalysis.cpp,43,MaxNumPromotions,icp-max-prom,unsigned,3,F?,Max number of promotions for a single indirect call callsite
+lib/Analysis/InlineAdvisor.cpp,42,InlineRemarkAttribute,inline-remark-attribute,bool,false,F?,Enable adding inline-remark attribute to callsites processed by inliner but decided to be not inlined
+lib/Analysis/InlineAdvisor.cpp,49,EnableInlineDeferral,inline-deferral,bool,false,F?,Enable deferred inlining
+lib/Analysis/InlineAdvisor.cpp,55,InlineDeferralScale,inline-deferral-scale,int,2,C?,Scale to limit the cost of inline deferral
+lib/Analysis/InlineAdvisor.cpp,60,AnnotateInlinePhase,annotate-inline-phase,bool,false,F?,"If true, annotate inline advisor remarks with LTO and pass information."
+lib/Analysis/InlineCost.cpp,56,DefaultThreshold,inlinedefault-threshold,int,225,F?,Default amount of inlining to perform
+lib/Analysis/InlineCost.cpp,65,IgnoreTTIInlineCompatible,ignore-tti-inline-compatible,bool,false,F?,Ignore TTI attributes compatibility check between callee/caller during inline cost calculation
+lib/Analysis/InlineCost.cpp,70,PrintInstructionComments,print-instruction-comments,bool,false,F?,Prints comments for instruction based on inline cost analysis
+lib/Analysis/InlineCost.cpp,74,InlineThreshold,inline-threshold,int,225,F?,Control the amount of inlining to perform (default = 225)
+lib/Analysis/InlineCost.cpp,78,HintThreshold,inlinehint-threshold,int,325,F?,Threshold for inlining functions with inline hint
+lib/Analysis/InlineCost.cpp,82,ColdCallSiteThreshold,inline-cold-callsite-threshold,int,45,F?,Threshold for inlining cold callsites
+lib/Analysis/InlineCost.cpp,87,InlineEnableCostBenefitAnalysis,inline-enable-cost-benefit-analysis,bool,false,F?,Enable the cost-benefit analysis for the inliner
+lib/Analysis/InlineCost.cpp,94,InlineSavingsMultiplier,inline-savings-multiplier,int,8,F?,Multiplier to multiply cycle savings by during inlining
+lib/Analysis/InlineCost.cpp,101,InlineSavingsProfitableMultiplier,inline-savings-profitable-multiplier,int,4,F?,A multiplier on top of cycle savings to decide whether the savings won't justify the cost
+lib/Analysis/InlineCost.cpp,106,InlineSizeAllowance,inline-size-allowance,int,100,F?,The maximum size of a callee that get's inlined without sufficient cycle savings
+lib/Analysis/InlineCost.cpp,114,ColdThreshold,inlinecold-threshold,int,45,F?,Threshold for inlining functions with cold attribute
+lib/Analysis/InlineCost.cpp,118,HotCallSiteThreshold,hot-callsite-threshold,int,3000,F?,Threshold for hot callsites 
+lib/Analysis/InlineCost.cpp,122,LocallyHotCallSiteThreshold,locally-hot-callsite-threshold,int,525,F?,Threshold for locally hot callsites 
+lib/Analysis/InlineCost.cpp,126,ColdCallSiteRelFreq,cold-callsite-rel-freq,int,2,F?,"Maximum block frequency, expressed as a percentage of caller's entry frequency, for a callsite to be cold in the absence of profile information."
+lib/Analysis/InlineCost.cpp,132,HotCallSiteRelFreq,hot-callsite-rel-freq,uint64_t,60,F?,"Minimum block frequency, expressed as a multiple of caller's entry frequency, for a callsite to be hot in the absence of profile information."
+lib/Analysis/InlineCost.cpp,138,InstrCost,inline-instr-cost,int,5,F?,Cost of a single instruction when inlining
+lib/Analysis/InlineCost.cpp,142,MemAccessCost,inline-memaccess-cost,int,0,F?,Cost of load/store instruction when inlining
+lib/Analysis/InlineCost.cpp,146,CallPenalty,inline-call-penalty,int,25,F?,Call penalty that is applied per callsite when inlining
+lib/Analysis/InlineCost.cpp,150,StackSizeThreshold,inline-max-stacksize,size_t,std::numeric_limits<size_t>::max(),C?,Do not inline functions with a stack size that exceeds the specified limit
+lib/Analysis/InlineCost.cpp,156,RecurStackSizeThreshold,recursive-inline-max-stacksize,size_t,InlineConstants::TotalAllocaSizeRecursiveCaller,C?,Do not inline recursive functions with a stack size that exceeds the specified limit
+lib/Analysis/InlineCost.cpp,167,InlineCallerSupersetNoBuiltin,inline-caller-superset-nobuiltin,bool,true,F?,Allow inlining when caller has a superset of callee's nobuiltin attributes.
+lib/Analysis/InlineCost.cpp,172,DisableGEPConstOperand,disable-gep-const-evaluation,bool,false,F?,Disables evaluation of GetElementPtr with constant operands
+lib/Analysis/InlineOrder.cpp,27,UseInlinePriority,inline-priority-mode,InlinePriorityMode,InlinePriorityMode::Size,F?,Choose the priority mode to use in module inline
+lib/Analysis/InlineOrder.cpp,38,ModuleInlinerTopPriorityThreshold,module-inliner-top-priority-threshold,int,0,F?,The cost threshold for call sites that get inlined without the cost-benefit analysis
+lib/Analysis/InstructionPrecedenceTracking.cpp,32,ExpensiveAsserts,ipt-expensive-asserts,bool,false,F?,Perform expensive assert validation on every query to Instruction Precedence Tracking
+lib/Analysis/InteractiveModelRunner.cpp,21,DebugReply,interactive-model-runner-echo-reply,bool,false,F?,The InteractiveModelRunner will echo back to stderr the data received from the host (for debugging purposes).
+lib/Analysis/LoopAccessAnalysis.cpp,86,RuntimeMemoryCheckThreshold,runtime-memory-check-threshold,"unsigned, true",8,F?,When performing memory disambiguation checks at runtime do not generate more than this number of comparisons (default = 8).
+lib/Analysis/LoopAccessAnalysis.cpp,94,MemoryCheckMergeThreshold,memory-check-merge-threshold,unsigned,100,F?,Maximum number of comparisons done when trying to merge runtime memory checks. (default = 100)
+lib/Analysis/LoopAccessAnalysis.cpp,104,MaxDependences,max-dependences,unsigned,100,F?,Maximum number of dependences collected by loop-access analysis (default = 100)
+lib/Analysis/LoopAccessAnalysis.cpp,121,EnableMemAccessVersioning,enable-mem-access-versioning,bool,true,F?,Enable symbolic stride memory access versioning
+lib/Analysis/LoopAccessAnalysis.cpp,127,EnableForwardingConflictDetection,store-to-load-forwarding-conflict-detection,bool,true,F?,Enable conflict detection in loop-access analysis
+lib/Analysis/LoopAccessAnalysis.cpp,132,MaxForkedSCEVDepth,max-forked-scev-depth,unsigned,5,C?,Maximum recursion depth when finding forked SCEVs (default = 5)
+lib/Analysis/LoopAccessAnalysis.cpp,137,SpeculateUnitStride,laa-speculate-unit-stride,bool,true,F?,Speculate that non-constant strides are unit in LAA
+lib/Analysis/LoopAccessAnalysis.cpp,142,HoistRuntimeChecks,hoist-runtime-checks,"bool, true",true,F?,Hoist inner loop runtime memory checks to outer loop if possible
+lib/Analysis/LoopCacheAnalysis.cpp,45,DefaultTripCount,default-trip-count,unsigned,100,F?,Use this to specify the default trip count of a loop
+lib/Analysis/LoopCacheAnalysis.cpp,52,TemporalReuseThreshold,temporal-reuse-threshold,unsigned,2,F?,Use this to specify the max. distance between array elements accessed in a loop so that the elements are classified to have temporal reuse
+lib/Analysis/MLInlineAdvisor.cpp,82,SizeIncreaseThreshold,ml-advisor-size-increase-threshold,float,2.0,F?,Maximum factor by which expected native size may increase before blocking any further inlining.
+lib/Analysis/MLInlineAdvisor.cpp,88,KeepFPICache,ml-advisor-keep-fpi-cache,bool,false,F?,For test - keep the ML Inline advisor's FunctionPropertiesInfo cache
+lib/Analysis/MemoryBuiltins.cpp,54,ObjectSizeOffsetVisitorMaxVisitInstructions,object-size-offset-visitor-max-visit-instructions,unsigned,100,C?,Maximum number of instructions for ObjectSizeOffsetVisitor to look at
+lib/Analysis/MemoryDependenceAnalysis.cpp,73,BlockScanLimit,memdep-block-scan-limit,unsigned,100,C?,The number of instructions to scan in a block in memory dependency analysis (default = 100)
+lib/Analysis/MemoryDependenceAnalysis.cpp,78,BlockNumberLimit,memdep-block-number-limit,unsigned,200,C?,The number of blocks to scan during memory dependency analysis (default = 200)
+lib/Analysis/MemoryProfileInfo.cpp,23,MemProfLifetimeAccessDensityColdThreshold,memprof-lifetime-access-density-cold-threshold,float,0.05,F?,The threshold the lifetime access density (accesses per byte per lifetime sec) must be under to consider an allocation cold
+lib/Analysis/MemoryProfileInfo.cpp,31,MemProfAveLifetimeColdThreshold,memprof-ave-lifetime-cold-threshold,unsigned,200,F?,The average lifetime (s) for an allocation to be considered cold
+lib/Analysis/MemoryProfileInfo.cpp,38,MemProfMinAveLifetimeAccessDensityHotThreshold,memprof-min-ave-lifetime-access-density-hot-threshold,unsigned,1000,F?,The minimum TotalLifetimeAccessDensity / AllocCount for an allocation to be considered hot
+lib/Analysis/MemorySSA.cpp,74,MaxCheckLimit,memssa-check-limit,unsigned,100,C?,The maximum number of stores/phis MemorySSAwill consider trying to walk past (default = 100)
+lib/Analysis/ObjCARCAnalysisUtils.cpp,24,EnableARCOptimizations,enable-objc-arc-opts,"bool, true",true,F?,enable/disable all ARC Optimizations
+lib/Analysis/PHITransAddr.cpp,24,EnableAddPhiTranslation,gvn-add-phi-translation,bool,false,F?,Enable phi-translation of add instructions
+lib/Analysis/ProfileSummaryInfo.cpp,26,PartialProfile,partial-profile,bool,false,F?,Specify the current profile is used as a partial profile.
+lib/Analysis/ProfileSummaryInfo.cpp,30,ScalePartialSampleProfileWorkingSetSize,scale-partial-sample-profile-working-set-size,bool,true,F?,"If true, scale the working set size of the partial sample profile by the partial profile ratio to reflect the size of the program being compiled."
+lib/Analysis/ProfileSummaryInfo.cpp,37,PartialSampleProfileWorkingSetSizeScaleFactor,partial-sample-profile-working-set-size-scale-factor,double,0.008,F?,The scale factor used to scale the working set size of the partial sample profile along with the partial profile ratio. This includes the factor of the profile 
+lib/Analysis/RegionPrinter.cpp,26,onlySimpleRegions,only-simple-regions,bool,false,F?,Show only simple regions in the graphviz viewer
+lib/Analysis/ScalarEvolution.cpp,152,MaxBruteForceIterations,scalar-evolution-max-iterations,unsigned,100,C?,Maximum number of iterations SCEV will symbolically execute a constant derived loop
+lib/Analysis/ScalarEvolution.cpp,166,VerifyIR,scev-verify-ir,bool,false,F?,Verify IR correctness when making sensitive SCEV queries (slow)
+lib/Analysis/ScalarEvolution.cpp,171,MulOpsInlineThreshold,scev-mulops-inline-threshold,unsigned,32,F?,Threshold for inlining multiplication operands into a SCEV
+lib/Analysis/ScalarEvolution.cpp,176,AddOpsInlineThreshold,scev-addops-inline-threshold,unsigned,500,F?,Threshold for inlining addition operands into a SCEV
+lib/Analysis/ScalarEvolution.cpp,181,MaxSCEVCompareDepth,scalar-evolution-max-scev-compare-depth,unsigned,32,C?,Maximum depth of recursive SCEV complexity comparisons
+lib/Analysis/ScalarEvolution.cpp,186,MaxSCEVOperationsImplicationDepth,scalar-evolution-max-scev-operations-implication-depth,unsigned,2,C?,Maximum depth of recursive SCEV operations implication analysis
+lib/Analysis/ScalarEvolution.cpp,191,MaxValueCompareDepth,scalar-evolution-max-value-compare-depth,unsigned,2,C?,Maximum depth of recursive value complexity comparisons
+lib/Analysis/ScalarEvolution.cpp,196,MaxArithDepth,scalar-evolution-max-arith-depth,unsigned,32,C?,Maximum depth of recursive arithmetics
+lib/Analysis/ScalarEvolution.cpp,201,MaxConstantEvolvingDepth,scalar-evolution-max-constant-evolving-depth,unsigned,32,C?,Maximum depth of recursive constant evolving
+lib/Analysis/ScalarEvolution.cpp,205,MaxCastDepth,scalar-evolution-max-cast-depth,unsigned,8,C?,Maximum depth of recursive SExt/ZExt/Trunc
+lib/Analysis/ScalarEvolution.cpp,210,MaxAddRecSize,scalar-evolution-max-add-rec-size,unsigned,8,F?,Max coefficients in AddRec during evolving
+lib/Analysis/ScalarEvolution.cpp,215,HugeExprThreshold,scalar-evolution-huge-expr-threshold,unsigned,4096,F?,Size of the expression which is considered huge
+lib/Analysis/ScalarEvolution.cpp,220,RangeIterThreshold,scev-range-iter-threshold,unsigned,32,F?,Threshold for switching to iteratively computing SCEV ranges
+lib/Analysis/ScalarEvolution.cpp,225,ClassifyExpressions,scalar-evolution-classify-expressions,bool,true,F?,"When printing analysis, include information on every instruction"
+lib/Analysis/ScalarEvolution.cpp,230,UseExpensiveRangeSharpening,scalar-evolution-use-expensive-range-sharpening,bool,false,C?,Use more powerful methods of sharpening expression ranges. May be costly in terms of compile time
+lib/Analysis/ScalarEvolution.cpp,236,MaxPhiSCCAnalysisSize,scalar-evolution-max-scc-analysis-depth,unsigned,8,C?,Maximum amount of nodes to process while searching SCEVUnknown Phi strongly connected components
+lib/Analysis/ScalarEvolution.cpp,242,EnableFiniteLoopControl,scalar-evolution-finite-loop,bool,true,F?,Handle <= and >= in finite loops
+lib/Analysis/ScalarEvolution.cpp,247,UseContextForNoWrapFlagInference,scalar-evolution-use-context-for-no-wrap-flag-strenghening,bool,true,F?,Infer nuw/nsw flags using context where suitable
+lib/Analysis/ScopedNoAliasAA.cpp,51,EnableScopedNoAlias,enable-scoped-noalias,bool,true,F?,
+lib/Analysis/StackSafetyAnalysis.cpp,62,StackSafetyMaxIterations,stack-safety-max-iterations,int,20,C?,
+lib/Analysis/StackSafetyAnalysis.cpp,65,StackSafetyPrint,stack-safety-print,bool,false,F?,
+lib/Analysis/StackSafetyAnalysis.cpp,68,StackSafetyRun,stack-safety-run,bool,false,F?,
+lib/Analysis/TargetLibraryInfo.cpp,22,ClVectorLibrary,vector-library,TargetLibraryInfoImpl::VectorLibrary,TargetLibraryInfoImpl::NoLibrary,F?,Vector functions library
+lib/Analysis/TargetTransformInfo.cpp,31,EnableReduxCost,costmodel-reduxcost,bool,false,F?,Recognize reduction patterns.
+lib/Analysis/TargetTransformInfo.cpp,35,CacheLineSize,cache-line-size,unsigned,0,F?,Use this to override the target cache line size when specified by the user.
+lib/Analysis/TargetTransformInfo.cpp,40,MinPageSize,min-page-size,unsigned,0,F?,Use this to override the target's minimum page size.
+lib/Analysis/TargetTransformInfo.cpp,44,PredictableBranchThreshold,predictable-branch-threshold,unsigned,99,F?,Use this to override the target's predictable branch threshold (%).
+lib/Analysis/TypeBasedAliasAnalysis.cpp,130,EnableTBAA,enable-tbaa,bool,true,F?,
+lib/Analysis/ValueTracking.cpp,87,DomConditionsMaxUses,dom-conditions-max-uses,unsigned,20,C?,
+lib/Analysis/VectorUtils.cpp,36,MaxInterleaveGroupFactor,max-interleave-group-factor,unsigned,8,F?,Maximum factor for an interleaved access group (default = 8)
+lib/CodeGen/AssignmentTrackingAnalysis.cpp,49,MaxNumBlocks,debug-ata-max-blocks,unsigned,10000,C?,Maximum num basic blocks before debug info dropped
+lib/CodeGen/AssignmentTrackingAnalysis.cpp,55,EnableMemLocFragFill,mem-loc-frag-fill,bool,true,F?,
+lib/CodeGen/AssignmentTrackingAnalysis.cpp,58,PrintResults,print-debug-ata,bool,false,F?,
+lib/CodeGen/BasicBlockSections.cpp,94,BBSectionsDetectSourceDrift,bbsections-detect-source-drift,bool,true,F?,This checks if there is a fdo instr. profile hash mismatch for this function
+lib/CodeGen/BranchFolding.cpp,73,FlagEnableTailMerge,enable-tail-merge,cl::boolOrDefault,cl::BOU_UNSET,F?,
+lib/CodeGen/BranchFolding.cpp,77,TailMergeThreshold,tail-merge-threshold,unsigned,150,F?,Max number of predecessors to consider tail merging
+lib/CodeGen/BranchFolding.cpp,84,TailMergeSize,tail-merge-size,unsigned,3,F?,Min number of instructions to consider tail merging
+lib/CodeGen/CFIInstrInserter.cpp,31,VerifyCFI,verify-cfiinstrs,bool,false,F?,Verify Call Frame Information instructions
+lib/CodeGen/CodeGenPrepare.cpp,136,DisableBranchOpts,disable-cgp-branch-opts,bool,false,F?,Disable branch optimizations in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,140,DisableGCOpts,disable-cgp-gc-opts,bool,false,F?,Disable GC optimizations in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,144,DisableSelectToBranch,disable-cgp-select2branch,bool,false,F?,Disable select to branch conversion.
+lib/CodeGen/CodeGenPrepare.cpp,149,AddrSinkUsingGEPs,addr-sink-using-gep,bool,true,F?,Address sinking in CGP using GEPs.
+lib/CodeGen/CodeGenPrepare.cpp,153,EnableAndCmpSinking,enable-andcmp-sinking,bool,true,F?,Enable sinkinig and/cmp into branches.
+lib/CodeGen/CodeGenPrepare.cpp,157,DisableStoreExtract,disable-cgp-store-extract,bool,false,F?,Disable store(extract) optimizations in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,161,StressStoreExtract,stress-cgp-store-extract,bool,false,F?,Stress test store(extract) optimizations in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,165,DisableExtLdPromotion,disable-cgp-ext-ld-promotion,bool,false,F?,Disable ext(promotable(ld)) -> promoted(ext(ld)) optimization in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,170,StressExtLdPromotion,stress-cgp-ext-ld-promotion,bool,false,F?,Stress test ext(promotable(ld)) -> promoted(ext(ld)) optimization in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,175,DisablePreheaderProtect,disable-preheader-prot,bool,false,F?,Disable protection against removing loop preheaders
+lib/CodeGen/CodeGenPrepare.cpp,179,ProfileGuidedSectionPrefix,profile-guided-section-prefix,bool,true,F?,Use profile info to add section prefix for hot/cold functions
+lib/CodeGen/CodeGenPrepare.cpp,193,BBSectionsGuidedSectionPrefix,bbsections-guided-section-prefix,bool,true,F?,Use the basic-block-sections profile to determine the text section prefix for hot functions. Functions with basic-block-sections profile will be placed in `.tex
+lib/CodeGen/CodeGenPrepare.cpp,202,FreqRatioToSkipMerge,cgp-freq-ratio-to-skip-merge,uint64_t,2,F?,Skip merging empty blocks if (frequency of empty block) / (frequency of destination block) is greater than this ratio
+lib/CodeGen/CodeGenPrepare.cpp,207,ForceSplitStore,force-split-store,bool,false,F?,Force store splitting no matter what the target query says.
+lib/CodeGen/CodeGenPrepare.cpp,211,EnableTypePromotionMerge,cgp-type-promotion-merge,bool,true,F?,Enable merging of redundant sexts when one is dominating the other.
+lib/CodeGen/CodeGenPrepare.cpp,217,DisableComplexAddrModes,disable-complex-addr-modes,bool,false,F?,Disables combining addressing modes with different parts in optimizeMemoryInst.
+lib/CodeGen/CodeGenPrepare.cpp,222,AddrSinkNewPhis,addr-sink-new-phis,bool,false,F?,Allow creation of Phis in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,226,AddrSinkNewSelects,addr-sink-new-select,bool,true,F?,Allow creation of selects in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,230,AddrSinkCombineBaseReg,addr-sink-combine-base-reg,bool,true,F?,Allow combining of BaseReg field in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,234,AddrSinkCombineBaseGV,addr-sink-combine-base-gv,bool,true,F?,Allow combining of BaseGV field in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,238,AddrSinkCombineBaseOffs,addr-sink-combine-base-offs,bool,true,F?,Allow combining of BaseOffs field in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,242,AddrSinkCombineScaledReg,addr-sink-combine-scaled-reg,bool,true,F?,Allow combining of ScaledReg field in Address sinking.
+lib/CodeGen/CodeGenPrepare.cpp,246,EnableGEPOffsetSplit,cgp-split-large-offset-gep,bool,true,F?,Enable splitting large offset of GEP.
+lib/CodeGen/CodeGenPrepare.cpp,251,EnableICMP_EQToICMP_ST,cgp-icmp-eq2icmp-st,bool,false,F?,Enable ICMP_EQ to ICMP_S(L|G)T conversion.
+lib/CodeGen/CodeGenPrepare.cpp,255,VerifyBFIUpdates,cgp-verify-bfi-updates,bool,false,F?,Enable BFI update verification for CodeGenPrepare.
+lib/CodeGen/CodeGenPrepare.cpp,260,OptimizePhiTypes,cgp-optimize-phi-types,bool,true,F?,Enable converting phi types in CodeGenPrepare
+lib/CodeGen/CodeGenPrepare.cpp,264,HugeFuncThresholdInCGPP,cgpp-huge-func,unsigned,10000,F?,Least BB number of huge function.
+lib/CodeGen/CodeGenPrepare.cpp,268,MaxAddressUsersToScan,cgp-max-address-users-to-scan,unsigned,100,C?,Max number of address users to look at
+lib/CodeGen/CodeGenPrepare.cpp,273,DisableDeletePHIs,disable-cgp-delete-phis,bool,false,F?,Disable elimination of dead PHI nodes.
+lib/CodeGen/DFAPacketizer.cpp,48,InstrLimit,dfa-instr-limit,unsigned,0,C?,"If present, stops packetizing after N instructions"
+lib/CodeGen/EarlyIfConversion.cpp,47,BlockInstrLimit,early-ifcvt-limit,unsigned,30,C?,Maximum number of instructions per speculated block.
+lib/CodeGen/ExpandLargeDivRem.cpp,36,ExpandDivRemBits,expand-div-rem-bits,unsigned,llvm::IntegerType::MAX_INT_BITS,F?,div and rem instructions on integers with more than <N> bits are expanded.
+lib/CodeGen/ExpandLargeFpConvert.cpp,35,ExpandFpConvertBits,expand-fp-convert-bits,unsigned,llvm::IntegerType::MAX_INT_BITS,F?,fp convert instructions on integers with more than <N> bits are expanded.
+lib/CodeGen/ExpandMemCmp.cpp,50,MemCmpEqZeroNumLoadsPerBlock,memcmp-num-loads-per-block,unsigned,1,F?,The number of loads per basic block for inline expansion of memcmp that is only being compared against zero.
+lib/CodeGen/FixupStatepointCallerSaved.cpp,40,FixupSCSExtendSlotSize,fixup-scs-extend-slot-size,bool,false,F?,Allow spill in spill slot of greater size than register size
+lib/CodeGen/FixupStatepointCallerSaved.cpp,45,PassGCPtrInCSR,fixup-allow-gcptr-in-csr,bool,false,F?,Allow passing GC Pointer arguments in callee saved registers
+lib/CodeGen/FixupStatepointCallerSaved.cpp,49,EnableCopyProp,fixup-scs-enable-copy-propagation,bool,true,F?,Enable simple copy propagation during register reloading
+lib/CodeGen/GlobalISel/IRTranslator.cpp,99,EnableCSEInIRTranslator,enable-cse-in-irtranslator,bool,false,F?,Should enable CSE in irtranslator
+lib/CodeGen/GlobalISel/Legalizer.cpp,38,EnableCSEInLegalizer,enable-cse-in-legalizer,bool,false,F?,Should enable CSE in Legalizer
+lib/CodeGen/GlobalISel/Legalizer.cpp,44,AllowGInsertAsArtifact,allow-ginsert-as-artifact,bool,true,F?,Allow G_INSERT to be considered an artifact. Hack around AMDGPU test infinite loops.
+lib/CodeGen/GlobalISel/Legalizer.cpp,56,VerifyDebugLocs,verify-legalizer-debug-locs,DebugLocVerifyLevel,DebugLocVerifyLevel::Legalizations,F?,Verify that debug locations are handled
+lib/CodeGen/HardwareLoops.cpp,52,ForceHardwareLoops,force-hardware-loops,bool,false,F?,Force hardware loops intrinsics to be inserted
+lib/CodeGen/HardwareLoops.cpp,56,ForceHardwareLoopPHI,force-hardware-loop-phi,bool,false,F?,Force hardware loop counter to be updated through a phi
+lib/CodeGen/HardwareLoops.cpp,61,ForceNestedLoop,force-nested-hardware-loop,bool,false,F?,Force allowance of nested hardware loops
+lib/CodeGen/HardwareLoops.cpp,65,LoopDecrement,hardware-loop-decrement,unsigned,1,F?,Set the loop decrement value
+lib/CodeGen/HardwareLoops.cpp,69,CounterBitWidth,hardware-loop-counter-bitwidth,unsigned,32,F?,Set the loop counter bitwidth
+lib/CodeGen/HardwareLoops.cpp,73,ForceGuardLoopEntry,force-hardware-loop-guard,bool,false,F?,Force generation of loop guard intrinsic
+lib/CodeGen/IfConversion.cpp,61,IfCvtFnStart,ifcvt-fn-start,int,-1,F?,
+lib/CodeGen/IfConversion.cpp,62,IfCvtFnStop,ifcvt-fn-stop,int,-1,F?,
+lib/CodeGen/IfConversion.cpp,63,IfCvtLimit,ifcvt-limit,int,-1,C?,
+lib/CodeGen/IfConversion.cpp,64,DisableSimple,disable-ifcvt-simple,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,66,DisableSimpleF,disable-ifcvt-simple-false,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,68,DisableTriangle,disable-ifcvt-triangle,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,70,DisableTriangleR,disable-ifcvt-triangle-rev,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,72,DisableTriangleF,disable-ifcvt-triangle-false,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,74,DisableDiamond,disable-ifcvt-diamond,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,76,DisableForkedDiamond,disable-ifcvt-forked-diamond,bool,false,F?,
+lib/CodeGen/IfConversion.cpp,78,IfCvtBranchFold,ifcvt-branch-fold,bool,true,F?,
+lib/CodeGen/ImplicitNullChecks.cpp,62,PageSize,imp-null-check-page-size,int,4096,F?,The page size of the target in bytes
+lib/CodeGen/ImplicitNullChecks.cpp,66,MaxInstsToConsider,imp-null-max-insts-to-consider,unsigned,8,C?,The max number of instructions to consider hoisting loads over (the algorithm is quadratic over this number)
+lib/CodeGen/InlineSpiller.cpp,75,RestrictStatepointRemat,restrict-statepoint-remat,bool,false,F?,Restrict remat for statepoint operands
+lib/CodeGen/InterleavedAccessPass.cpp,79,LowerInterleavedAccesses,lower-interleaved-accesses,bool,true,F?,Enable lowering interleaved accesses to intrinsics
+lib/CodeGen/InterleavedLoadCombinePass.cpp,58,DisableInterleavedLoadCombine,disable-,bool,false,F?,Disable combining of interleaved loads
+lib/CodeGen/LiveDebugValues/InstrRefBasedImpl.cpp,141,EmulateOldLDV,emulate-old-livedebugvalues,bool,false,F?,Act like old LiveDebugValues did
+lib/CodeGen/LiveDebugValues/InstrRefBasedImpl.cpp,154,StackWorkingSetLimit,livedebugvalues-max-stack-slots,unsigned,250,C?,livedebugvalues-stack-ws-limit
+lib/CodeGen/LiveDebugValues/LiveDebugValues.cpp,40,ForceInstrRefLDV,force-instr-ref-livedebugvalues,bool,false,F?,Use instruction-ref based LiveDebugValues with normal DBG_VALUE inputs
+lib/CodeGen/LiveDebugValues/LiveDebugValues.cpp,52,InputBBLimit,livedebugvalues-input-bb-limit,unsigned,10000,C?,Maximum input basic blocks before DBG_VALUE limit applies
+lib/CodeGen/LiveDebugValues/LiveDebugValues.cpp,56,InputDbgValueLimit,livedebugvalues-input-dbg-value-limit,unsigned,50000,C?,Maximum input DBG_VALUE insts supported by debug range extension
+lib/CodeGen/LiveDebugVariables.cpp,70,EnableLDV,live-debug-variables,bool,true,F?,Enable the live debug variables pass
+lib/CodeGen/LiveIntervals.cpp,79,UseSegmentSetForPhysRegs,use-segment-set-for-physregs,bool,true,F?,Use segment set for the computation of the live ranges of physregs.
+lib/CodeGen/MIRCanonicalizerPass.cpp,40,CanonicalizeFunctionNumber,canon-nth-function,unsigned,~0u,F?,Function number to canonicalize.
+lib/CodeGen/MIRFSDiscriminator.cpp,39,ImprovedFSDiscriminator,improved-fs-discriminator,bool,false,F?,New FS discriminators encoding (incompatible with the original encoding)
+lib/CodeGen/MIRSampleProfile.cpp,44,ShowFSBranchProb,show-fs-branchprob,bool,false,F?,Print setting flow sensitive branch probabilities
+lib/CodeGen/MIRSampleProfile.cpp,47,FSProfileDebugProbDiffThreshold,fs-profile-debug-prob-diff-threshold,unsigned,10,F?,Only show debug message if the branch probility is greater than this value (in percentage).
+lib/CodeGen/MIRSampleProfile.cpp,52,FSProfileDebugBWThreshold,fs-profile-debug-bw-threshold,unsigned,10000,F?,Only show debug message if the source branch weight is greater  than this value.
+lib/CodeGen/MIRSampleProfile.cpp,57,ViewBFIBefore,fs-viewbfi-before,bool,false,F?,View BFI before MIR loader
+lib/CodeGen/MIRSampleProfile.cpp,60,ViewBFIAfter,fs-viewbfi-after,bool,false,F?,View BFI after MIR loader
+lib/CodeGen/MachineBasicBlock.cpp,45,PrintSlotIndexes,print-slotindexes,bool,true,F?,"When printing machine IR, annotate instructions and blocks with SlotIndexes when available"
+lib/CodeGen/MachineBlockFrequencyInfo.cpp,72,PrintMachineBlockFreq,print-machine-bfi,bool,false,F?,Print the machine block frequency info.
+lib/CodeGen/MachineBlockPlacement.cpp,87,AlignAllBlock,align-all-blocks,unsigned,0,F?,Force the alignment of all blocks in the function in log2 format (e.g 4 means align on 16B boundaries).
+lib/CodeGen/MachineBlockPlacement.cpp,93,AlignAllNonFallThruBlocks,align-all-nofallthru-blocks,unsigned,0,F?,Force the alignment of all blocks that have no fall-through predecessors (i.e. don't add nops that are executed). In log2 format (e.g 4 means align on 16B bound
+lib/CodeGen/MachineBlockPlacement.cpp,100,MaxBytesForAlignmentOverride,max-bytes-for-alignment,unsigned,0,F?,Forces the maximum bytes allowed to be emitted when padding for alignment
+lib/CodeGen/MachineBlockPlacement.cpp,107,ExitBlockBias,block-placement-exit-block-bias,unsigned,0,F?,Block frequency percentage a loop exit block needs over the original exit to be considered the new exit.
+lib/CodeGen/MachineBlockPlacement.cpp,116,LoopToColdBlockRatio,loop-to-cold-block-ratio,unsigned,5,F?,Outline loop blocks from loop chain if (frequency of loop) / (frequency of block) is greater than this ratio
+lib/CodeGen/MachineBlockPlacement.cpp,122,ForceLoopColdBlock,force-loop-cold-block,bool,false,F?,Force outlining cold blocks from loops.
+lib/CodeGen/MachineBlockPlacement.cpp,127,PreciseRotationCost,precise-rotation-cost,bool,false,F?,Model the cost of loop rotation more precisely by using profile data.
+lib/CodeGen/MachineBlockPlacement.cpp,133,ForcePreciseRotationCost,force-precise-rotation-cost,bool,false,F?,Force the use of precise cost loop rotation strategy.
+lib/CodeGen/MachineBlockPlacement.cpp,139,MisfetchCost,misfetch-cost,unsigned,1,F?,"Cost that models the probabilistic risk of an instruction misfetch due to a jump comparing to falling through, whose cost is zero."
+lib/CodeGen/MachineBlockPlacement.cpp,146,JumpInstCost,jump-inst-cost,unsigned,1,F?,Cost of jump instructions.
+lib/CodeGen/MachineBlockPlacement.cpp,149,TailDupPlacement,tail-dup-placement,bool,true,F?,Perform tail duplication during placement. Creates more fallthrough opportunites in outline branches.
+lib/CodeGen/MachineBlockPlacement.cpp,156,BranchFoldPlacement,branch-fold-placement,bool,true,F?,Perform branch folding during placement. Reduces code size.
+lib/CodeGen/MachineBlockPlacement.cpp,163,TailDupPlacementThreshold,tail-dup-placement-threshold,unsigned,2,F?,Instruction cutoff for tail duplication during layout. Tail merging during layout is forced to have a threshold that won't conflict.
+lib/CodeGen/MachineBlockPlacement.cpp,171,TailDupPlacementAggressiveThreshold,tail-dup-placement-aggressive-threshold,unsigned,4,F?,Instruction cutoff for aggressive tail duplication during layout. Used at -O3. Tail merging during layout is forced to have a threshold that won't conflict.
+lib/CodeGen/MachineBlockPlacement.cpp,179,TailDupPlacementPenalty,tail-dup-placement-penalty,unsigned,2,F?,"Cost penalty for blocks that can avoid breaking CFG by copying. Copying can increase fallthrough, but it also increases icache pressure. This parameter controls"
+lib/CodeGen/MachineBlockPlacement.cpp,189,TailDupProfilePercentThreshold,tail-dup-profile-percent-threshold,unsigned,50,F?,"If profile count information is used in tail duplication cost model, the gained fall through number from tail duplication should be at least this percent of hot"
+lib/CodeGen/MachineBlockPlacement.cpp,197,TriangleChainCount,triangle-chain-count,unsigned,2,F?,Number of triangle-shaped-CFG's that need to be in a row for the triangle tail duplication heuristic to kick in. 0 to disable.
+lib/CodeGen/MachineBlockPlacement.cpp,209,RenumberBlocksBeforeView,renumber-blocks-before-view,bool,false,F?,"If true, basic blocks are re-numbered before MBP layout is printed into a dot graph. Only used when a function is being printed."
+lib/CodeGen/MachineBranchProbabilityInfo.cpp,27,StaticLikelyProb,static-likely-prob,unsigned,80,F?,branch probability threshold in percentageto be considered very likely
+lib/CodeGen/MachineBranchProbabilityInfo.cpp,33,ProfileLikelyProb,profile-likely-prob,unsigned,51,F?,branch probability threshold in percentage to be considered very likely when profile is available
+lib/CodeGen/MachineCFGPrinter.cpp,36,CFGOnly,dot-mcfg-only,bool,false,F?,Print only the CFG without blocks body
+lib/CodeGen/MachineCSE.cpp,63,CSUsesThreshold,csuses-threshold,int,1024,F?,Threshold for the size of CSUses
+lib/CodeGen/MachineCSE.cpp,67,AggressiveMachineCSE,aggressive-machine-cse,bool,false,F?,Override the profitability heuristics for Machine CSE
+lib/CodeGen/MachineCombiner.cpp,41,inc_threshold,machine-combiner-inc-threshold,unsigned,500,C?,Incremental depth computation will be used for basic blocks with more instructions.
+lib/CodeGen/MachineCombiner.cpp,46,dump_intrs,machine-combiner-dump-subst-intrs,bool,false,F?,Dump all substituted intrs
+lib/CodeGen/MachineCombiner.cpp,51,VerifyPatternOrder,machine-combiner-verify-pattern-order,bool,true,F?,Verify that the generated patterns are ordered by increasing latency
+lib/CodeGen/MachineCombiner.cpp,57,VerifyPatternOrder,machine-combiner-verify-pattern-order,bool,false,F?,Verify that the generated patterns are ordered by increasing latency
+lib/CodeGen/MachineCopyPropagation.cpp,88,MCPUseCopyInstr,mcp-use-is-copy-instr,bool,false,F?,
+lib/CodeGen/MachineFunction.cpp,85,AlignAllFunctions,align-all-functions,unsigned,0,F?,Force the alignment of all functions in log2 format (e.g. 4 means align on 16B boundaries).
+lib/CodeGen/MachineLICM.cpp,61,AvoidSpeculation,avoid-speculation,bool,true,F?,MachineLICM should avoid speculation
+lib/CodeGen/MachineLICM.cpp,66,HoistCheapInsts,hoist-cheap-insts,bool,false,F?,MachineLICM should hoist even cheap instructions
+lib/CodeGen/MachineLICM.cpp,71,HoistConstStores,hoist-const-stores,bool,true,F?,Hoist invariant stores
+lib/CodeGen/MachineLICM.cpp,76,HoistConstLoads,hoist-const-loads,bool,true,F?,Hoist invariant loads
+lib/CodeGen/MachineLICM.cpp,82,BlockFrequencyRatioThreshold,block-freq-ratio-threshold,unsigned,100,F?,Do not hoist instructions if targetblock is N times hotter than the source.
+lib/CodeGen/MachineLICM.cpp,90,DisableHoistingToHotterBlocks,disable-hoisting-to-hotter-blocks,UseBFI,UseBFI::PGO,F?,Disable hoisting instructions to hotter blocks
+lib/CodeGen/MachineOperand.cpp,36,PrintRegMaskNumRegs,print-regmask-num-regs,int,32,C?,Number of registers to limit to when printing regmask operands in IR dumps. unlimited = -1
+lib/CodeGen/MachineOutliner.cpp,106,EnableLinkOnceODROutlining,enable-linkonceodr-outlining,bool,false,F?,Enable the machine outliner on linkonceodr functions
+lib/CodeGen/MachineOutliner.cpp,114,OutlinerReruns,machine-outliner-reruns,unsigned,0,F?,Number of times to rerun the outliner after the initial outline
+lib/CodeGen/MachineOutliner.cpp,119,OutlinerBenefitThreshold,outliner-benefit-threshold,unsigned,1,F?,The minimum size in bytes before an outlining candidate is accepted
+lib/CodeGen/MachinePipeliner.cpp,118,EnableSWP,enable-pipeliner,bool,true,F?,Enable Software Pipelining
+lib/CodeGen/MachinePipeliner.cpp,122,EnableSWPOptSize,enable-pipeliner-opt-size,bool,false,F?,Enable SWP at Os.
+lib/CodeGen/MachinePipeliner.cpp,127,SwpMaxMii,pipeliner-max-mii,int,27,C?,Size limit for the MII.
+lib/CodeGen/MachinePipeliner.cpp,133,SwpForceII,pipeliner-force-ii,int,-1,F?,Force pipeliner to use specified II.
+lib/CodeGen/MachinePipeliner.cpp,138,SwpMaxStages,pipeliner-max-stages,int,3,F?,Maximum stages allowed in the generated scheduled.
+lib/CodeGen/MachinePipeliner.cpp,145,SwpPruneDeps,pipeliner-prune-deps,bool,true,F?,Prune dependences between unrelated Phi nodes.
+lib/CodeGen/MachinePipeliner.cpp,152,SwpPruneLoopCarried,pipeliner-prune-loop-carried,bool,true,F?,Prune loop carried order dependences.
+lib/CodeGen/MachinePipeliner.cpp,158,SwpLoopLimit,pipeliner-max,int,-1,F?,
+lib/CodeGen/MachinePipeliner.cpp,165,SwpShowResMask,pipeliner-show-mask,bool,false,F?,
+lib/CodeGen/MachinePipeliner.cpp,167,SwpDebugResource,pipeliner-dbg-res,bool,false,F?,
+lib/CodeGen/MachinePipeliner.cpp,170,EmitTestAnnotations,pipeliner-annotate-for-testing,bool,false,F?,"Instead of emitting the pipelined code, annotate instructions with the generated schedule for feeding into the -modulo-schedule-test pass"
+lib/CodeGen/MachinePipeliner.cpp,176,ExperimentalCodeGen,pipeliner-experimental-cg,bool,false,F?,Use the experimental peeling code generator for software pipelining
+lib/CodeGen/MachinePipeliner.cpp,183,SwpRetryRejected,pipeliner-retry-rejected,bool,false,C?,ask the target for each found schedule inside the II search; on rejection try the next II
+lib/CodeGen/MachinePipeliner.cpp,186,SwpIISearchRange,pipeliner-ii-search-range,int,10,C?,Range to search for II
+lib/CodeGen/MachinePipeliner.cpp,190,LimitRegPressure,pipeliner-register-pressure,bool,false,C?,Limit register pressure of scheduled loop
+lib/CodeGen/MachinePipeliner.cpp,194,RegPressureMargin,pipeliner-register-pressure-margin,int,5,C?,Margin representing the unused percentage of the register pressure limit
+lib/CodeGen/MachinePipeliner.cpp,203,SwpEnableCopyToPhi,pipeliner-enable-copytophi,bool,true,F?,Enable CopyToPhi DAG Mutation
+lib/CodeGen/MachinePipeliner.cpp,209,SwpForceIssueWidth,pipeliner-force-issue-width,int,-1,F?,Force pipeliner to use specified issue width.
+lib/CodeGen/MachineRegisterInfo.cpp,37,EnableSubRegLiveness,enable-subreg-liveness,bool,true,F?,Enable subregister liveness tracking.
+lib/CodeGen/MachineScheduler.cpp,98,MISchedDumpReservedCycles,misched-dump-reserved-cycles,bool,false,F?,Dump resource usage at schedule boundary.
+lib/CodeGen/MachineScheduler.cpp,101,MischedDetailResourceBooking,misched-detail-resource-booking,bool,false,F?,Show details of invoking getNextResoufceCycle.
+lib/CodeGen/MachineScheduler.cpp,121,MISchedCutoff,misched-cutoff,unsigned,~0U,F?,Stop scheduling after N instructions
+lib/CodeGen/MachineScheduler.cpp,132,ReadyListLimit,misched-limit,unsigned,256,C?,Limit ready list to N instructions
+lib/CodeGen/MachineScheduler.cpp,135,EnableRegPressure,misched-regpressure,bool,true,F?,Enable register pressure scheduling.
+lib/CodeGen/MachineScheduler.cpp,138,EnableCyclicPath,misched-cyclicpath,bool,true,F?,Enable cyclic critical path analysis.
+lib/CodeGen/MachineScheduler.cpp,141,EnableMemOpCluster,misched-cluster,bool,true,F?,Enable memop clustering.
+lib/CodeGen/MachineScheduler.cpp,144,ForceFastCluster,force-fast-cluster,bool,false,F?,Switch to fast cluster algorithm with the lost of some fusion opportunities
+lib/CodeGen/MachineScheduler.cpp,149,FastClusterThreshold,fast-cluster-threshold,unsigned,1000,F?,The threshold for fast cluster
+lib/CodeGen/MachineScheduler.cpp,155,MISchedDumpScheduleTrace,misched-dump-schedule-trace,bool,false,F?,Dump resource usage at schedule boundary.
+lib/CodeGen/MachineScheduler.cpp,158,HeaderColWidth,misched-dump-schedule-trace-col-header-width,unsigned,19,F?,Set width of the columns with the resources and schedule units
+lib/CodeGen/MachineScheduler.cpp,163,ColWidth,misched-dump-schedule-trace-col-width,unsigned,5,F?,Set width of the columns showing resource booking.
+lib/CodeGen/MachineScheduler.cpp,167,MISchedSortResourcesInTrace,misched-sort-resources-in-trace,bool,true,F?,Sort the resources printed in the dump trace
+lib/CodeGen/MachineScheduler.cpp,172,MIResourceCutOff,misched-resource-cutoff,unsigned,10,F?,Number of intervals to track
+lib/CodeGen/MachineScheduler.cpp,318,EnableMachineSched,enable-misched,bool,true,F?,Enable the machine instruction scheduling pass.
+lib/CodeGen/MachineScheduler.cpp,323,EnablePostRAMachineSched,enable-post-misched,bool,true,F?,Enable the post-ra machine instruction scheduling pass.
+lib/CodeGen/MachineSink.cpp,67,SplitEdges,machine-sink-split,bool,true,F?,Split critical edges during machine sinking
+lib/CodeGen/MachineSink.cpp,72,UseBlockFreqInfo,machine-sink-bfi,bool,true,F?,Use block frequency info to find successors to sink
+lib/CodeGen/MachineSink.cpp,77,SplitEdgeProbabilityThreshold,machine-sink-split-probability-threshold,unsigned,40,F?,"Percentage threshold for splitting single-instruction critical edge. If the branch threshold is higher than this threshold, we allow speculative execution of up"
+lib/CodeGen/MachineSink.cpp,86,SinkLoadInstsPerBlockThreshold,machine-sink-load-instrs-threshold,unsigned,2000,F?,Do not try to find alias store for a load if there is a in-path block whose instruction number is higher than this threshold.
+lib/CodeGen/MachineSink.cpp,92,SinkLoadBlocksThreshold,machine-sink-load-blocks-threshold,unsigned,20,F?,Do not try to find alias store for a load if the block number in the straight line is higher than this threshold.
+lib/CodeGen/MachineSink.cpp,98,SinkInstsIntoCycle,sink-insts-to-avoid-spills,bool,false,F?,Sink instructions into cycles to avoid register spills
+lib/CodeGen/MachineSink.cpp,104,SinkIntoCycleLimit,machine-sink-cycle-limit,unsigned,50,C?,The maximum number of instructions considered for cycle sinking.
+lib/CodeGen/MachineStripDebug.cpp,26,OnlyDebugifiedDefault,mir-strip-debugify-only,bool,true,F?,Should mir-strip-debug only strip debug info from debugified modules by default
+lib/CodeGen/PHIElimination.cpp,49,DisableEdgeSplitting,disable-phi-elim-edge-splitting,bool,false,F?,Disable critical edge splitting during PHI elimination
+lib/CodeGen/PHIElimination.cpp,54,SplitAllCriticalEdges,phi-elim-split-all-critical-edges,bool,false,F?,Split all critical edges during PHI elimination
+lib/CodeGen/PHIElimination.cpp,59,NoPhiElimLiveOutEarlyExit,no-phi-elim-live-out-early-exit,bool,false,F?,Do not use an early exit if isLiveOutPastPHIs returns true.
+lib/CodeGen/PeepholeOptimizer.cpp,109,DisablePeephole,disable-peephole,bool,false,F?,Disable the peephole optimizer
+lib/CodeGen/PeepholeOptimizer.cpp,116,DisableAdvCopyOpt,disable-adv-copy-opt,bool,false,F?,Disable advanced copy optimization
+lib/CodeGen/PeepholeOptimizer.cpp,120,DisableNAPhysCopyOpt,disable-non-allocatable-phys-copy-opt,bool,false,F?,Disable non-allocatable physical register copy optimization
+lib/CodeGen/PeepholeOptimizer.cpp,126,RewritePHILimit,rewrite-phi-limit,unsigned,10,C?,Limit the length of PHI chains to lookup
+lib/CodeGen/PeepholeOptimizer.cpp,132,MaxRecurrenceChain,recurrence-chain-limit,unsigned,3,C?,Maximum length of recurrence chain when evaluating the benefit of commuting operands
+lib/CodeGen/PostRASchedulerList.cpp,53,EnablePostRAScheduler,post-RA-scheduler,bool,false,F?,Enable scheduling after register allocation
+lib/CodeGen/PostRASchedulerList.cpp,64,DebugDiv,postra-sched-debugdiv,int,0,F?,Debug control MBBs that are scheduled
+lib/CodeGen/PostRASchedulerList.cpp,68,DebugMod,postra-sched-debugmod,int,0,F?,Debug control MBBs that are scheduled
+lib/CodeGen/PreISelIntrinsicLowering.cpp,38,MemIntrinsicExpandSizeThresholdOpt,mem-intrinsic-expand-size,int64_t,-1,F?,Set minimum mem intrinsic size to expand in IR
+lib/CodeGen/RegAllocEvictionAdvisor.cpp,28,Mode,regalloc-enable-advisor,RegAllocEvictionAdvisorAnalysis::AdvisorMode,RegAllocEvictionAdvisorAnalysis::AdvisorMode::Default,F?,Enable regalloc advisor mode
+lib/CodeGen/RegAllocEvictionAdvisor.cpp,40,EnableLocalReassignment,enable-local-reassign,bool,false,C?,"Local reassignment can yield better allocation decisions, but may be compile time intensive"
+lib/CodeGen/RegAllocEvictionAdvisor.cpp,47,EvictInterferenceCutoff,regalloc-eviction-max-interference-cutoff,unsigned,10,F?,"Number of interferences after which we declare an interference unevictable and bail out. This is a compilation cost-saving consideration. To disable, pass a ver"
+lib/CodeGen/RegAllocGreedy.cpp,86,SplitSpillMode,split-spill-mode,SplitEditor::ComplementSpillMode,SplitEditor::SM_Speed,F?,Spill mode for splitting live ranges
+lib/CodeGen/RegAllocGreedy.cpp,94,LastChanceRecoloringMaxDepth,lcr-max-depth,unsigned,5,C?,Last chance recoloring max depth
+lib/CodeGen/RegAllocGreedy.cpp,99,LastChanceRecoloringMaxInterference,lcr-max-interf,unsigned,8,F?,Last chance recoloring maximum number of considered interference at a time
+lib/CodeGen/RegAllocGreedy.cpp,111,EnableDeferredSpilling,enable-deferred-spilling,bool,false,F?,"Instead of spilling a variable right away, defer the actual code insertion to the end of the allocation. That way the allocator might still find a suitable colo"
+lib/CodeGen/RegAllocGreedy.cpp,120,CSRFirstTimeCost,regalloc-csr-first-time-cost,unsigned,0,F?,Cost for first time use of callee-saved register.
+lib/CodeGen/RegAllocGreedy.cpp,125,GrowRegionComplexityBudget,grow-region-complexity-budget,unsigned long,10000,C?,"growRegion() does not scale with the number of BB edges, so limit its budget and bail out once we reach the limit."
+lib/CodeGen/RegAllocGreedy.cpp,144,SplitThresholdForRegWithHint,split-threshold-for-reg-with-hint,unsigned,75,F?,"The threshold for splitting a virtual register with a hint, in percentate"
+lib/CodeGen/RegAllocPriorityAdvisor.cpp,23,Mode,regalloc-enable-priority-advisor,RegAllocPriorityAdvisorAnalysis::AdvisorMode,RegAllocPriorityAdvisorAnalysis::AdvisorMode::Default,F?,Enable regalloc advisor mode
+lib/CodeGen/RegisterClassInfo.cpp,36,StressRA,stress-regalloc,unsigned,0,C?,Limit all regclasses to N registers
+lib/CodeGen/RegisterCoalescer.cpp,75,EnableJoining,join-liveintervals,bool,true,F?,Coalesce copies (default=true)
+lib/CodeGen/RegisterCoalescer.cpp,79,UseTerminalRule,terminal-rule,bool,false,F?,Apply the terminal rule
+lib/CodeGen/RegisterCoalescer.cpp,89,EnableGlobalCopies,join-globalcopies,cl::boolOrDefault,cl::BOU_UNSET,F?,Coalesce copies that span blocks (default=subtarget)
+lib/CodeGen/RegisterCoalescer.cpp,99,LateRematUpdateThreshold,late-remat-update-threshold,unsigned,100,F?,"During rematerialization for a copy, if the def instruction has many other copy uses to be rematerialized, delay the multiple separate live interval update work"
+lib/CodeGen/RegisterCoalescer.cpp,108,LargeIntervalSizeThreshold,large-interval-size-threshold,unsigned,100,F?,"If the valnos size of an interval is larger than the threshold, it is regarded as a large interval. "
+lib/CodeGen/RegisterCoalescer.cpp,114,LargeIntervalFreqThreshold,large-interval-freq-threshold,unsigned,256,C?,"For a large interval, if it is coalesed with other live intervals many times more than the threshold, stop its coalescing to control the compile time. "
+lib/CodeGen/RegisterUsageInfo.cpp,31,DumpRegUsage,print-regusage,bool,false,F?,print register usage details collected for analysis.
+lib/CodeGen/SafeStack.cpp,97,SafeStackUsePointerAddress,safestack-use-pointer-address,bool,false,F?,
+lib/CodeGen/SafeStack.cpp,101,ClColoring,safe-stack-coloring,bool,true,F?,enable safe stack coloring
+lib/CodeGen/ScheduleDAG.cpp,45,StressSchedOpt,stress-sched,bool,false,F?,Stress test instruction scheduling
+lib/CodeGen/ScheduleDAGInstrs.cpp,68,UseTBAA,use-tbaa-in-sched-mi,bool,true,F?,Enable use of TBAA during MI DAG construction
+lib/CodeGen/ScheduleDAGInstrs.cpp,77,HugeRegion,dag-maps-huge-region,unsigned,1000,C?,"The limit to use while constructing the DAG prior to scheduling, at which point a trade-off is made to avoid excessive compile time."
+lib/CodeGen/ScheduleDAGInstrs.cpp,88,SchedPrintCycles,sched-print-cycles,bool,false,F?,Report top/bottom cycles when dumping SUnit instances
+lib/CodeGen/SelectOptimize.cpp,63,ColdOperandThreshold,cold-operand-threshold,unsigned,20,F?,Maximum frequency of path for an operand to be considered cold.
+lib/CodeGen/SelectOptimize.cpp,68,ColdOperandMaxCostMultiplier,cold-operand-max-cost-multiplier,unsigned,1,F?,Maximum cost multiplier of TCC_expensive for the dependence slice of a cold operand to be considered inexpensive.
+lib/CodeGen/SelectOptimize.cpp,74,GainGradientThreshold,select-opti-loop-gradient-gain-threshold,unsigned,25,F?,Gradient gain threshold (%).
+lib/CodeGen/SelectOptimize.cpp,79,GainCycleThreshold,select-opti-loop-cycle-gain-threshold,unsigned,4,F?,Minimum gain per loop (in cycles) threshold.
+lib/CodeGen/SelectOptimize.cpp,84,GainRelativeThreshold,select-opti-loop-relative-gain-threshold,unsigned,8,F?,Minimum relative gain per loop threshold (1/X). Defaults to 12.5%
+lib/CodeGen/SelectOptimize.cpp,90,MispredictDefaultRate,mispredict-default-rate,unsigned,25,F?,Default mispredict rate (initialized to 25%).
+lib/CodeGen/SelectOptimize.cpp,94,DisableLoopLevelHeuristics,disable-loop-level-heuristics,bool,false,F?,Disable loop-level heuristics.
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,98,UseTBAA,combiner-use-tbaa,bool,true,F?,Enable DAG combiner's use of TBAA
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,111,StressLoadSlicing,combiner-stress-load-slicing,bool,false,F?,Bypass the profitability model of load slicing
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,116,MaySplitLoadIndex,combiner-split-load-index,bool,true,F?,DAG combiner may split indexing from loads
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,120,EnableStoreMerging,combiner-store-merging,bool,true,F?,DAG combiner enable merging multiple stores into a wider store
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,125,TokenFactorInlineLimit,combiner-tokenfactor-inline-limit,unsigned,2048,C?,Limit the number of operands to inline for Token Factors
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,129,StoreMergeDependenceLimit,combiner-store-merge-dependence-limit,unsigned,10,C?,Limit the number of times for the same StoreNode and RootNode to bail out in store merging dependence check
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,134,EnableReduceLoadOpStoreWidth,combiner-reduce-load-op-store-width,bool,true,F?,DAG combiner enable reducing the width of load/op/store sequence
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,139,EnableShrinkLoadReplaceStoreWithStore,combiner-shrink-load-replace-store-with-store,bool,true,F?,DAG combiner enable load/<replace bytes>/store with a narrower store
+lib/CodeGen/SelectionDAG/DAGCombiner.cpp,144,EnableVectorFCopySignExtendRound,combiner-vector-fcopysign-extend-round,bool,false,F?,Enable merging extends and rounds into FCOPYSIGN on vector types
+lib/CodeGen/SelectionDAG/ResourcePriorityQueue.cpp,39,RegPressureThreshold,dfa-sched-reg-pressure-threshold,int,5,C?,Track reg pressure and switch priority to in-depth
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,92,DisableSchedCycles,disable-sched-cycles,bool,false,F?,Disable cycle-level precision during preRA scheduling
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,98,DisableSchedRegPressure,disable-sched-reg-pressure,bool,false,F?,Disable regpressure priority in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,101,DisableSchedLiveUses,disable-sched-live-uses,bool,true,F?,Disable live use priority in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,104,DisableSchedVRegCycle,disable-sched-vrcycle,bool,false,F?,Disable virtual register cycle interference checks
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,107,DisableSchedPhysRegJoin,disable-sched-physreg-join,bool,false,F?,Disable physreg def-use affinity
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,110,DisableSchedStalls,disable-sched-stalls,bool,true,F?,Disable no-stall priority in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,113,DisableSchedCriticalPath,disable-sched-critical-path,bool,false,F?,Disable critical path priority in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,116,DisableSchedHeight,disable-sched-height,bool,false,F?,Disable scheduled-height priority in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,119,Disable2AddrHack,disable-2addr-hack,bool,true,F?,Disable scheduler's two-address hack
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,123,MaxReorderWindow,max-sched-reorder,int,6,F?,Number of instructions to allow ahead of the critical path in sched=list-ilp
+lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp,128,AvgIPC,sched-avg-ipc,unsigned,1,F?,Average inst/cycle whan no target itinerary exists.
+lib/CodeGen/SelectionDAG/ScheduleDAGSDNodes.cpp,44,HighLatencyCycles,sched-high-latency-cycles,int,10,F?,Roughly estimate the number of cycles that 'long latency'instructions take for targets with no itinerary
+lib/CodeGen/SelectionDAG/SelectionDAG.cpp,102,EnableMemCpyDAGOpt,enable-memcpy-dag-opt,bool,true,F?,Gang up loads and stores generated by inlining of memcpy
+lib/CodeGen/SelectionDAG/SelectionDAG.cpp,106,MaxLdStGlue,ldstmemcpy-glue-max,int,0,C?,Number limit for gluing ld/st of memcpy.
+lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp,119,InsertAssertAlign,insert-assert-align,bool,true,F?,Insert the experimental `assertalign` node.
+lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp,124,LimitFPPrecision,limit-float-precision,"unsigned, true",0,C?,Generate low-precision inline sequences for some float libcalls
+lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp,131,SwitchPeelThreshold,switch-peel-threshold,unsigned,66,F?,Set the case probability threshold for peeling the case from a switch statement. A value greater than 100 will void this optimization
+lib/CodeGen/SelectionDAG/SelectionDAGISel.cpp,141,UseMBPI,use-mbpi,bool,true,F?,use Machine Branch Probability Info
+lib/CodeGen/SelectionDAG/StatepointLowering.cpp,65,UseRegistersForDeoptValues,use-registers-for-deopt-values,bool,false,F?,Allow using registers for non pointer deopt args
+lib/CodeGen/SelectionDAG/StatepointLowering.cpp,69,UseRegistersForGCPointersInLandingPad,use-registers-for-gc-values-in-landing-pad,bool,false,F?,Allow using registers for gc pointer in landing pad
+lib/CodeGen/SelectionDAG/StatepointLowering.cpp,73,MaxRegistersForGCPointers,max-registers-for-gc-values,unsigned,0,F?,Max number of VRegs allowed to pass GC pointer meta args in
+lib/CodeGen/ShrinkWrap.cpp,101,EnablePostShrinkWrapOpt,enable-shrink-wrap-region-split,bool,true,F?,enable splitting of the restore block if possible
+lib/CodeGen/SplitKit.cpp,48,EnableLoopIVHeuristic,enable-split-loopiv-heuristic,bool,true,F?,Enable loop iv regalloc heuristic
+lib/CodeGen/StackColoring.cpp,67,DisableColoring,no-stack-coloring,bool,false,F?,Disable stack coloring
+lib/CodeGen/StackColoring.cpp,77,ProtectFromEscapedAllocas,protect-from-escaped-allocas,bool,false,C?,Do not optimize lifetime zones that are broken
+lib/CodeGen/StackColoring.cpp,87,LifetimeStartOnFirstUse,stackcoloring-lifetime-start-on-first-use,bool,true,F?,"Treat stack lifetimes as starting on first use, not on START marker."
+lib/CodeGen/StackMapLivenessAnalysis.cpp,31,EnablePatchPointLiveness,enable-patchpoint-liveness,bool,true,F?,Enable PatchPoint Liveness Analysis Pass
+lib/CodeGen/StackMaps.cpp,42,StackMapVersion,stackmap-version,int,3,F?,Specify the stackmap encoding version (default = 3)
+lib/CodeGen/StackProtector.cpp,62,EnableSelectionDAGSP,enable-selectiondag-sp,bool,true,F?,
+lib/CodeGen/StackProtector.cpp,64,DisableCheckNoReturn,disable-check-noreturn-call,bool,false,F?,
+lib/CodeGen/StackSlotColoring.cpp,50,DisableSharing,no-stack-slot-sharing,bool,false,F?,Suppress slot sharing during stack coloring
+lib/CodeGen/StackSlotColoring.cpp,55,DCELimit,ssc-dce-limit,int,-1,C?,
+lib/CodeGen/TailDuplicator.cpp,60,TailDuplicateSize,tail-dup-size,unsigned,2,F?,Maximum instructions to consider tail duplicating
+lib/CodeGen/TailDuplicator.cpp,65,TailDupIndirectBranchSize,tail-dup-indirect-size,unsigned,20,F?,Maximum instructions to consider tail duplicating blocks that end with indirect branches.
+lib/CodeGen/TailDuplicator.cpp,71,TailDupVerify,tail-dup-verify,bool,false,F?,Verify sanity of PHI instructions during taildup
+lib/CodeGen/TailDuplicator.cpp,76,TailDupLimit,tail-dup-limit,unsigned,~0U,C?,
+lib/CodeGen/TargetInstrInfo.cpp,41,DisableHazardRecognizer,disable-sched-hazard,bool,false,F?,Disable hazard detection during preRA scheduling
+lib/CodeGen/TargetLoweringBase.cpp,68,JumpIsExpensiveOverride,jump-is-expensive,bool,false,F?,Do not create extra branches to split comparison logic.
+lib/CodeGen/TargetLoweringBase.cpp,73,MinimumJumpTableEntries,min-jump-table-entries,unsigned,4,F?,Set minimum number of entries to use a jump table.
+lib/CodeGen/TargetLoweringBase.cpp,77,MaximumJumpTableSize,max-jump-table-size,unsigned,UINT_MAX,F?,Set maximum size of jump tables.
+lib/CodeGen/TargetLoweringBase.cpp,82,JumpTableDensity,jump-table-density,unsigned,10,F?,Minimum density for building a jump table in a normal function
+lib/CodeGen/TargetLoweringBase.cpp,88,OptsizeJumpTableDensity,optsize-jump-table-density,unsigned,40,F?,Minimum density for building a jump table in an optsize function
+lib/CodeGen/TargetLoweringBase.cpp,97,DisableStrictNodeMutation,disable-strictnode-mutation,bool,false,F?,Don't mutate strict-float node to a legalize node
+lib/CodeGen/TargetLoweringObjectFileImpl.cpp,74,JumpTableInFunctionSection,jumptable-in-function-section,bool,false,F?,Putting Jump Table in function section
+lib/CodeGen/TargetPassConfig.cpp,57,EnableIPRA,enable-ipra,bool,false,F?,Enable interprocedural register allocation to reduce load/store at procedure calls.
+lib/CodeGen/TargetPassConfig.cpp,107,EnableImplicitNullChecks,enable-implicit-null-checks,bool,false,F?,Fold null checks into faulting memory operations
+lib/CodeGen/TargetPassConfig.cpp,111,DisableMergeICmps,disable-mergeicmps,bool,false,F?,Disable MergeICmps Pass
+lib/CodeGen/TargetPassConfig.cpp,134,EnableMachineOutliner,enable-machine-outliner,RunOutliner,RunOutliner::TargetDefault,F?,Enable the machine outliner
+lib/CodeGen/TargetPassConfig.cpp,161,PrintAfterISel,print-after-isel,bool,false,F?,Print machine instrs after ISel
+lib/CodeGen/TargetPassConfig.cpp,177,DisableRAFSProfileLoader,disable-ra-fsprofile-loader,bool,false,F?,Disable MIRProfileLoader before RegAlloc
+lib/CodeGen/TargetPassConfig.cpp,182,DisableLayoutFSProfileLoader,disable-layout-fsprofile-loader,bool,false,F?,Disable MIRProfileLoader before BlockPlacement
+lib/CodeGen/TargetPassConfig.cpp,243,DisableExpandReductions,disable-expand-reductions,bool,false,F?,Disable the expand reduction intrinsics pass from running
+lib/CodeGen/TargetPassConfig.cpp,248,DisableSelectOptimize,disable-select-optimize,bool,true,F?,Disable the select-optimization pass from running
+lib/CodeGen/TargetPassConfig.cpp,253,GCEmptyBlocks,gc-empty-basic-blocks,bool,false,F?,Enable garbage-collecting empty basic blocks
+lib/CodeGen/TargetRegisterInfo.cpp,47,HugeSizeForSplit,huge-size-for-split,unsigned,5000,C?,A threshold of live range size which may cause high compile time cost in global splitting.
+lib/CodeGen/TargetSchedule.cpp,33,EnableSchedModel,schedmodel,bool,true,F?,Use TargetSchedModel for latency lookup
+lib/CodeGen/TargetSchedule.cpp,36,EnableSchedItins,scheditins,bool,true,F?,Use InstrItineraryData for latency lookup
+lib/CodeGen/TargetSchedule.cpp,39,ForceEnableIntervals,sched-model-force-enable-intervals,bool,false,F?,Force the use of resource intervals in the schedule model
+lib/CodeGen/TwoAddressInstructionPass.cpp,75,EnableRescheduling,twoaddr-reschedule,bool,true,F?,Coalesce copies by rescheduling (default=true)
+lib/CodeGen/TwoAddressInstructionPass.cpp,82,MaxDataFlowEdge,dataflow-edge-limit,unsigned,3,C?,Maximum number of dataflow edges to traverse when evaluating the benefit of commuting operands
+lib/CodeGen/TypePromotion.cpp,47,DisablePromotion,disable-type-promotion,bool,false,F?,Disable type promotion pass
+lib/CodeGen/WinEHPrepare.cpp,44,DisableDemotion,disable-demotion,bool,false,F?,Clone multicolor basic blocks but do not demote cross scopes
+lib/CodeGen/WinEHPrepare.cpp,50,DisableCleanups,disable-cleanups,bool,false,F?,Do not remove implausible terminators or other similar cleanups
+lib/CodeGen/WinEHPrepare.cpp,56,DemoteCatchSwitchPHIOnlyOpt,demote-catchswitch-only,bool,false,F?,Demote catchswitch BBs only (for wasm EH)
+lib/Passes/PassBuilderPipelines.cpp,141,UseInlineAdvisor,enable-ml-inliner,InliningAdvisorMode,InliningAdvisorMode::Default,F?,Enable ML policy for inliner. Currently trained for -Oz only
+lib/Passes/PassBuilderPipelines.cpp,157,EnablePGOInlineDeferral,enable-npm-pgo-inline-deferral,bool,true,F?,Enable inline deferral during PGO
+lib/Passes/PassBuilderPipelines.cpp,162,EnableModuleInliner,enable-module-inliner,bool,false,F?,Enable module inliner
+lib/Passes/PassBuilderPipelines.cpp,166,PerformMandatoryInliningsFirst,mandatory-inlining-first,bool,false,F?,"Perform mandatory inlinings module-wide, before performing inlining"
+lib/Passes/PassBuilderPipelines.cpp,171,EnableEagerlyInvalidateAnalyses,eagerly-invalidate-analyses,bool,true,F?,Eagerly invalidate more analyses in default pipelines
+lib/Passes/PassBuilderPipelines.cpp,175,EnableMergeFunctions,enable-merge-functions,bool,false,F?,Enable function merging as part of the optimization pipeline
+lib/Passes/PassBuilderPipelines.cpp,179,EnablePostPGOLoopRotation,enable-post-pgo-loop-rotation,bool,true,F?,Run the loop rotation transformation after PGO instrumentation
+lib/Passes/PassBuilderPipelines.cpp,183,EnableGlobalAnalyses,enable-global-analyses,bool,true,F?,Enable inter-procedural analyses
+lib/Passes/PassBuilderPipelines.cpp,187,RunPartialInlining,enable-partial-inlining,bool,false,F?,Run Partial inlinining pass
+lib/Passes/PassBuilderPipelines.cpp,191,ExtraVectorizerPasses,extra-vectorizer-passes,bool,false,F?,Run cleanup optimization passes after vectorization
+lib/Passes/PassBuilderPipelines.cpp,195,RunNewGVN,enable-newgvn,bool,false,F?,Run the NewGVN pass
+lib/Passes/PassBuilderPipelines.cpp,198,EnableLoopInterchange,enable-loopinterchange,bool,false,F?,Enable the experimental LoopInterchange Pass
+lib/Passes/PassBuilderPipelines.cpp,202,EnableUnrollAndJam,enable-unroll-and-jam,bool,false,F?,Enable Unroll And Jam Pass
+lib/Passes/PassBuilderPipelines.cpp,206,EnableLoopFlatten,enable-loop-flatten,bool,false,F?,Enable the LoopFlatten Pass
+lib/Passes/PassBuilderPipelines.cpp,210,EnableDFAJumpThreading,enable-dfa-jump-thread,bool,false,F?,Enable DFA jump threading
+lib/Passes/PassBuilderPipelines.cpp,219,EnableIROutliner,ir-outliner,bool,false,F?,Enable ir outliner pass
+lib/Passes/PassBuilderPipelines.cpp,223,DisablePreInliner,disable-preinline,bool,false,F?,Disable pre-instrumentation inliner
+lib/Passes/PassBuilderPipelines.cpp,227,PreInlineThreshold,preinline-threshold,int,75,F?,Control the amount of inlining in pre-instrumentation inliner (default = 75)
+lib/Passes/PassBuilderPipelines.cpp,242,EnableCHR,enable-chr,bool,true,F?,Enable control height reduction optimization (CHR)
+lib/Passes/PassBuilderPipelines.cpp,246,FlattenedProfileUsed,flattened-profile-used,bool,false,F?,"Indicate the sample profile being used is flattened, i.e., no inline hierachy exists in the profile"
+lib/Passes/PassBuilderPipelines.cpp,251,EnableOrderFileInstrumentation,enable-order-file-instrumentation,bool,false,F?,Enable order file instrumentation (default = off)
+lib/Passes/PassBuilderPipelines.cpp,255,EnableMatrix,enable-matrix,bool,false,F?,Enable lowering of the matrix intrinsics
+lib/Passes/PassBuilderPipelines.cpp,259,EnableConstraintElimination,enable-constraint-elimination,bool,true,F?,Enable pass to eliminate conditions based on linear constraints
+lib/Passes/PassBuilderPipelines.cpp,264,AttributorRun,attributor-enable,AttributorRunOption,AttributorRunOption::NONE,F?,Enable the attributor inter-procedural deduction pass
+lib/Passes/PassBuilderPipelines.cpp,276,UseLoopVersioningLICM,enable-loop-versioning-licm,bool,false,F?,Enable the experimental Loop Versioning LICM pass
+lib/Passes/PassBuilderPipelines.cpp,281,EnableMemProfContextDisambiguation,enable-memprof-context-disambiguation,bool,false,F?,Enable MemProf context disambiguation
+lib/Passes/StandardInstrumentations.cpp,50,VerifyAnalysisInvalidation,verify-analysis-invalidation,bool,true,F?,
+lib/Passes/StandardInstrumentations.cpp,62,PrintChangedBefore,print-before-changed,bool,false,F?,Print before passes that change them
+lib/Passes/StandardInstrumentations.cpp,117,PrintPassNumbers,print-pass-numbers,bool,false,F?,Print pass names and their ordinals
+lib/Passes/StandardInstrumentations.cpp,121,PrintBeforePassNumber,print-before-pass-number,unsigned,0,F?,Print IR before the pass with this number as reported by print-pass-numbers
+lib/Target/APARA/APARAAccumPlan.cpp,38,APTrace,apara-accum-plan-trace,bool,false,APARA,APARA: print every decision
+lib/Target/APARA/APARAAccumPlan.cpp,41,APARAAccumBranchK1,apara-accum-branch-k1,bool,false,APARA,APARA: AccumPlan chooses k = 1 for loops whose body still has conditional branches (copies cannot overlap)
+lib/Target/APARA/APARAAccumPlan.cpp,43,APMaxK,apara-accum-plan-max,unsigned,8,APARA,APARA: largest interleave count
+lib/Target/APARA/APARAAccumPlan.cpp,286,APARABranchIC1,apara-branch-ic1,bool,false,APARA,APARA (2026-12-06): no interleaving of innermost loops whose body still contains conditional branches
+lib/Target/APARA/APARAAliasVersion.cpp,46,AliasVersionTrace,apara-alias-version-trace,bool,false,APARA,print each versioned / refused loop
+lib/Target/APARA/APARAAsmPrinter.cpp,71,ImageOut,apara-image,bool,false,APARA,APARA: llc writes the final image (needs -apara-packetize)
+lib/Target/APARA/APARAAsmPrinter.cpp,78,NoStackCheck,apara-no-stack-check,bool,false,APARA,APARA: measurement only -- skip the static stack / RAS check
+lib/Target/APARA/APARAAsmPrinter.cpp,607,APARALineMapInline,apara-line-map-inline,bool,false,APARA,APARA profile: append the inline chain (call sites) to every -apara-line-map location
+lib/Target/APARA/APARABorderVersion.cpp,58,BVClamps,apara-border-version-clamps,bool,false,APARA,APARA experiment: also specialise clamped loop bounds (min / max / saturating subtract / select feeding an inner loop's trip count). Off: measured mixed on the 
+lib/Target/APARA/APARABorderVersion.cpp,63,BVSymbolic,apara-border-version-symbolic,bool,false,APARA,
+lib/Target/APARA/APARABorderVersion.cpp,67,BVAssume,apara-border-version-assume,unsigned,1024,APARA,APARA: value assumed for a run-time size when choosing the direction (not for correctness)
+lib/Target/APARA/APARABorderVersion.cpp,69,BVSplit,apara-border-split,bool,false,APARA,"APARA experiment: when a border guard depends only on the loop's own counter and on values fixed for the whole loop, split the loop into border / check-free int"
+lib/Target/APARA/APARABorderVersion.cpp,73,BVBoundGuard,apara-border-bound-guard,bool,false,APARA,"APARA experiment (step 2b, NOT ready: the guarded bound is still refused and the loop copy trips the vectoriser on p013): guard a run-time loop bound before the"
+lib/Target/APARA/APARABorderVersion.cpp,76,BVNoFactFold,apara-border-split-no-fact-fold,bool,false,APARA,"APARA: after a split, do NOT fold the main loop's other tests decided by the guard's fixed part (fix A, 2026-11-27; off switch for gating / what-if only)"
+lib/Target/APARA/APARABorderVersion.cpp,82,BVNoInvKeep,apara-border-split-no-invariant-keep,bool,true,APARA,"APARA: do NOT keep (refuse to version) a loop whose guard uses fixed-for-the-loop tests when the split is not possible (fix B, 2026-11-27; off switch for gating"
+lib/Target/APARA/APARABorderVersion.cpp,85,BVNoImemOff,apara-border-split-no-imem-guard,bool,false,APARA,"APARA: keep splitting at R1 IMEM guard levels >= 1 (fix C, 2026-11-27; off switch for gating only)"
+lib/Target/APARA/APARABorderVersion.cpp,90,BVUserExecs,apara-border-user-execs,bool,false,APARA,"count a branch leaf by the executions of the branches that use it, not of its compare"
+lib/Target/APARA/APARABorderVersion.cpp,94,BVNoGuardLeaf,apara-border-no-guard-leaf,bool,false,APARA,never take the guard branch of an earlier versioning as a leaf of an enclosing loop
+lib/Target/APARA/APARABorderVersion.cpp,99,BVBestFirst,apara-border-best-first,bool,false,APARA,version the candidate loop with the largest total saving first (not the outermost)
+lib/Target/APARA/APARABorderVersion.cpp,101,BVTrace,apara-border-version-trace,bool,false,APARA,APARA: print every border-versioning decision
+lib/Target/APARA/APARADecide.cpp,28,DecideDump,apara-decide-dump,bool,false,APARA,APARA decide: print every loop's site key and features
+lib/Target/APARA/APARAISelLowering.cpp,34,APARAPack,apara-pack,bool,false,APARA,APARA: build non-constant v4i16 / v2i32 vectors with $pack
+lib/Target/APARA/APARAISelLowering.cpp,37,APARASlice,apara-slice,bool,false,APARA,"APARA: read a constant lane of a packed word with $slice (W2, opt-in)"
+lib/Target/APARA/APARAISelLowering.cpp,288,SelCCBits,apara-selcc-bits,bool,true,APARA,sign / known bits of APARA SELECT_CC = those of both value operands
+lib/Target/APARA/APARAISelLowering.cpp,292,UCmpShorterOnly,apara-ucmp-sext-zext-shorter,bool,true,APARA,with -apara-ucmp-sext-zext: only where the cast form cannot lengthen the dependence chain
+lib/Target/APARA/APARAISelLowering.cpp,294,UCmpSExtZExt,apara-ucmp-sext-zext,bool,false,APARA,"unsigned compare of two values sign-extended from <= 32 bits: zero-extend both, then subtract"
+lib/Target/APARA/APARAISelLowering.cpp,777,APARAMacroMemops,apara-macro-memops,bool,true,APARA,APARA: give the APARA-C memory macros exact memory operands (2026-12-06)
+lib/Target/APARA/APARAISelLowering.cpp,807,APARAVcastWidenFix,apara-vcast-widen-fix,bool,true,APARA,APARA: lower the widening vcast macros (register-pair result) onto CASTW (2026-12-06 crash fix)
+lib/Target/APARA/APARAImage.cpp,212,SizeModeWiden,apara-size-mode-widen,bool,false,APARA,"APARA R1: when the auto-widened image does not fit IMEM, widen only the deepest loops that fit"
+lib/Target/APARA/APARAImage.cpp,408,LabelOverflowSoft,apara-label-overflow-soft,bool,true,APARA,APARA: a $set code label past 0xFFFF is left unresolved (soft; the IMEM fit check reports it) instead of a fatal error (HIL Phase A1)
+lib/Target/APARA/APARAIncHoist.cpp,29,IncHoist,apara-inc-hoist,bool,true,APARA,APARA: move in-place increments above [reg + imm] accesses (offset update)
+lib/Target/APARA/APARAInstrInfo.cpp,51,DivGuard,apara-div-guard,bool,true,APARA,"never execute a divide on a path where the source did not (early-ifcvt, MachineLICM) (2026-12-05; default on 2026-12-05, stepsets/divguard_20261205)"
+lib/Target/APARA/APARAInstrInfo.cpp,57,SpillMMO,apara-spill-mmo,bool,true,APARA,APARA: spill / reload instructions carry their stack-slot memory operand
+lib/Target/APARA/APARAInstrInfo.cpp,242,NoTrivialDisjoint,apara-no-trivial-disjoint,bool,false,APARA,APARA: measurement only -- switch the same-base disjointness hook off
+lib/Target/APARA/APARAInstrInfo.cpp,260,SWPGate,apara-swp-gate,bool,true,APARA,APARA B10: profitability gate for software pipelining
+lib/Target/APARA/APARAInstrInfo.cpp,262,SWPAssumeTC,apara-swp-assume-tc,unsigned,0,APARA,APARA B10 experiment: trip count the profitability gate assumes when it cannot prove one (0 = payback rule)
+lib/Target/APARA/APARAInstrInfo.cpp,264,SWPL0Disjoint,apara-swp-l0-disjoint,bool,false,APARA,APARA B10: the unpipelined height ignores order edges between provably disjoint memory accesses
+lib/Target/APARA/APARAInstrInfo.cpp,266,SWPMaxLive,apara-swp-maxlive,bool,false,APARA,APARA B10: count registers of a pipelined kernel as modulo MaxLive (values live at the same kernel cycle) instead of summing every value's II-windows (measured:
+lib/Target/APARA/APARAInstrInfo.cpp,269,SWPSpillCost,apara-swp-spill-cost,bool,false,APARA,APARA B10: kernels above 28 live words are judged with the II stretched by their spill stores / reloads
+lib/Target/APARA/APARAInstrInfo.cpp,271,SWPReport,apara-swp-report,bool,false,APARA,APARA B10: print each gate decision
+lib/Target/APARA/APARAInstrInfo.cpp,558,APARAFoldImm,apara-fold-imm,bool,true,APARA,APARA: fold `+ r $r0 imm10` constants into & | ^ * uses after MachineCombiner
+lib/Target/APARA/APARAJamPlan.cpp,52,JPTrace,apara-jam-plan-trace,bool,false,APARA,APARA: print every decision
+lib/Target/APARA/APARAJamPlan.cpp,53,JPFullFix,apara-jam-plan-full-fix,bool,true,APARA,"APARA: when the jam fully unrolls the outer loop (TC == F), do not touch the deleted loop (HIL B-LI)"
+lib/Target/APARA/APARAJamPlan.cpp,55,JPForward,apara-jam-plan-forward,bool,false,APARA,"APARA: after the jam, merge the copies' counters and forward stores to loads of the same location (measured 2026-11-25: worse -- gemm x0.448 -> x0.753, syr2k x0"
+lib/Target/APARA/APARAJamPlan.cpp,58,JPMerge,apara-jam-plan-merge,bool,true,APARA,"APARA: after the jam, merge the copies' equal counters, address arithmetic and identical loads"
+lib/Target/APARA/APARAJamPlan.cpp,60,JPForce,apara-jam-plan-force,unsigned,0,APARA,APARA measurement only: jam every candidate nest by this count when legal (no model)
+lib/Target/APARA/APARAJamPlan.cpp,62,JPLanes,apara-jam-lanes,bool,false,APARA,"APARA experiment: jam the outer loop of an inner reduction so that the copies fill the vector lanes (pixels side by side, the inner loop's values broadcast) and"
+lib/Target/APARA/APARAJamPlan.cpp,65,JPLanesMax,apara-jam-lanes-max,unsigned,16,APARA,APARA: largest lanes-mode jam count
+lib/Target/APARA/APARAJamPlan.cpp,66,JPMax,apara-jam-plan-max,unsigned,8,APARA,APARA: largest jam count
+lib/Target/APARA/APARALoadStoreMerge.cpp,35,EnableU256,apara-u256,bool,true,APARA,APARA: merge 4 aligned word loads / stores into $u256
+lib/Target/APARA/APARALoadStoreMerge.cpp,40,EnableU128,apara-u128,bool,false,APARA,APARA: also merge 2 aligned word accesses into $u128 (pairs)
+lib/Target/APARA/APARALoadStoreMerge.cpp,42,AllBlocksU256,apara-u256-all,bool,false,APARA,APARA: merge in every block (no memory-lane profitability test)
+lib/Target/APARA/APARALoadStoreMerge.cpp,44,StraightU256,apara-u256-straight,bool,false,APARA,APARA: merge outside loops too
+lib/Target/APARA/APARALoadStoreMerge.cpp,46,DebugU256,apara-u256-debug,bool,false,APARA,APARA: print per-block register pressure and $u256 merges
+lib/Target/APARA/APARALoopCost.cpp,30,LoopCostReport,apara-loop-cost-report,bool,false,APARA,APARA: print the loop cost model's estimate per innermost loop (analysis only)
+lib/Target/APARA/APARALoopCost.cpp,34,EstReport,apara-est-report,bool,false,APARA,APARA: print E = sum bundles x relative block frequency per function after bundling (analysis only)
+lib/Target/APARA/APARALoopReverse.cpp,31,LRFixInc,apara-loop-reverse-fix-inc,bool,false,APARA,APARA fix 2026-12-05: in-body uses of the counter update also take the mirrored index
+lib/Target/APARA/APARALoopReverse.cpp,33,LRIncOnly,apara-loop-reverse-inc-only,bool,false,APARA,APARA experiment: also reverse loops whose body uses only the counter update (needs its own gate)
+lib/Target/APARA/APARALoopReverse.cpp,35,LRScev,apara-loop-reverse-scev,bool,true,APARA,"APARA fix v4 2026-12-05: mirror EVERY in-loop value that is an affine recurrence of the loop ({a,+,b}: the counter, its update, j-2, 2*j, casts, addresses) by e"
+lib/Target/APARA/APARALoopReverse.cpp,38,LRAnyStep,apara-loop-reverse-any-step,bool,false,APARA,"APARA experiment (with -apara-loop-reverse-scev): also counters with constant step -2, -3, ..."
+lib/Target/APARA/APARALoopReverse.cpp,40,LRTrace,apara-loop-reverse-trace,bool,false,APARA,APARA: print decisions
+lib/Target/APARA/APARANarrowMul.cpp,26,NMTrace,apara-narrow-mul-trace,bool,false,APARA,APARA: print each rewrite
+lib/Target/APARA/APARAPadCopy.cpp,39,PCTrace,apara-pad-copy-trace,bool,false,APARA,APARA: print decisions
+lib/Target/APARA/APARAPostSched.cpp,19,APARASchedMulti,apara-sched-multi,bool,true,APARA,"APARA: per region, keep the list-scheduling priority whose dry run opens the fewest bundles"
+lib/Target/APARA/APARAPostSched.cpp,21,APARAPostSchedTie,apara-sched-tie,bool,true,APARA,APARA: a lane bound equal to the dependence height counts as resource-bound
+lib/Target/APARA/APARARebase.cpp,32,RebaseTrace,apara-rebase-trace,bool,false,APARA,print each L1 decision
+lib/Target/APARA/APARARebase.cpp,33,RebasePool,apara-rebase-pool,unsigned,APARAFacts::PoolRegs,APARA,L1: register pool size (machine model)
+lib/Target/APARA/APARARegisterInfo.cpp,23,APARACSR,apara-csr,unsigned,0,APARA,"APARA experiment: number of callee-saved registers (0, 4 = r22-r25, 8 = r18-r25)"
+lib/Target/APARA/APARARename.cpp,27,Rename,apara-rename,bool,true,APARA,APARA: post-RA renaming of registers reused inside a block (with -apara-post-sched)
+lib/Target/APARA/APARASafeLoadIfCvt.cpp,35,SLTrace,apara-safe-load-ifcvt-trace,bool,false,APARA,APARA: print decisions
+lib/Target/APARA/APARAStoreIfCvt.cpp,44,IfCvtStoresModel,apara-ifcvt-stores-model,unsigned,1,APARA,"APARA store if-conversion cost model: 1 = loop-level, always assumes overlapping iterations, 2 = overlap only when the loop can overlap (single exit + computabl"
+lib/Target/APARA/APARAStoreIfCvt.cpp,49,IfCvtStoresAll,apara-ifcvt-stores-all,bool,false,APARA,APARA experiment: convert every legal arm (no profitability check; measurement only)
+lib/Target/APARA/APARAStoreIfCvt.cpp,51,IfCvtStoresTrace,apara-ifcvt-stores-trace,bool,false,APARA,APARA: print each store if-conversion decision (expected bundles with / without the branch)
+lib/Target/APARA/APARATargetMachine.cpp,55,APARAUnrollPlan,apara-unroll-plan,bool,false,APARA,"APARA G2-b (2026-12-05): after -O2, fully unroll the constant-trip innermost loops one whole-program IMEM budget pays for, hottest per unit of growth first (off"
+lib/Target/APARA/APARATargetMachine.cpp,101,APARAUnswitch,apara-unswitch,bool,false,APARA,APARA step 3: non-trivial loop unswitching with the APARA clone budget (late loop optimisations)
+lib/Target/APARA/APARATargetMachine.cpp,103,APARAUnswitchInnermost,apara-unswitch-innermost,bool,true,APARA,with -apara-unswitch: only innermost loops (an invariant test costs a bundle per iteration there)
+lib/Target/APARA/APARATargetMachine.cpp,105,APARAUnswitchSkipBorderCopies,apara-unswitch-skip-border-copies,bool,true,APARA,with -apara-unswitch: never unswitch the border copies of the row split / border versioning
+lib/Target/APARA/APARATargetMachine.cpp,107,APARAUnswitchHybrid,apara-unswitch-hybrid,bool,false,APARA,with -apara-unswitch: early stage skips tests on enclosing counters; a second stage after border versioning takes what it left
+lib/Target/APARA/APARATargetMachine.cpp,110,APARAUnswitchAfterBV,apara-unswitch-after-bv,bool,false,APARA,with -apara-unswitch: run after APARA border versioning (vectorizer start)
+lib/Target/APARA/APARATargetMachine.cpp,112,APARAUnswitchAfterUnroll,apara-unswitch-after-unroll,bool,false,APARA,with -apara-unswitch: run at the end of the loop optimisations (after full unrolling)
+lib/Target/APARA/APARATargetMachine.cpp,168,APARACodegenNoProfile,apara-codegen-ignore-profile,bool,false,APARA,"APARA PART A experiment: drop branch weights (!prof) before the code generator, so switch lowering, block placement and tail duplication use static probabilitie"
+lib/Target/APARA/APARATargetMachine.cpp,227,APARAWidenNSWOpt,apara-widen-nsw,bool,false,APARA,"APARA IPB step 3: 32-bit nsw / sdiv / srem / logic webs computed in 64 bits, no wrap casts (APARAWidenNSW.cpp; owner decision 2026-11-21: casts after nsw arithm"
+lib/Target/APARA/APARATargetMachine.cpp,230,APARARangeCmpOpt,apara-range-cmp,bool,true,APARA,
+lib/Target/APARA/APARATargetMachine.cpp,234,APARAShortLoopInterleave,apara-short-loop-interleave,unsigned,0,APARA,
+lib/Target/APARA/APARATargetMachine.cpp,236,APARAWordGatherOpt,apara-word-gather,bool,false,APARA,
+lib/Target/APARA/APARATargetMachine.cpp,238,APARANonNegCmpOpt,apara-nonneg-cmp,bool,false,APARA,APARA IPB: 64-bit relational compares of two proven non-negative values as (a - b) vs 0 (one operation instead of the overflow-safe chain; APARANonNegCmp.cpp)
+lib/Target/APARA/APARATargetMachine.cpp,326,APARAVLIWSched,apara-vliw-sched,bool,false,APARA,APARA: use LLVM's VLIW machine scheduler before register allocation
+lib/Target/APARA/APARATargetMachine.cpp,425,APARAAccumPlanPost,apara-accum-plan-post,bool,false,APARA,"APARA experiment: the accumulator planner decides after the vectoriser, only for loops left scalar"
+lib/Target/APARA/APARATargetMachine.cpp,429,APARAFoldAfterUnroll,apara-fold-after-unroll,bool,false,APARA,APARA experiment: ConstraintElimination + CorrelatedValuePropagation + SCCP + SimplifyCFG after the loop optimisations
+lib/Target/APARA/APARATargetMachine.cpp,431,APARABorderIRCE,apara-border-irce,bool,false,APARA,APARA experiment: run IRCE after border versioning (index-set splitting of guards on the own counter)
+lib/Target/APARA/APARAUnrollPlan.cpp,56,APARAUnrollPlanTrace,apara-unroll-plan-trace,bool,false,APARA,print every -apara-unroll-plan candidate and decision
+lib/Target/APARA/APARAWholeProgram.cpp,25,WPTrace,apara-whole-program-trace,bool,false,APARA,APARA: print each decision
+lib/Target/APARA/APARAWidenNSW.cpp,54,WidenTrace,apara-widen-nsw-trace,bool,false,APARA,print each widen-nsw decision
+lib/Target/APARA/APARAWidenNSW.cpp,56,RuleM2,apara-widen-m2,bool,true,APARA,widen-nsw v4 M2: induction variables are leaves
+lib/Target/APARA/APARAWidenNSW.cpp,57,RuleM3,apara-widen-m3,bool,true,APARA,widen-nsw v4 M3: compare forms (orig. predicate vs 0)
+lib/Target/APARA/APARAWidenNSW.cpp,58,RuleM4,apara-widen-m4,bool,true,APARA,widen-nsw v4 M4: constant materialisation cost
+lib/Target/APARA/APARAWidenNSW.cpp,59,RuleM5,apara-widen-m5,bool,true,APARA,"widen-nsw v4 M5: known-extended uses, load leaf cost"
+lib/Target/APARA/APARAWidenNSW.cpp,60,RuleV4b,apara-widen-v4b,bool,false,APARA,widen-nsw v4b: credit the operand casts of member sdiv / srem
+lib/Target/APARA/APARAWidenNSW.cpp,62,RuleM5c,apara-widen-m5c,bool,true,APARA,widen-nsw v4 M5c: no saving for a value whose bit 31 is known zero
+lib/Target/APARA/APARAWidenNSW.cpp,64,RuleV4c,apara-widen-v4c,bool,true,APARA,widen-nsw v4c: widen a division whose operand casts are the web's saving
+lib/Target/APARA/APARAWidenNSW.cpp,66,RuleM6,apara-widen-m6,bool,true,APARA,widen-nsw v4 M6: saving of at least one instruction per call
+lib/Target/APARA/APARAWidenNSW.cpp,68,RuleM5b,apara-widen-m5b,bool,true,APARA,widen-nsw v4 M5b: a load leaf pays for the equality tests it reaches
+lib/Target/APARA/APARAWordGather.cpp,42,WGTrace,apara-word-gather-trace,bool,false,APARA,APARA HIL 3b: print each byte gather turned into word loads
+lib/Target/APARA/APARAWordGather.cpp,44,WGMinBytes,apara-word-gather-min,unsigned,4,APARA,APARA HIL 3b: fewest gathered bytes worth a rewrite
+lib/Target/APARA/APARAWordGather.cpp,47,WGColumns,apara-word-gather-columns,bool,false,APARA,APARA MACRO 3c: groups of column gathers (byte d at P + t + d*RS) -> row word loads + 8x8 byte transpose
+lib/Transforms/AggressiveInstCombine/AggressiveInstCombine.cpp,46,MaxInstrsToScan,aggressive-instcombine-max-scan-instrs,unsigned,64,C?,Max number of instructions to scan for aggressive instcombine.
+lib/Transforms/IPO/CalledValuePropagation.cpp,38,MaxFunctionsPerValue,cvp-max-functions-per-value,unsigned,4,F?,The maximum number of functions to track per lattice value
+lib/Transforms/IPO/FunctionAttrs.cpp,91,EnableNonnullArgPropagation,enable-nonnull-arg-prop,bool,true,F?,Try to propagate nonnull argument attributes from callsites to caller functions.
+lib/Transforms/IPO/FunctionAttrs.cpp,104,DisableThinLTOPropagation,disable-thinlto-funcattrs,bool,true,F?,Don't propagate function-attrs in thinLTO
+lib/Transforms/IPO/FunctionSpecialization.cpp,32,ForceSpecialization,force-specialization,bool,false,F?,Force function specialization for every call site with a constant argument
+lib/Transforms/IPO/FunctionSpecialization.cpp,37,MaxClones,funcspec-max-clones,unsigned,3,F?,The maximum number of clones allowed for a single function specialization
+lib/Transforms/IPO/FunctionSpecialization.cpp,42,MaxDiscoveryIterations,funcspec-max-discovery-iterations,unsigned,100,C?,The maximum number of iterations allowed when searching for transitive phis
+lib/Transforms/IPO/FunctionSpecialization.cpp,49,MaxIncomingPhiValues,funcspec-max-incoming-phi-values,unsigned,8,F?,The maximum number of incoming values a PHI node can have to be considered during the specialization bonus estimation
+lib/Transforms/IPO/FunctionSpecialization.cpp,54,MaxBlockPredecessors,funcspec-max-block-predecessors,unsigned,2,C?,The maximum number of predecessors a basic block can have to be considered during the estimation of dead code
+lib/Transforms/IPO/FunctionSpecialization.cpp,59,MinFunctionSize,funcspec-min-function-size,unsigned,300,F?,Don't specialize functions that have less than this number of instructions
+lib/Transforms/IPO/FunctionSpecialization.cpp,64,MaxCodeSizeGrowth,funcspec-max-codesize-growth,unsigned,3,F?,Maximum codesize growth allowed per function
+lib/Transforms/IPO/FunctionSpecialization.cpp,68,MinCodeSizeSavings,funcspec-min-codesize-savings,unsigned,20,F?,Reject specializations whose codesize savings are less than thismuch percent of the original function size
+lib/Transforms/IPO/FunctionSpecialization.cpp,73,MinLatencySavings,funcspec-min-latency-savings,unsigned,40,F?,Reject specializations whose latency savings are less than thismuch percent of the original function size
+lib/Transforms/IPO/FunctionSpecialization.cpp,78,MinInliningBonus,funcspec-min-inlining-bonus,unsigned,300,F?,Reject specializations whose inlining bonus is less than thismuch percent of the original function size
+lib/Transforms/IPO/FunctionSpecialization.cpp,83,SpecializeOnAddress,funcspec-on-address,bool,false,F?,Enable function specialization on the address of global values
+lib/Transforms/IPO/FunctionSpecialization.cpp,91,SpecializeLiteralConstant,funcspec-for-literal-constant,bool,false,F?,Enable specialization of functions that take a literal constant as an argument
+lib/Transforms/IPO/GlobalDCE.cpp,33,ClEnableVFE,enable-vfe,bool,true,F?,Enable virtual function elimination
+lib/Transforms/IPO/GlobalOpt.cpp,93,EnableColdCCStressTest,enable-coldcc-stress-test,bool,false,F?,Enable stress test of coldcc by adding calling conv to all internal functions.
+lib/Transforms/IPO/GlobalOpt.cpp,99,ColdCCRelFreq,coldcc-rel-freq,int,2,F?,"Maximum block frequency, expressed as a percentage of caller's entry frequency, for a call site to be considered cold for enablingcoldcc"
+lib/Transforms/IPO/Inliner.cpp,73,IntraSCCCostMultiplier,intra-scc-cost-multiplier,int,2,C?,Cost multiplier to multiply onto inlined call sites where the new call was previously an intra-SCC call (not relevant when the original call was already intra-S
+lib/Transforms/IPO/Inliner.cpp,87,KeepAdvisorForPrinting,keep-inline-advisor-for-printing,bool,false,F?,
+lib/Transforms/IPO/Inliner.cpp,91,EnablePostSCCAdvisorPrinting,enable-scc-inline-advisor-printing,bool,false,F?,
+lib/Transforms/IPO/Inliner.cpp,103,CGSCCInlineReplayScope,cgscc-inline-replay-scope,ReplayInlinerSettings::Scope,ReplayInlinerSettings::Scope::Function,F?,Whether inline replay should be applied to the entire Module or just the Functions (default) that are present as callers in remarks during cgscc inlining.
+lib/Transforms/IPO/Inliner.cpp,116,CGSCCInlineReplayFallback,cgscc-inline-replay-fallback,ReplayInlinerSettings::Fallback,ReplayInlinerSettings::Fallback::Original,F?,"How cgscc inline replay treats sites that don't come from the replay. Original: defers to original advisor, AlwaysInline: inline all sites not in replay, NeverI"
+lib/Transforms/IPO/Inliner.cpp,133,CGSCCInlineReplayFormat,cgscc-inline-replay-format,CallSiteFormat::Format,CallSiteFormat::Format::LineColumnDiscriminator,F?,How cgscc inline replay file is formatted
+lib/Transforms/IPO/OpenMPOpt.cpp,69,DisableOpenMPOptimizations,openmp-opt-disable,bool,false,F?,Disable OpenMP specific optimizations.
+lib/Transforms/IPO/OpenMPOpt.cpp,73,EnableParallelRegionMerging,openmp-opt-enable-merging,bool,false,F?,Enable the OpenMP region merging optimization.
+lib/Transforms/IPO/OpenMPOpt.cpp,78,DisableInternalization,openmp-opt-disable-internalization,bool,false,F?,Disable function internalization.
+lib/Transforms/IPO/OpenMPOpt.cpp,83,DeduceICVValues,openmp-deduce-icv-values,bool,false,F?,
+lib/Transforms/IPO/OpenMPOpt.cpp,85,PrintICVValues,openmp-print-icv-values,bool,false,F?,
+lib/Transforms/IPO/OpenMPOpt.cpp,87,PrintOpenMPKernels,openmp-print-gpu-kernels,bool,false,F?,
+lib/Transforms/IPO/OpenMPOpt.cpp,90,HideMemoryTransferLatency,openmp-hide-memory-transfer-latency,bool,false,F?,[WIP] Tries to hide the latency of host to device memory transfers
+lib/Transforms/IPO/OpenMPOpt.cpp,96,DisableOpenMPOptDeglobalization,openmp-opt-disable-deglobalization,bool,false,F?,Disable OpenMP optimizations involving deglobalization.
+lib/Transforms/IPO/OpenMPOpt.cpp,101,DisableOpenMPOptSPMDization,openmp-opt-disable-spmdization,bool,false,F?,Disable OpenMP optimizations involving SPMD-ization.
+lib/Transforms/IPO/OpenMPOpt.cpp,106,DisableOpenMPOptFolding,openmp-opt-disable-folding,bool,false,F?,Disable OpenMP optimizations involving folding.
+lib/Transforms/IPO/OpenMPOpt.cpp,111,DisableOpenMPOptStateMachineRewrite,openmp-opt-disable-state-machine-rewrite,bool,false,F?,Disable OpenMP optimizations that replace the state machine.
+lib/Transforms/IPO/OpenMPOpt.cpp,116,DisableOpenMPOptBarrierElimination,openmp-opt-disable-barrier-elimination,bool,false,F?,Disable OpenMP optimizations that eliminate barriers.
+lib/Transforms/IPO/OpenMPOpt.cpp,121,PrintModuleAfterOptimizations,openmp-opt-print-module-after,bool,false,F?,Print the current module after OpenMP optimizations.
+lib/Transforms/IPO/OpenMPOpt.cpp,126,PrintModuleBeforeOptimizations,openmp-opt-print-module-before,bool,false,F?,Print the current module before OpenMP optimizations.
+lib/Transforms/IPO/OpenMPOpt.cpp,131,AlwaysInlineDeviceFunctions,openmp-opt-inline-device,bool,false,F?,Inline all applicible functions on the device.
+lib/Transforms/IPO/OpenMPOpt.cpp,136,EnableVerboseRemarks,openmp-opt-verbose-remarks,bool,false,F?,Enables more verbose remarks.
+lib/Transforms/IPO/OpenMPOpt.cpp,141,SetFixpointIterations,openmp-opt-max-iterations,unsigned,256,C?,Maximal number of attributor iterations.
+lib/Transforms/IPO/OpenMPOpt.cpp,146,SharedMemoryLimit,openmp-opt-shared-limit,unsigned,std::numeric_limits<unsigned>::max(),C?,Maximum amount of shared memory to use.
+lib/Transforms/IPO/SCCP.cpp,46,FuncSpecMaxIters,funcspec-max-iters,unsigned,10,C?,The maximum number of iterations function specialization is run
+lib/Transforms/IPO/SampleProfileProbe.cpp,42,VerifyPseudoProbe,verify-pseudo-probe,bool,false,F?,Do pseudo probe verification
+lib/Transforms/IPO/SampleProfileProbe.cpp,50,UpdatePseudoProbe,update-pseudo-probe,bool,true,F?,Update pseudo probe distribution factor
+lib/Transforms/IPO/WholeProgramDevirt.cpp,141,ClThreshold,wholeprogramdevirt-branch-funnel-threshold,unsigned,10,F?,Maximum number of call targets per call site to enable branch funnels
+lib/Transforms/InstCombine/InstCombineCalls.cpp,86,GuardWideningWindow,instcombine-guard-widening-window,unsigned,3,F?,How wide an instruction window to bypass looking for another guard
+lib/Transforms/InstCombine/InstCombineLoadStoreAlloca.cpp,34,MaxCopiedFromConstantUsers,instcombine-max-copied-from-constant-users,unsigned,300,F?,Maximum users to visit in copy from constant transform
+lib/Transforms/InstCombine/InstCombineLoadStoreAlloca.cpp,40,EnableInferAlignmentPass,enable-infer-alignment-pass,bool,true,F?,"Enable the InferAlignment pass, disabling alignment inference in InstCombine"
+lib/Transforms/InstCombine/InstCombineNegator.cpp,87,NegatorEnabled,instcombine-negator-enabled,bool,true,F?,Should we attempt to sink negations?
+lib/Transforms/InstCombine/InstCombineNegator.cpp,91,NegatorMaxDepth,instcombine-negator-max-depth,unsigned,NegatorDefaultMaxDepth,C?,What is the maximal lookup depth when trying to check for viability of negation sinking.
+lib/Transforms/InstCombine/InstCombinePHI.cpp,30,MaxNumPhis,instcombine-max-num-phis,unsigned,512,F?,Maximum number phis to handle in intptr/ptrint folding
+lib/Transforms/InstCombine/InstCombineSimplifyDemanded.cpp,27,VerifyKnownBits,instcombine-verify-known-bits,bool,false,F?,Verify that computeKnownBits() and SimplifyDemandedBits() are consistent
+lib/Transforms/InstCombine/InstructionCombining.cpp,133,EnableCodeSinking,instcombine-code-sinking,bool,true,F?,Enable code sinking
+lib/Transforms/InstCombine/InstructionCombining.cpp,137,MaxSinkNumUsers,instcombine-max-sink-users,unsigned,32,F?,Maximum number of undroppable users for instruction sinking
+lib/Transforms/InstCombine/InstructionCombining.cpp,141,MaxArraySize,instcombine-maxarray-size,unsigned,1024,F?,Maximum array size considered when doing a combine
+lib/Transforms/InstCombine/InstructionCombining.cpp,152,ShouldLowerDbgDeclare,instcombine-lower-dbg-declare,unsigned,true,F?,
+lib/Transforms/Scalar/ADCE.cpp,65,RemoveControlFlowFlag,adce-remove-control-flow,bool,true,F?,
+lib/Transforms/Scalar/ADCE.cpp,70,RemoveLoops,adce-remove-loops,bool,false,F?,
+lib/Transforms/Scalar/ConstantHoisting.cpp,80,ConstHoistWithBlockFrequency,consthoist-with-block-frequency,bool,true,F?,Enable the use of the block frequency analysis to reduce the chance to execute const materialization more frequently than without hoisting.
+lib/Transforms/Scalar/ConstantHoisting.cpp,86,ConstHoistGEP,consthoist-gep,bool,false,F?,Try hoisting constant gep expressions
+lib/Transforms/Scalar/ConstantHoisting.cpp,90,MinNumOfDependentToRebase,consthoist-min-num-to-rebase,unsigned,0,F?,Do not rebase if number of dependent constants of a Base is less than this number.
+lib/Transforms/Scalar/ConstraintElimination.cpp,55,MaxRows,constraint-elimination-max-rows,unsigned,500,F?,Maximum number of rows to keep in constraint system
+lib/Transforms/Scalar/ConstraintElimination.cpp,59,DumpReproducers,constraint-elimination-dump-reproducers,bool,false,F?,Dump IR to reproduce successful transformations.
+lib/Transforms/Scalar/CorrelatedValuePropagation.cpp,50,CanonicalizeICmpPredicatesToUnsigned,canonicalize-icmp-predicates-to-unsigned,bool,true,F?,Enables canonicalization of signed relational predicates to unsigned (e.g. sgt => ugt)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,109,EnablePartialOverwriteTracking,enable-dse-partial-overwrite-tracking,bool,true,F?,Enable partial-overwrite tracking in DSE
+lib/Transforms/Scalar/DeadStoreElimination.cpp,114,EnablePartialStoreMerging,enable-dse-partial-store-merging,bool,true,F?,Enable partial store merging in DSE
+lib/Transforms/Scalar/DeadStoreElimination.cpp,119,MemorySSAScanLimit,dse-memoryssa-scanlimit,unsigned,150,C?,The number of memory instructions to scan for dead store elimination (default = 150)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,123,MemorySSAUpwardsStepLimit,dse-memoryssa-walklimit,unsigned,90,C?,The maximum number of steps while walking upwards to find MemoryDefs that may be killed (default = 90)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,128,MemorySSAPartialStoreLimit,dse-memoryssa-partial-store-limit,unsigned,5,C?,The maximum number candidates that only partially overwrite the killing MemoryDef to consider (default = 5)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,134,MemorySSADefsPerBlockLimit,dse-memoryssa-defs-per-block-limit,unsigned,5000,C?,The number of MemoryDefs we consider as candidates to eliminated other stores per basic block (default = 5000)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,139,MemorySSASameBBStepCost,dse-memoryssa-samebb-cost,unsigned,1,F?,The cost of a step in the same basic block as the killing MemoryDef(default = 1)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,145,MemorySSAOtherBBStepCost,dse-memoryssa-otherbb-cost,unsigned,5,F?,The cost of a step in a different basic block than the killing MemoryDef(default = 5)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,152,MemorySSAPathCheckLimit,dse-memoryssa-path-check-limit,unsigned,50,C?,The maximum number of blocks to check when trying to prove that all paths to an exit go through a killing block (default = 50)
+lib/Transforms/Scalar/DeadStoreElimination.cpp,163,OptimizeMemorySSA,dse-optimize-memoryssa,bool,true,F?,Allow DSE to optimize memory accesses.
+lib/Transforms/Scalar/EarlyCSE.cpp,76,EarlyCSEMssaOptCap,earlycse-mssa-optimization-cap,unsigned,500,C?,"Enable imprecision in EarlyCSE in pathological cases, in exchange for faster compile. Caps the MemorySSA clobbering calls."
+lib/Transforms/Scalar/EarlyCSE.cpp,81,EarlyCSEDebugHash,earlycse-debug-hash,bool,false,F?,Perform extra assertion checking to verify that SimpleValue's hash function is well-behaved w.r.t. its isEqual predicate
+lib/Transforms/Scalar/Float2Int.cpp,44,MaxIntegerBW,float2int-max-integer-bw,unsigned,64,F?,Max integer bitwidth to consider in float2int(default=64)
+lib/Transforms/Scalar/GVN.cpp,107,GVNEnablePRE,enable-pre,bool,true,F?,
+lib/Transforms/Scalar/GVN.cpp,113,GVNPRESkipIVStep,gvn-pre-skip-iv-step,bool,false,F?,Do not scalar-PRE the step of a loop counter (keeps the induction recognisable)
+lib/Transforms/Scalar/GVN.cpp,115,GVNEnableLoadPRE,enable-load-pre,bool,true,F?,
+lib/Transforms/Scalar/GVN.cpp,116,GVNEnableLoadInLoopPRE,enable-load-in-loop-pre,bool,true,F?,
+lib/Transforms/Scalar/GVN.cpp,118,GVNEnableSplitBackedgeInLoadPRE,enable-split-backedge-in-load-pre,bool,false,F?,
+lib/Transforms/Scalar/GVN.cpp,121,GVNEnableMemDep,enable-gvn-memdep,bool,true,F?,
+lib/Transforms/Scalar/GVN.cpp,123,MaxNumDeps,gvn-max-num-deps,uint32_t,100,F?,Max number of dependences to attempt Load PRE (default = 100)
+lib/Transforms/Scalar/GVN.cpp,128,MaxBBSpeculations,gvn-max-block-speculations,uint32_t,600,C?,Max number of blocks we're willing to speculate on (and recurse into) when deducing if a value is fully available or not in GVN (default = 600)
+lib/Transforms/Scalar/GVN.cpp,134,MaxNumVisitedInsts,gvn-max-num-visited-insts,uint32_t,100,F?,Max number of visited instructions when trying to find dominating value of select dependency (default = 100)
+lib/Transforms/Scalar/GVN.cpp,139,MaxNumInsnsPerBlock,gvn-max-num-insns,uint32_t,100,C?,Max number of instructions to scan in each basic block in GVN (default = 100)
+lib/Transforms/Scalar/IndVarSimplify.cpp,93,ReplaceExitValue,replexitval,ReplaceExitVal,OnlyCheapRepl,F?,Choose the strategy to replace exit value in IndVarSimplify
+lib/Transforms/Scalar/IndVarSimplify.cpp,109,UsePostIncrementRanges,indvars-post-increment-ranges,bool,true,F?,Use post increment control-dependent ranges in IndVarSimplify
+lib/Transforms/Scalar/IndVarSimplify.cpp,114,DisableLFTR,disable-lftr,bool,false,F?,Disable Linear Function Test Replace optimization
+lib/Transforms/Scalar/IndVarSimplify.cpp,118,LoopPredication,indvars-predicate-loops,bool,true,F?,Predicate conditions in read only loops
+lib/Transforms/Scalar/IndVarSimplify.cpp,122,AllowIVWidening,indvars-widen-indvars,bool,true,F?,Allow widening of indvars to eliminate s/zext
+lib/Transforms/Scalar/JumpThreading.cpp,88,BBDuplicateThreshold,jump-threading-threshold,unsigned,6,C?,Max block size to duplicate for jump threading
+lib/Transforms/Scalar/JumpThreading.cpp,93,ImplicationSearchThreshold,jump-threading-implication-search-threshold,unsigned,3,C?,The number of predecessors to search for a stronger condition to use to thread over a weaker condition
+lib/Transforms/Scalar/JumpThreading.cpp,100,PhiDuplicateThreshold,jump-threading-phi-threshold,unsigned,76,F?,Max PHIs in BB to duplicate for jump threading
+lib/Transforms/Scalar/JumpThreading.cpp,105,ThreadAcrossLoopHeaders,jump-threading-across-loop-headers,bool,false,F?,"Allow JumpThreading to thread across loop headers, for testing"
+lib/Transforms/Scalar/LICM.cpp,115,DisablePromotion,disable-licm-promotion,bool,false,F?,Disable memory promotion in LICM pass
+lib/Transforms/Scalar/LICM.cpp,119,ControlFlowHoisting,licm-control-flow-hoisting,bool,false,F?,Enable control flow (and PHI) hoisting in LICM
+lib/Transforms/Scalar/LICM.cpp,123,SingleThread,licm-force-thread-model-single,bool,false,F?,Force thread model single in LICM pass
+lib/Transforms/Scalar/LICM.cpp,127,MaxNumUsesTraversed,licm-max-num-uses-traversed,uint32_t,8,F?,Max num uses visited for identifying load invariance in loop using invariant start (default = 8)
+lib/Transforms/Scalar/LICM.cpp,132,FPAssociationUpperLimit,licm-max-num-fp-reassociations,unsigned,5U,C?,Set upper limit for the number of transformations performed during a single round of hoisting the reassociated expressions.
+lib/Transforms/Scalar/LoopDeletion.cpp,40,EnableSymbolicExecution,loop-deletion-enable-symbolic-execution,bool,true,F?,Break backedge through symbolic execution of 1st iteration attempting to prove that the backedge is never taken
+lib/Transforms/Scalar/LoopDistribute.cpp,87,LDistVerify,loop-distribute-verify,bool,false,F?,Turn on DominatorTree and LoopInfo verification after Loop Distribution
+lib/Transforms/Scalar/LoopDistribute.cpp,93,DistributeNonIfConvertible,loop-distribute-non-if-convertible,bool,false,F?,Whether to distribute into a loop that may not be if-convertible by the loop vectorizer
+lib/Transforms/Scalar/LoopDistribute.cpp,99,DistributeSCEVCheckThreshold,loop-distribute-scev-check-threshold,unsigned,8,F?,The maximum number of SCEV checks allowed for Loop Distribution
+lib/Transforms/Scalar/LoopDistribute.cpp,104,PragmaDistributeSCEVCheckThreshold,loop-distribute-scev-check-threshold-with-pragma,unsigned,128,F?,The maximum number of SCEV checks allowed for Loop Distribution for loop marked with #pragma clang loop distribute(enable)
+lib/Transforms/Scalar/LoopDistribute.cpp,111,EnableLoopDistribute,enable-loop-distribute,bool,false,F?,"Enable the new, experimental LoopDistribution Pass"
+lib/Transforms/Scalar/LoopIdiomRecognize.cpp,110,DisableLIRPAll,disable-,"bool, true",false,F?,Options to disable Loop Idiom Recognize Pass.
+lib/Transforms/Scalar/LoopIdiomRecognize.cpp,117,DisableLIRPMemset,disable-,"bool, true",false,F?,"Proceed with loop idiom recognize pass, but do not convert loop(s) to memset."
+lib/Transforms/Scalar/LoopIdiomRecognize.cpp,125,DisableLIRPMemcpy,disable-,"bool, true",false,F?,"Proceed with loop idiom recognize pass, but do not convert loop(s) to memcpy."
+lib/Transforms/Scalar/LoopIdiomRecognize.cpp,132,UseLIRCodeSizeHeurs,use-lir-code-size-heurs,bool,true,F?,Use loop idiom recognition code size heuristics when compilingwith -Os/-Oz
+lib/Transforms/Scalar/LoopLoadElimination.cpp,69,CheckPerElim,runtime-check-per-loop-load-elim,unsigned,1,F?,Max number of memchecks allowed per eliminated load on average
+lib/Transforms/Scalar/LoopLoadElimination.cpp,74,LoadElimSCEVCheckThreshold,loop-load-elimination-scev-check-threshold,unsigned,8,F?,The maximum number of SCEV checks allowed for Loop Load Elimination
+lib/Transforms/Scalar/LoopRotation.cpp,33,DefaultRotationThreshold,rotation-max-header-size,unsigned,16,F?,The default maximum header size for automatic loop rotation
+lib/Transforms/Scalar/LoopRotation.cpp,37,PrepareForLTOOption,rotation-prepare-for-lto,bool,false,F?,Run loop-rotation in the prepare-for-lto stage. This option should be used for testing only.
+lib/Transforms/Scalar/LoopSimplifyCFG.cpp,38,EnableTermFolding,enable-loop-simplifycfg-term-folding,bool,true,F?,
+lib/Transforms/Scalar/LoopSink.cpp,56,SinkFrequencyPercentThreshold,sink-freq-percent-threshold,unsigned,90,F?,Do not sink instructions that require cloning unless they execute less than this percent of the time.
+lib/Transforms/Scalar/LoopSink.cpp,61,MaxNumberOfUseBBsForSinking,max-uses-for-sinking,unsigned,30,C?,Do not sink instructions that have too many uses.
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,148,EnablePhiElim,enable-lsr-phielim,bool,true,F?,Enable LSR phi elimination
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,153,InsnsCost,lsr-insns-cost,bool,true,F?,Add instruction count to a LSR cost model
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,158,LSRExpNarrow,lsr-exp-narrow,bool,false,F?,Narrow LSR complex solution using expectation of registers number
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,165,FilterSameScaledReg,lsr-filter-same-scaled-reg,bool,true,C?,Narrow LSR search space by filtering non-optimal formulae with the same ScaledReg and Scale
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,170,PreferredAddresingMode,lsr-preferred-addressing-mode,TTI::AddressingModeKind,TTI::AMK_None,F?,A flag that overrides the target's preferred addressing mode.
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,183,ComplexityLimit,lsr-complexity-limit,unsigned,std::numeric_limits<uint16_t>::max(),C?,LSR search space complexity limit
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,188,SetupCostDepthLimit,lsr-setupcost-depth-limit,unsigned,7,C?,The limit on recursion depth for LSRs setup cost
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,196,AllowDropSolutionIfLessProfitable,lsr-drop-solution,bool,false,F?,Attempt to drop solution if it is less profitable
+lib/Transforms/Scalar/LoopStrengthReduce.cpp,205,StressIVChain,stress-ivchain,bool,false,F?,Stress test LSR IV chains
+lib/Transforms/Scalar/LoopUnrollPass.cpp,84,UnrollOptSizeThreshold,unroll-optsize-threshold,unsigned,0,F?,The cost threshold for loop unrolling when optimizing for size
+lib/Transforms/Scalar/LoopUnrollPass.cpp,94,UnrollMaxPercentThresholdBoost,unroll-max-percent-threshold-boost,unsigned,400,C?,The maximum 'boost' (represented as a percentage >= 100) applied to the threshold when aggressively unrolling a loop due to the dynamic cost savings. If complet
+lib/Transforms/Scalar/LoopUnrollPass.cpp,103,UnrollMaxIterationsCountToAnalyze,unroll-max-iteration-count-to-analyze,unsigned,10,C?,Don't allow loop unrolling to simulate more than this number ofiterations when checking full unroll profitability
+lib/Transforms/Scalar/LoopUnrollPass.cpp,137,UnrollMaxUpperBound,unroll-max-upperbound,unsigned,8,F?,The max of trip count upper bound that is considered in unrolling
+lib/Transforms/Scalar/LoopUnrollPass.cpp,142,PragmaUnrollThreshold,pragma-unroll-threshold,unsigned,16 * 1024,C?,Unrolled size limit for loops with an unroll(full) or unroll_count pragma.
+lib/Transforms/Scalar/LoopUnrollPass.cpp,147,FlatLoopTripCountThreshold,flat-loop-tripcount-threshold,unsigned,5,F?,"If the runtime tripcount for the loop is lower than the threshold, the loop is considered as flat and will be less aggressively unrolled."
+lib/Transforms/Scalar/LoopUnrollPass.cpp,166,UnrollThresholdAggressive,unroll-threshold-aggressive,unsigned,300,F?,Threshold (max size of unrolled loop) to use in aggressive (O3) optimizations
+lib/Transforms/Scalar/LoopUnrollPass.cpp,170,UnrollThresholdDefault,unroll-threshold-default,unsigned,150,F?,"Default threshold (max size of unrolled loop), used in all but O3 optimizations"
+lib/Transforms/Scalar/LowerExpectIntrinsic.cpp,48,LikelyBranchWeight,likely-branch-weight,uint32_t,2000,F?,Weight of the branch likely to be taken (default = 2000)
+lib/Transforms/Scalar/LowerExpectIntrinsic.cpp,51,UnlikelyBranchWeight,unlikely-branch-weight,uint32_t,1,F?,Weight of the branch unlikely to be taken (default = 1)
+lib/Transforms/Scalar/Reassociate.cpp,74,UseCSELocalOpt,-use-cse-local,bool,true,F?,Only reorder expressions within a basic block when exposing CSE opportunities
+lib/Transforms/Scalar/SROA.cpp,121,SROAStrictInbounds,sroa-strict-inbounds,bool,false,F?,
+lib/Transforms/Scalar/SROA.cpp,124,SROASkipMem2Reg,sroa-skip-mem2reg,bool,false,F?,
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,85,EnableNonTrivialUnswitch,enable-nontrivial-unswitch,bool,false,F?,Forcibly enables non-trivial loop unswitching rather than following the configuration passed into the pass.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,90,UnswitchThreshold,unswitch-threshold,int,50,F?,The cost threshold for unswitching a loop.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,105,EnableUnswitchCostMultiplier,enable-unswitch-cost-multiplier,bool,true,F?,Enable unswitch cost multiplier that prohibits exponential explosion in nontrivial unswitch.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,109,UnswitchSiblingsToplevelDiv,unswitch-siblings-toplevel-div,int,2,F?,Toplevel siblings divisor for cost multiplier.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,112,UnswitchNumInitialUnscaledCandidates,unswitch-num-initial-unscaled-candidates,int,8,F?,Number of unswitch candidates that are ignored when calculating cost multiplier.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,116,UnswitchGuards,simple-loop-unswitch-guards,bool,true,F?,"If enabled, simple loop unswitching will also consider llvm.experimental.guard intrinsics as unswitch candidates."
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,120,DropNonTrivialImplicitNullChecks,simple-loop-unswitch-drop-non-trivial-implicit-null-checks,bool,false,F?,"If enabled, drop make.implicit metadata in unswitched implicit null checks to save time analyzing if we can keep it."
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,125,MSSAThreshold,simple-loop-unswitch-memoryssa-threshold,unsigned,100,F?,Max number of memory uses to explore during partial unswitching analysis
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,130,FreezeLoopUnswitchCond,freeze-loop-unswitch-cond,bool,true,F?,"If enabled, the freeze instruction will be added to condition of loop unswitch to prevent miscompilation."
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,135,InjectInvariantConditions,simple-loop-unswitch-inject-invariant-conditions,bool,true,F?,Whether we should inject new invariants and unswitch them to eliminate some existing (non-invariant) conditions.
+lib/Transforms/Scalar/SimpleLoopUnswitch.cpp,141,InjectInvariantConditionHotnesThreshold,simple-loop-unswitch-inject-invariant-condition-hotness-threshold,unsigned,16,F?,Only try to inject loop invariant conditions and unswitch on them to eliminate branches that are not-taken 1/<this option> times or less.
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,51,UserBonusInstThreshold,bonus-inst-threshold,unsigned,1,F?,Control the number of bonus instructions (default = 1)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,55,UserKeepLoops,keep-loops,bool,true,F?,Preserve canonical loop structure (default = true)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,59,UserSwitchRangeToICmp,switch-range-to-icmp,bool,false,F?,Convert switches into an integer range comparison (default = false)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,64,UserSwitchToLookup,switch-to-lookup,bool,false,F?,Convert switches to lookup tables (default = false)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,68,UserForwardSwitchCond,forward-switch-cond,bool,false,F?,Forward switch condition to phi ops (default = false)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,72,UserHoistCommonInsts,hoist-common-insts,bool,false,F?,hoist common instructions (default = false)
+lib/Transforms/Scalar/SimplifyCFGPass.cpp,76,UserSinkCommonInsts,sink-common-insts,bool,false,F?,Sink common instructions (default = false)
+lib/Transforms/Scalar/SpeculativeExecution.cpp,81,SpecExecMaxSpeculationCost,spec-exec-max-speculation-cost,unsigned,7,C?,Speculative execution is not applied to basic blocks where the cost of the instructions to speculatively execute exceeds this limit.
+lib/Transforms/Scalar/SpeculativeExecution.cpp,91,SpecExecMaxNotHoisted,spec-exec-max-not-hoisted,unsigned,5,C?,Speculative execution is not applied to basic blocks where the number of instructions that would not be speculatively executed exceeds this limit.
+lib/Transforms/Scalar/SpeculativeExecution.cpp,97,SpecExecOnlyIfDivergentTarget,spec-exec-only-if-divergent-target,bool,false,F?,"Speculative execution is applied only to targets with divergent branches, even if the pass was configured to apply only to all targets."
+lib/Transforms/Scalar/TLSVariableHoist.cpp,42,TLSLoadHoist,tls-load-hoist,bool,false,F?,hoist the TLS loads in PIC model to eliminate redundant TLS address calculation.
+lib/Transforms/Utils/AddDiscriminators.cpp,81,NoDiscriminators,no-discriminators,bool,false,F?,Disable generation of discriminator information.
+lib/Transforms/Utils/AssumeBundleBuilder.cpp,29,ShouldPreserveAllAttributes,assume-preserve-all,bool,false,F?,enable preservation of all attrbitues. even those that are unlikely to be usefull
+lib/Transforms/Utils/AssumeBundleBuilder.cpp,34,EnableKnowledgeRetention,enable-knowledge-retention,bool,false,F?,enable preservation of attributes throughout code transformation
+lib/Transforms/Utils/BasicBlockUtils.cpp,56,MaxDeoptOrUnreachableSuccessorCheckDepth,max-deopt-or-unreachable-succ-check-depth,unsigned,8,C?,Set the maximum path length when checking whether a basic block is followed by a block that either has a terminating deoptimizing call or is terminated with an 
+lib/Transforms/Utils/CodeLayout.cpp,56,EnableExtTspBlockPlacement,enable-ext-tsp-block-placement,bool,false,F?,"Enable machine block placement based on the ext-tsp model, optimizing I-cache utilization."
+lib/Transforms/Utils/CodeLayout.cpp,61,ApplyExtTspWithoutProfile,ext-tsp-apply-without-profile,bool,true,F?,Whether to apply ext-tsp placement for instances w/o profile
+lib/Transforms/Utils/CodeLayout.cpp,69,ForwardWeightCond,ext-tsp-forward-weight-cond,double,0.1,F?,The weight of conditional forward jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,73,ForwardWeightUncond,ext-tsp-forward-weight-uncond,double,0.1,F?,The weight of unconditional forward jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,77,BackwardWeightCond,ext-tsp-backward-weight-cond,double,0.1,F?,The weight of conditional backward jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,81,BackwardWeightUncond,ext-tsp-backward-weight-uncond,double,0.1,F?,The weight of unconditional backward jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,85,FallthroughWeightCond,ext-tsp-fallthrough-weight-cond,double,1.0,F?,The weight of conditional fallthrough jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,89,FallthroughWeightUncond,ext-tsp-fallthrough-weight-uncond,double,1.05,F?,The weight of unconditional fallthrough jumps for ExtTSP value
+lib/Transforms/Utils/CodeLayout.cpp,93,ForwardDistance,ext-tsp-forward-distance,unsigned,1024,F?,The maximum distance (in bytes) of a forward jump for ExtTSP
+lib/Transforms/Utils/CodeLayout.cpp,97,BackwardDistance,ext-tsp-backward-distance,unsigned,640,F?,The maximum distance (in bytes) of a backward jump for ExtTSP
+lib/Transforms/Utils/CodeLayout.cpp,103,MaxChainSize,ext-tsp-max-chain-size,unsigned,512,F?,The maximum size of a chain to create
+lib/Transforms/Utils/CodeLayout.cpp,109,ChainSplitThreshold,ext-tsp-chain-split-threshold,unsigned,128,F?,The maximum size of a chain to apply splitting
+lib/Transforms/Utils/CodeLayout.cpp,114,MaxMergeDensityRatio,ext-tsp-max-merge-density-ratio,double,100,F?,The maximum ratio between densities of two chains for merging
+lib/Transforms/Utils/Debugify.cpp,41,DebugifyFunctionsLimit,debugify-func-limit,uint64_t,UINT_MAX,C?,Set max number of processed functions per pass.
+lib/Transforms/Utils/Debugify.cpp,51,DebugifyLevel,debugify-level,Level,Level::LocationsAndVariables,F?,Kind of debug info to add
+lib/Transforms/Utils/GuardUtils.cpp,25,PredicatePassBranchWeight,guards-predicate-pass-branch-weight,uint32_t,1 << 20,F?,The probability of a guard failing is assumed to be the reciprocal of this value (default = 1 << 20)
+lib/Transforms/Utils/InlineFunction.cpp,84,EnableNoAliasConversion,enable-noalias-to-md-conversion,bool,true,F?,Convert noalias attributes to metadata during inlining.
+lib/Transforms/Utils/InlineFunction.cpp,89,UseNoAliasIntrinsic,use-noalias-intrinsic-during-inlining,bool,true,F?,Use the llvm.experimental.noalias.scope.decl intrinsic during inlining.
+lib/Transforms/Utils/InlineFunction.cpp,98,PreserveAlignmentAssumptions,preserve-alignment-assumptions-during-inlining,bool,false,F?,Convert align attributes to assumptions during inlining.
+lib/Transforms/Utils/InlineFunction.cpp,103,InlinerAttributeWindow,max-inst-checked-for-throw-during-inlining,unsigned,4,C?,the maximum number of instructions analyzed for may throw during attribute inference in inlined body
+lib/Transforms/Utils/Local.cpp,97,PHICSEDebugHash,phicse-debug-hash,bool,true,F?,Perform extra assertion checking to verify that PHINodes's hash function is well-behaved w.r.t. its isEqual predicate
+lib/Transforms/Utils/Local.cpp,108,PHICSENumPHISmallSize,phicse-num-phi-smallsize,unsigned,32,C?,"When the basic block contains not more than this number of PHI nodes, perform a (faster!) exhaustive search instead of set-driven one."
+lib/Transforms/Utils/LoopPeel.cpp,57,UnrollAllowPeeling,unroll-allow-peeling,bool,true,F?,Allows loops to be peeled when the dynamic trip count is known to be low.
+lib/Transforms/Utils/LoopPeel.cpp,62,UnrollAllowLoopNestsPeeling,unroll-allow-loop-nests-peeling,bool,false,F?,Allows loop nests to be peeled.
+lib/Transforms/Utils/LoopPeel.cpp,67,UnrollPeelMaxCount,unroll-peel-max-count,unsigned,7,F?,Max average trip count which will cause loop peeling.
+lib/Transforms/Utils/LoopPeel.cpp,71,UnrollForcePeelCount,unroll-force-peel-count,unsigned,0,F?,Force a peel count regardless of profiling information.
+lib/Transforms/Utils/LoopPeel.cpp,75,DisableAdvancedPeeling,disable-advanced-peeling,bool,false,F?,Disable advance peeling. Issues for convergent targets (D134803).
+lib/Transforms/Utils/LoopRotationUtils.cpp,50,MultiRotate,loop-rotate-multi,bool,false,F?,Allow loop rotation multiple times in order to reach a better latch exit
+lib/Transforms/Utils/LoopUnroll.cpp,87,UnrollRuntimeEpilog,unroll-runtime-epilog,bool,false,F?,Allow runtime unrolled loops to be unrolled with epilog instead of prolog.
+lib/Transforms/Utils/LoopUnroll.cpp,92,UnrollVerifyDomtree,unroll-verify-domtree,bool,true,F?,Verify domtree after unrolling
+lib/Transforms/Utils/LoopUnroll.cpp,102,UnrollVerifyLoopInfo,unroll-verify-loopinfo,bool,true,F?,Verify loopinfo after unrolling
+lib/Transforms/Utils/LoopUnrollRuntime.cpp,51,UnrollRuntimeMultiExit,unroll-runtime-multi-exit,bool,false,F?,"Allow runtime unrolling for loops with multiple exits, when epilog is generated"
+lib/Transforms/Utils/LoopUnrollRuntime.cpp,55,UnrollRuntimeOtherExitPredictable,unroll-runtime-other-exit-predictable,bool,false,F?,Assume the non latch exit block to be predictable
+lib/Transforms/Utils/LoopVersioning.cpp,35,AnnotateNoAlias,loop-version-annotate-no-alias,bool,true,F?,Add no-alias annotation for instructions that are disambiguated by memchecks
+lib/Transforms/Utils/MetaRenamer.cpp,63,RenameOnlyInst,rename-only-inst,bool,false,F?,only rename the instructions in the function
+lib/Transforms/Utils/MisExpect.cpp,57,PGOWarnMisExpect,pgo-warn-misexpect,bool,false,F?,Use this option to turn on/off warnings about incorrect usage of llvm.expect intrinsics.
+lib/Transforms/Utils/MisExpect.cpp,62,MisExpectTolerance,misexpect-tolerance,uint32_t,0,F?,Prevents emiting diagnostics when profile counts are within N% of the threshold..
+lib/Transforms/Utils/MoveAutoInit.cpp,35,MoveAutoInitThreshold,move-auto-init-threshold,unsigned,128,F?,Maximum instructions to analyze per moved initialization
+lib/Transforms/Utils/PredicateInfo.cpp,35,VerifyPredicateInfo,verify-predicateinfo,bool,false,F?,Verify PredicateInfo in legacy printer pass.
+lib/Transforms/Utils/SampleProfileInference.cpp,30,SampleProfileEvenFlowDistribution,sample-profile-even-flow-distribution,bool,true,F?,Try to evenly distribute flow when there are multiple equally likely options.
+lib/Transforms/Utils/SampleProfileInference.cpp,35,SampleProfileRebalanceUnknown,sample-profile-rebalance-unknown,bool,true,F?,Evenly re-distribute flow among unknown subgraphs.
+lib/Transforms/Utils/SampleProfileInference.cpp,39,SampleProfileJoinIslands,sample-profile-join-islands,bool,true,F?,Join isolated components having positive flow.
+lib/Transforms/Utils/SampleProfileInference.cpp,43,SampleProfileProfiCostBlockInc,sample-profile-profi-cost-block-inc,unsigned,10,F?,The cost of increasing a block's count by one.
+lib/Transforms/Utils/SampleProfileInference.cpp,47,SampleProfileProfiCostBlockDec,sample-profile-profi-cost-block-dec,unsigned,20,F?,The cost of decreasing a block's count by one.
+lib/Transforms/Utils/SampleProfileInference.cpp,51,SampleProfileProfiCostBlockEntryInc,sample-profile-profi-cost-block-entry-inc,unsigned,40,F?,The cost of increasing the entry block's count by one.
+lib/Transforms/Utils/SampleProfileInference.cpp,55,SampleProfileProfiCostBlockEntryDec,sample-profile-profi-cost-block-entry-dec,unsigned,10,F?,The cost of decreasing the entry block's count by one.
+lib/Transforms/Utils/SampleProfileInference.cpp,59,SampleProfileProfiCostBlockZeroInc,sample-profile-profi-cost-block-zero-inc,unsigned,11,F?,The cost of increasing a count of zero-weight block by one.
+lib/Transforms/Utils/SampleProfileInference.cpp,63,SampleProfileProfiCostBlockUnknownInc,sample-profile-profi-cost-block-unknown-inc,unsigned,0,F?,The cost of increasing an unknown block's count by one.
+lib/Transforms/Utils/SampleProfileLoaderBaseUtil.cpp,21,SampleProfileMaxPropagateIterations,sample-profile-max-propagate-iterations,unsigned,100,F?,Maximum number of iterations to go through when propagating sample block/edge weights through the CFG.
+lib/Transforms/Utils/SampleProfileLoaderBaseUtil.cpp,26,SampleProfileRecordCoverage,sample-profile-check-record-coverage,unsigned,0,F?,Emit a warning if less than N% of records in the input profile are matched to the IR.
+lib/Transforms/Utils/SampleProfileLoaderBaseUtil.cpp,31,SampleProfileSampleCoverage,sample-profile-check-sample-coverage,unsigned,0,F?,Emit a warning if less than N% of samples in the input profile are matched to the IR.
+lib/Transforms/Utils/SampleProfileLoaderBaseUtil.cpp,36,NoWarnSampleUnused,no-warn-sample-unused,bool,false,F?,Use this option to turn off/on warnings about function with samples but without debug information to use those samples. 
+lib/Transforms/Utils/SimplifyCFG.cpp,104,PHINodeFoldingThreshold,phi-node-folding-threshold,unsigned,2,F?,Control the amount of phi node folding to perform (default = 2)
+lib/Transforms/Utils/SimplifyCFG.cpp,109,TwoEntryPHINodeFoldingThreshold,two-entry-phi-node-folding-threshold,unsigned,4,F?,Control the maximal total instruction cost that we are willing to speculatively execute to fold a 2-entry PHI node into a select (default = 4)
+lib/Transforms/Utils/SimplifyCFG.cpp,115,HoistCommon,simplifycfg-hoist-common,bool,true,F?,Hoist common instructions up to the parent block
+lib/Transforms/Utils/SimplifyCFG.cpp,119,HoistCommonSkipLimit,simplifycfg-hoist-common-skip-limit,unsigned,20,C?,Allow reordering across at most this many instructions when hoisting
+lib/Transforms/Utils/SimplifyCFG.cpp,125,SinkCommon,simplifycfg-sink-common,bool,true,F?,Sink common instructions down to the end block
+lib/Transforms/Utils/SimplifyCFG.cpp,129,HoistCondStores,simplifycfg-hoist-cond-stores,bool,true,F?,Hoist conditional stores if an unconditional store precedes
+lib/Transforms/Utils/SimplifyCFG.cpp,133,MergeCondStores,simplifycfg-merge-cond-stores,bool,true,F?,Hoist conditional stores even if an unconditional store does not precede - hoist multiple conditional stores into a single predicated store
+lib/Transforms/Utils/SimplifyCFG.cpp,139,MergeCondStoresAggressively,simplifycfg-merge-cond-stores-aggressively,bool,false,F?,"When merging conditional stores, do so even if the resultant basic blocks are unlikely to be if-converted as a result"
+lib/Transforms/Utils/SimplifyCFG.cpp,144,SpeculateOneExpensiveInst,speculate-one-expensive-inst,bool,true,F?,Allow exactly one expensive instruction to be speculatively executed
+lib/Transforms/Utils/SimplifyCFG.cpp,149,MaxSpeculationDepth,max-speculation-depth,unsigned,10,C?,Limit maximum recursion depth when calculating costs of speculatively executed instructions
+lib/Transforms/Utils/SimplifyCFG.cpp,154,MaxSmallBlockSize,simplifycfg-max-small-block-size,int,10,F?,Max size of a block which is still considered small enough to thread through
+lib/Transforms/Utils/SimplifyCFG.cpp,161,BranchFoldThreshold,simplifycfg-branch-fold-threshold,unsigned,2,F?,Maximum cost of combining conditions when folding branches
+lib/Transforms/Utils/SimplifyCFG.cpp,167,BranchFoldToCommonDestVectorMultiplier,simplifycfg-branch-fold-common-dest-vector-multiplier,unsigned,2,F?,Multiplier to apply to threshold when determining whether or not to fold branch to common destination when vector operations are present
+lib/Transforms/Utils/SimplifyCFG.cpp,174,EnableMergeCompatibleInvokes,simplifycfg-merge-compatible-invokes,bool,true,F?,Allow SimplifyCFG to merge invokes together when appropriate
+lib/Transforms/Utils/SimplifyCFG.cpp,178,MaxSwitchCasesPerResult,max-switch-cases-per-result,unsigned,16,C?,Limit cases to analyze when converting a switch to select
+lib/Transforms/Utils/SimplifyLibCalls.cpp,43,EnableUnsafeFPShrink,enable-double-float-shrink,bool,false,F?,Enable unsafe double to float shrinking for math lib calls
+lib/Transforms/Utils/SimplifyLibCalls.cpp,52,OptimizeHotColdNew,optimize-hot-cold-new,bool,false,F?,Enable hot/cold operator new library calls
+lib/Transforms/Utils/SimplifyLibCalls.cpp,81,ColdNewHintValue,cold-new-hint-value,"unsigned, false, HotColdHintParser",1,F?,Value to pass to hot/cold operator new for cold allocation
+lib/Transforms/Utils/SimplifyLibCalls.cpp,84,HotNewHintValue,hot-new-hint-value,"unsigned, false, HotColdHintParser",254,F?,Value to pass to hot/cold operator new for hot allocation
+lib/Transforms/Utils/UnifyLoopExits.cpp,34,MaxBooleansInControlFlowHub,max-booleans-in-control-flow-hub,unsigned,32,F?,Set the maximum number of outgoing blocks for using a boolean value to record the exiting block in CreateControlFlowHub.
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,36,EnableIfConversion,enable-if-conversion,bool,true,F?,Enable if-conversion during vectorization.
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,40,AllowStridedPointerIVs,lv-strided-pointer-ivs,bool,false,F?,Enable recognition of non-constant strided pointer induction variables.
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,46,HintsAllowReordering,hints-allow-reordering,bool,true,F?,Allow enabling loop hints to reorder FP operations during vectorization.
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,54,VectorizeSCEVCheckThreshold,vectorize-scev-check-threshold,unsigned,16,F?,The maximum number of SCEV checks allowed.
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,58,PragmaVectorizeSCEVCheckThreshold,pragma-vectorize-scev-check-threshold,unsigned,128,F?,The maximum number of SCEV checks allowed with a vectorize(enable) pragma
+lib/Transforms/Vectorize/LoopVectorizationLegality.cpp,63,ForceScalableVectorization,scalable-vectorization,LoopVectorizeHints::ScalableForceKind,LoopVectorizeHints::SK_Unspecified,F?,Control whether the compiler can use scalable vectors to vectorize a loop
+lib/Transforms/Vectorize/LoopVectorize.cpp,178,EnableEpilogueVectorization,enable-epilogue-vectorization,bool,true,F?,Enable vectorization of epilogue loops.
+lib/Transforms/Vectorize/LoopVectorize.cpp,182,EpilogueVectorizationForceVF,epilogue-vectorization-force-VF,unsigned,1,F?,"When epilogue vectorization is enabled, and a value greater than 1 is specified, forces the given VF for all applicable epilogue loops."
+lib/Transforms/Vectorize/LoopVectorize.cpp,188,EpilogueVectorizationMinVF,epilogue-vectorization-minimum-VF,unsigned,16,F?,Only loops with vectorization factor equal to or larger than the specified value are considered for epilogue vectorization.
+lib/Transforms/Vectorize/LoopVectorize.cpp,195,TinyTripCountVectorThreshold,vectorizer-min-trip-count,unsigned,16,F?,Loops with a constant trip count that is smaller than this value are vectorized only if no scalar iteration overheads are incurred.
+lib/Transforms/Vectorize/LoopVectorize.cpp,201,VectorizeMemoryCheckThreshold,vectorize-memory-check-threshold,unsigned,128,F?,The maximum allowed number of runtime memory checks
+lib/Transforms/Vectorize/LoopVectorize.cpp,218,PreferPredicateOverEpilogue,prefer-predicate-over-epilogue,PreferPredicateTy::Option,PreferPredicateTy::ScalarEpilogue,F?,Tail-folding and predication preferences over creating a scalar epilogue loop.
+lib/Transforms/Vectorize/LoopVectorize.cpp,236,ForceTailFoldingStyle,force-tail-folding-style,TailFoldingStyle,TailFoldingStyle::None,F?,Force the tail folding style
+lib/Transforms/Vectorize/LoopVectorize.cpp,260,VFPressureInvariants,vectorizer-vf-pressure-invariants,bool,false,F?,Count loop-invariant values and vector constants in the register check that bounds the maximize-bandwidth vectorization factors
+lib/Transforms/Vectorize/LoopVectorize.cpp,265,MaximizeBandwidth,vectorizer-maximize-bandwidth,bool,false,F?,Maximize bandwidth when selecting vectorization factor which will be determined by the smallest type in loop.
+lib/Transforms/Vectorize/LoopVectorize.cpp,270,EnableInterleavedMemAccesses,enable-interleaved-mem-accesses,bool,false,F?,Enable vectorization on interleaved memory accesses in a loop
+lib/Transforms/Vectorize/LoopVectorize.cpp,276,EnableMaskedInterleavedMemAccesses,enable-masked-interleaved-mem-accesses,bool,false,F?,Enable vectorization on masked interleaved memory accesses in a loop
+lib/Transforms/Vectorize/LoopVectorize.cpp,282,ShortRuntimeTCInterleaveThreshold,short-runtime-trip-count-interleave-threshold,unsigned,0,F?,If nonzero: loops with a non-constant trip count use this threshold instead of tiny-trip-count-interleave-threshold
+lib/Transforms/Vectorize/LoopVectorize.cpp,287,TinyTripCountInterleaveThreshold,tiny-trip-count-interleave-threshold,unsigned,128,F?,We don't interleave loops with a estimated constant trip count below this number
+lib/Transforms/Vectorize/LoopVectorize.cpp,292,ForceTargetNumScalarRegs,force-target-num-scalar-regs,unsigned,0,F?,A flag that overrides the target's number of scalar registers.
+lib/Transforms/Vectorize/LoopVectorize.cpp,296,ForceTargetNumVectorRegs,force-target-num-vector-regs,unsigned,0,F?,A flag that overrides the target's number of vector registers.
+lib/Transforms/Vectorize/LoopVectorize.cpp,300,ForceTargetMaxScalarInterleaveFactor,force-target-max-scalar-interleave,unsigned,0,F?,A flag that overrides the target's max interleave factor for scalar loops.
+lib/Transforms/Vectorize/LoopVectorize.cpp,305,ForceTargetMaxVectorInterleaveFactor,force-target-max-vector-interleave,unsigned,0,F?,A flag that overrides the target's max interleave factor for vectorized loops.
+lib/Transforms/Vectorize/LoopVectorize.cpp,310,ForceTargetInstructionCost,force-target-instruction-cost,unsigned,0,F?,A flag that overrides the target's expected cost for an instruction to a single constant value. Mostly useful for getting consistent testing.
+lib/Transforms/Vectorize/LoopVectorize.cpp,316,ForceTargetSupportsScalableVectors,force-target-supports-scalable-vectors,bool,false,F?,"Pretend that scalable vectors are supported, even if the target does not support them. This flag should only be used for testing."
+lib/Transforms/Vectorize/LoopVectorize.cpp,326,NoAggressiveILScalarPred,lv-no-aggressive-il-scalar-pred,bool,false,F?,Do not interleave scalar loops that need predication just because the target interleaves reductions aggressively
+lib/Transforms/Vectorize/LoopVectorize.cpp,331,SmallLoopCost,small-loop-cost,unsigned,20,F?,The cost of a loop that is considered 'small' by the interleaver.
+lib/Transforms/Vectorize/LoopVectorize.cpp,336,LoopVectorizeWithBlockFrequency,loop-vectorize-with-block-frequency,bool,true,F?,Enable the use of the block frequency analysis to access PGO heuristics minimizing code growth in cold regions and being more aggressive in hot regions.
+lib/Transforms/Vectorize/LoopVectorize.cpp,343,EnableLoadStoreRuntimeInterleave,enable-loadstore-runtime-interleave,bool,true,F?,Enable runtime interleaving until load/store ports are saturated
+lib/Transforms/Vectorize/LoopVectorize.cpp,349,InterleaveSmallLoopScalarReduction,interleave-small-loop-scalar-reduction,bool,false,F?,Enable interleaving for loops with small iteration counts that contain scalar reductions to expose ILP.
+lib/Transforms/Vectorize/LoopVectorize.cpp,355,NumberOfStoresToPredicate,vectorize-num-stores-pred,unsigned,1,F?,Max number of stores to be predicated behind an if.
+lib/Transforms/Vectorize/LoopVectorize.cpp,359,EnableIndVarRegisterHeur,enable-ind-var-reg-heur,bool,true,F?,Count the induction variable only once when interleaving
+lib/Transforms/Vectorize/LoopVectorize.cpp,363,EnableCondStoresVectorization,enable-cond-stores-vec,bool,true,F?,Enable if predication of stores during vectorization.
+lib/Transforms/Vectorize/LoopVectorize.cpp,367,MaxNestedScalarReductionIC,max-nested-scalar-reduction-interleave,unsigned,2,F?,The maximum interleave count to use when interleaving a scalar reduction in a nested loop.
+lib/Transforms/Vectorize/LoopVectorize.cpp,372,PreferInLoopReductions,prefer-inloop-reductions,bool,false,F?,"Prefer in-loop vector reductions, overriding the targets preference."
+lib/Transforms/Vectorize/LoopVectorize.cpp,378,ForceOrderedReductions,force-ordered-reductions,bool,false,F?,Enable the vectorisation of loops with in-order (strict) FP reductions
+lib/Transforms/Vectorize/LoopVectorize.cpp,383,PreferPredicatedReductionSelect,prefer-predicated-reduction-select,bool,false,F?,Prefer predicating a reduction operation over an after loop select.
+lib/Transforms/Vectorize/LoopVectorize.cpp,399,VPlanBuildStressTest,vplan-build-stress-test,bool,false,F?,Build VPlan for every supported loop nest in the function and bail out right after the build (stress test the VPlan H-CFG construction in the VPlan-native vecto
+lib/Transforms/Vectorize/LoopVectorize.cpp,422,UseWiderVFIfCallVariantsPresent,vectorizer-maximize-bandwidth-for-vector-calls,bool,true,F?,Try wider VFs if they enable the use of vector variants
+lib/Transforms/Vectorize/SLPVectorizer.cpp,110,RunSLPVectorization,vectorize-slp,bool,true,F?,Run the SLP vectorization passes
+lib/Transforms/Vectorize/SLPVectorizer.cpp,118,SLPSplatBroadcast,slp-splat-broadcast-cost,bool,false,F?,APARA backport: price a gather of one repeated value as a broadcast
+lib/Transforms/Vectorize/SLPVectorizer.cpp,120,SLPHonorLanes,slp-honor-apara-lanes,bool,true,F?,Vectorize trees with accumulator PHIs inside loops marked apara.slp.lanes regardless of the cost
+lib/Transforms/Vectorize/SLPVectorizer.cpp,132,SLPCostThreshold,slp-threshold,int,0,F?,Only vectorize if you gain more than this number 
+lib/Transforms/Vectorize/SLPVectorizer.cpp,137,ShouldVectorizeHor,slp-vectorize-hor,bool,true,F?,Attempt to vectorize horizontal reductions
+lib/Transforms/Vectorize/SLPVectorizer.cpp,141,ShouldStartVectorizeHorAtStore,slp-vectorize-hor-store,bool,false,F?,Attempt to vectorize horizontal reductions feeding into a store
+lib/Transforms/Vectorize/SLPVectorizer.cpp,148,AllowHorRdxIdenityOptimization,slp-optimize-identity-hor-reduction-ops,bool,true,F?,Allow optimization of original scalar identity operations on matched horizontal reductions.
+lib/Transforms/Vectorize/SLPVectorizer.cpp,153,MaxVectorRegSizeOption,slp-max-reg-size,int,128,F?,Attempt to vectorize for this register size in bits
+lib/Transforms/Vectorize/SLPVectorizer.cpp,157,MaxVFOption,slp-max-vf,unsigned,0,C?,Maximum SLP vectorization factor (0=unlimited)
+lib/Transforms/Vectorize/SLPVectorizer.cpp,165,ScheduleRegionSizeBudget,slp-schedule-budget,int,100000,C?,Limit the size of the SLP scheduling region per block
+lib/Transforms/Vectorize/SLPVectorizer.cpp,169,MinVectorRegSizeOption,slp-min-reg-size,int,128,F?,Attempt to vectorize for this register size in bits
+lib/Transforms/Vectorize/SLPVectorizer.cpp,173,RecursionMaxDepth,slp-recursion-max-depth,unsigned,12,C?,Limit the recursion depth when building a vectorizable tree
+lib/Transforms/Vectorize/SLPVectorizer.cpp,177,MinTreeSize,slp-min-tree-size,unsigned,3,F?,Only vectorize small trees if they are fully vectorizable
+lib/Transforms/Vectorize/SLPVectorizer.cpp,183,LookAheadMaxDepth,slp-max-look-ahead-depth,int,2,C?,The maximum look-ahead depth for operand reordering scores
+lib/Transforms/Vectorize/SLPVectorizer.cpp,192,RootLookAheadMaxDepth,slp-max-root-look-ahead-depth,int,2,C?,The maximum look-ahead depth for searching best rooting option
+lib/Transforms/Vectorize/VPlanVerifier.cpp,26,EnableHCFGVerifier,vplan-verify-hcfg,bool,false,F?,Verify VPlan H-CFG.
+lib/Transforms/Vectorize/VectorCombine.cpp,49,DisableVectorCombine,disable-vector-combine,bool,false,F?,Disable all vector combine transforms
+lib/Transforms/Vectorize/VectorCombine.cpp,53,DisableBinopExtractShuffle,disable-binop-extract-shuffle,bool,false,F?,Disable binop extract to shuffle transforms
+lib/Transforms/Vectorize/VectorCombine.cpp,57,MaxInstrsToScan,vector-combine-max-scan-instrs,unsigned,30,C?,Max number of instructions to scan for vector combining.

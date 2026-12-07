@@ -1,0 +1,28 @@
+{
+ "src": "agent/c2_vo_01324_0/src/dg009_bit_ops.c",
+ "kernel": [
+  23,
+  181
+ ],
+ "kticks": 1061,
+ "loops": [
+  {
+   "line": 25,
+   "end": 178,
+   "ticks": 1056,
+   "share": 0.9952874646559849,
+   "dot": 384,
+   "wordld": 576,
+   "pack": 128,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t k = 0; k < N / 2; k += 8) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  }
+ ]
+}

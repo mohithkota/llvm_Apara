@@ -1,0 +1,7 @@
+{"r_h64": {"addr": 1080, "stride": 1, "n_slots": 8, "packed": false, "union": false, "leaves": [[1080, 8, "int"]]},
+ "r_h32": {"addr": 1088, "stride": 1, "n_slots": 4, "packed": false, "union": false, "leaves": [[1088, 4, "int"]]},
+ "r_w64": {"addr": 1096, "stride": 1, "n_slots": 8, "packed": false, "union": false, "leaves": [[1096, 8, "int"]]},
+ "g_h": {"addr": 1024, "stride": 1, "n_slots": 16, "packed": false, "union": false, "leaves": [[1024, 2, "int"], [1026, 2, "int"], [1028, 2, "int"], [1030, 2, "int"], [1032, 2, "int"], [1034, 2, "int"], [1036, 2, "int"], [1038, 2, "int"]]},
+ "g_b": {"addr": 1040, "stride": 1, "n_slots": 8, "packed": false, "union": false, "leaves": [[1040, 1, "int"], [1041, 1, "int"], [1042, 1, "int"], [1043, 1, "int"], [1044, 1, "int"], [1045, 1, "int"], [1046, 1, "int"], [1047, 1, "int"]]},
+ "r_b64": {"addr": 1072, "stride": 1, "n_slots": 8, "packed": false, "union": false, "leaves": [[1072, 8, "int"]]},
+ "g_w": {"addr": 1056, "stride": 1, "n_slots": 16, "packed": false, "union": false, "leaves": [[1056, 4, "int"], [1060, 4, "int"], [1064, 4, "int"], [1068, 4, "int"]]}}

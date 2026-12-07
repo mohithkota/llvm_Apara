@@ -1,0 +1,64 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/dg001_hist_clamp/hc_nounroll/src/dg001_hist_clamp.c",
+ "kernel": [
+  37,
+  56
+ ],
+ "kticks": 16148,
+ "loops": [
+  {
+   "line": 40,
+   "end": 50,
+   "ticks": 15945,
+   "share": 0.9874287837503096,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 52,
+   "end": 54,
+   "ticks": 180,
+   "share": 0.011146891255883081,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 38,
+   "end": 39,
+   "ticks": 21,
+   "share": 0.0013004706465196928,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  }
+ ]
+}

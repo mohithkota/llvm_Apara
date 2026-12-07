@@ -1,0 +1,49 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/blind1/mvload_dev/m044_momentum_update/src/m044_momentum_update.c",
+ "kernel": [
+  51,
+  71
+ ],
+ "kernel_mode": "work helpers only: train",
+ "kernel_warnings": [
+  "left out of the kernel (reference / check / setup by name): reference",
+  "main lines between the markers left out (setup / check loops)"
+ ],
+ "kticks": 22071,
+ "loops": [
+  {
+   "line": 23,
+   "end": 27,
+   "ticks": 17640,
+   "share": 0.7992388201712655,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int i = 0; i < g_n; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 22,
+   "end": 27,
+   "ticks": 21,
+   "share": 0.0009514747859181732,
+   "dot": 0,
+   "wordld": 28,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int t = 0; t < g_steps; t++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  }
+ ]
+}

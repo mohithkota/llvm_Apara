@@ -1,0 +1,98 @@
+{
+ "src": "agent/c2_v5/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  87
+ ],
+ "kticks": 4681,
+ "loops": [
+  {
+   "line": 45,
+   "end": 79,
+   "ticks": 4352,
+   "share": 0.9297158726767785,
+   "dot": 0,
+   "wordld": 128,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 83,
+   "end": 85,
+   "ticks": 180,
+   "share": 0.038453321939756466,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 80,
+   "end": 81,
+   "ticks": 115,
+   "share": 0.02456740012817774,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 39,
+   "end": 40,
+   "ticks": 4,
+   "share": 0.0008545182653279214,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 44,
+   "end": 44,
+   "ticks": 4,
+   "share": 0.0008545182653279214,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "vectorized loop (vectorization width: 8, interleaved count: 4)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int32_t b = 0; b < 320; b++) H[b] = 0;",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  }
+ ]
+}

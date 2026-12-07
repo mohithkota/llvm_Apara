@@ -1,0 +1,76 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/price/tests/run_val_stacktable/src/val_stacktable.c",
+ "kernel": [
+  12,
+  27
+ ],
+ "kticks": 855,
+ "loops": [
+  {
+   "line": 19,
+   "end": 26,
+   "ticks": 832,
+   "share": 0.9730994152046784,
+   "dot": 0,
+   "wordld": 64,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int i = 0; i < N; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 14,
+   "end": 14,
+   "ticks": 5,
+   "share": 0.00538011695906433,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "Stores SLP vectorized with cost -1 and with tree size 2"
+   ],
+   "code": "for (int c = 1; c < 10; c++) { m[c] = (K << 10) / c + 1; h[c] = (20 - c) & 15; }      /* reciprocal-style table */",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 16,
+   "end": 16,
+   "ticks": 5,
+   "share": 0.00538011695906433,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int k = 0; k < 16; k++) t8[k] = (uint8_t)(k * k + K);",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 17,
+   "end": 17,
+   "ticks": 5,
+   "share": 0.00538011695906433,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int k = 0; k < 4; k++) t64[k] = (int64_t)(0x0102030405060708ULL * (uint64_t)(k + K));   /* unsigned: no overflow UB */",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

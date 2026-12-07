@@ -1,0 +1,55 @@
+# file	lines(all|a-b,c)	class	decides / why   (classes: S semantics/ABI/format, C compiler-own cap (no code effect), F foreign tuning (changes code), X foreign-CPU logic, N feature APARA never uses (refused by APARAPolicy / not in the C subset), A APARA's own value)
+clang/include/clang/Basic/CodeGenOptions.def	all	S	2nd macro argument = bit-field storage width of the option (not a decision); defaults per option below override this
+clang/include/clang/Basic/CodeGenOptions.def	135,140,141,143,144,199,244,246,263,433	N	XRay / patchable entry / ObjC / sanitizers / Swift: features outside the APARA C subset
+clang/include/clang/Basic/CodeGenOptions.def	333,376,379	X	stack probes (Windows), TLS size, stack-protector guard offset: OS/CPU-specific
+clang/include/clang/Basic/CodeGenOptions.def	303	C	time-trace granularity: compiler profiling only
+clang/include/clang/Basic/CodeGenOptions.def	335,355,358,364	F	WarnStackSize / SmallDataLimit / SSPBufferSize / InlineMaxStackSize defaults: code-shape limits set for other ABIs; APARA: set from DMEM/stack model
+clang/include/clang/Basic/LangOptions.def	all	S	2nd macro argument = bit-field width; language-rule options
+clang/include/clang/Basic/LangOptions.def	254,255,256,257,278	X	CUDA / HIP / OpenMP-offload GPU defaults
+clang/include/clang/Basic/LangOptions.def	390,392,394,396,400	C	parser / constexpr / template recursion caps (compile-time only)
+clang/include/clang/Basic/LangOptions.def	135,358,405,232,367,369,371,373	X	AltiVec, ObjC GC, MS vtordisp / pointer-to-member, DLL visibility: other CPU / OS
+clang/lib/Basic/Attributes.cpp	all	S	attribute-name string handling
+clang/lib/Basic/Builtins.cpp	all	S	builtin signature string parsing
+clang/lib/Basic/Diagnostic.cpp	all	S	diagnostic text formatting
+clang/lib/Basic/FileManager.cpp	all	C	hash table initial sizes
+clang/lib/Basic/IdentifierTable.cpp	all	S	keyword lengths; 8192 = initial hash size (C)
+clang/lib/Basic/SourceManager.cpp	all	C	lookup probe count / bit tricks: compile speed only
+clang/lib/Basic/TargetInfo.cpp	all	S	ABI type widths / alignments defaults; APARA's own TargetInfo (Basic/Targets/APARA.h) overrides what APARA needs -- REVIEW: every default APARA.h does not set is a foreign ABI assumption (Int128Align, LongDoubleAlign, accum scales)
+clang/lib/Basic/TargetInfo.cpp	181	X	OpenCL work-group size
+clang/lib/Basic/Targets/APARA.h	all	A	APARA ABI (alignments)
+clang/lib/CodeGen/BackendUtil.cpp	627	X	KCFI only for AArch64 / RISCV
+clang/lib/CodeGen/BackendUtil.cpp	1347	A	APARA IMEM guard levels (4 cold-first + no vectorisation)
+clang/lib/CodeGen/CGCall.cpp	all	C	SmallVector inline sizes
+clang/lib/CodeGen/CGCall.cpp	1887	S	-Oz flag test
+clang/lib/CodeGen/CGCleanup.cpp	all	C	EH stack growth
+clang/lib/CodeGen/CGDecl.cpp	1004	F	StoreBudget 6: local initialiser emitted as memset(0)+stores vs a constant copy -- tuned for x86 store/memset cost; APARA: from $st slot count / memset expansion price
+clang/lib/CodeGen/CGExprAgg.cpp	524	F	array init > 16 bytes with trailing zeroes -> memset + stores (x86-tuned size)
+clang/lib/CodeGen/CGExprAgg.cpp	2013,2019	F	aggregate init: memset only when > 16 bytes and < 1/4 non-zero bytes (x86-tuned)
+clang/lib/CodeGen/CGExprConstant.cpp	967,973	F	constant struct: >= 8 trailing zero bytes -> zeroinitializer tail / array form (size heuristic)
+clang/lib/CodeGen/CGExprScalar.cpp	5008	S	PHI with 2 incoming edges
+clang/lib/CodeGen/CGLoopInfo.cpp	840	S	access-group list form
+clang/lib/CodeGen/CGRecordLayoutBuilder.cpp	301	S	i8 storage unit
+clang/lib/CodeGen/CGStmt.cpp	all	C	SmallVector inline sizes
+clang/lib/CodeGen/CodeGenModule.cpp	1157,2379	X	Windows stack-probe size attribute
+clang/lib/CodeGen/CodeGenModule.cpp	2520	S	C++ method alignment rule
+clang/lib/CodeGen/CodeGenModule.cpp	3477	N	OpenMP 5.0
+clang/lib/Driver/Driver.cpp	all	S	job collapsing / arg parsing (no code effect)
+clang/lib/Driver/Job.cpp	all	S	arg skipping
+clang/lib/Driver/ToolChain.cpp	all	C	path buffers
+clang/lib/Driver/ToolChain.cpp	1326,1328	X	sanitizer support per CPU
+clang/lib/Driver/ToolChains/Clang.cpp	5248	S	alignment encoding limit
+clang/lib/Driver/ToolChains/Clang.cpp	6904	X	MSVC version
+clang/lib/Driver/ToolChains/Clang.cpp	7335	C	path buffer
+clang/lib/Driver/ToolChains/CommonArgs.cpp	all	C	path buffer
+clang/lib/Frontend/CompilerInstance.cpp	all	C	path buffers
+clang/lib/Frontend/CompilerInvocation.cpp	all	S	option (de)serialisation, -O level range, long-double width encodings, GNU version parsing
+clang/lib/Frontend/CompilerInvocation.cpp	3544,3920	N	OpenMP
+clang/lib/Frontend/InitPreprocessor.cpp	all	S	<float.h>/<stdint.h> predefined macro values from the float format / int widths (C standard)
+clang/lib/Frontend/InitPreprocessor.cpp	1386	C	buffer reserve
+clang/lib/Frontend/TextDiagnostic.cpp	all	S	diagnostic printing
+clang/lib/FrontendTool/ExecuteCompilerInvocation.cpp	all	S	argv building
+^clang/include/clang/Basic/(DiagnosticOptions|FPOptions|DebugOptions|TokenKinds|Builtins|Attr|Diagnostic|Specifiers)	all	S	option bit widths / token, builtin, attribute tables / debug-info options
+^clang/include/clang/Basic/OpenCLExtensions.def	all	N	OpenCL
+^clang/include/clang/Basic/CharInfo.h	all	S	ASCII rules
+^clang/include/clang/(AST|Sema|Lex|Parse|Basic/(SourceLocation|SourceManager|IdentifierTable|LLVM))	all	S	front-end data structures
+^clang/lib/Headers/(.*(mm|avx|sse|x86|arm|neon|sve|altivec|cuda|hip|opencl|amx|wasm|riscv|htm|ppc|s390|vec|vecintrin|ia32|cpuid|intrin|keylocker|sm4|sm3|sha512|cet|clflush|hresetintrin|wmmintrin|tmmintrin|nmmintrin|pmmintrin|emmintrin|xmmintrin|mmintrin|f16c|fma|bmi|lzcnt|popcnt|rdseed|rtm|xsave|xtest|prfchw|invpcid|enqcmd|serialize|waitpkg|movdir|pconfig|sgx|ptwrite|tsx|uintr|usermsr|gfni|vaes|vpclmul|ammintrin|clzero|mwaitx|rdpid|lwp|tbm|xop|fma4|smmintrin|adx|cldemote|clwb|crc32|wbnoinvd|pku|raoint|cmpccxadd|prfchi|hvx|hexagon|velintrin|le).*)	all	X	other-CPU intrinsic headers

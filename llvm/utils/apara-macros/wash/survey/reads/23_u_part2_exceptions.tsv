@@ -1,0 +1,14 @@
+llvm/lib/Analysis/BranchProbabilityInfo.cpp	100,101	F	static branch heuristic: loop back-edge taken 124 : 4
+llvm/lib/Analysis/BranchProbabilityInfo.cpp	112,113,129,130,171,172,175	F	static branch heuristics: pointer / zero / float compares 20 : 12, ordered FP compare 2^20-1 : 1
+llvm/lib/Analysis/BranchProbabilityInfo.cpp	1087	F	hot edge = probability > 4/5
+llvm/lib/Analysis/ConstantFolding.cpp	589	C	fold loads of <= 32 bytes
+llvm/lib/Analysis/IndirectCallPromotionAnalysis.cpp	all	N	PGO indirect-call promotion
+llvm/lib/Analysis/MemoryProfileInfo.cpp	all	N	memory profiling
+llvm/lib/Analysis/LazyValueInfo.cpp	49	C	500 values processed
+llvm/lib/Analysis/MemoryDependenceAnalysis.cpp	84	C	100 results
+llvm/lib/CodeGen/BranchFolding.cpp	444	C	time accounting
+llvm/lib/CodeGen/CodeGenCommonISel.cpp	255	C	debug expression size
+llvm/lib/CodeGen/IfConversion.cpp	349	F	if-conversion: common-bytes halving in the size estimate
+llvm/lib/CodeGen/IfConversion.cpp	368	F	predicated if-conversion: <= 15 predicated instructions
+llvm/lib/CodeGen/InterleavedAccessPass.cpp	all	N	interleaved vector accesses (no APARA lowering)
+llvm/include/llvm/Target/TargetMachine.h	413	N	SjLj exceptions

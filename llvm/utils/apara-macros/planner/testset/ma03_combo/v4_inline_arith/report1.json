@@ -1,0 +1,9 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/ma03_combo/v4_inline_arith/src/v4_inline_arith.c",
+ "kernel": [
+  10,
+  15
+ ],
+ "kticks": 4,
+ "loops": []
+}

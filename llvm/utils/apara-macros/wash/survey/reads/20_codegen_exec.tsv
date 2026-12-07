@@ -1,0 +1,38 @@
+^clang/tools/apara-	all	A	APARA tools (policy plugin, converter)
+clang/tools/driver/driver.cpp	all	S	crash exit codes
+llvm/include/llvm/CodeGen/CalcSpillWeights.h	40	F	spill weight normalisation: + 25 instruction distances (favours short ranges)
+llvm/lib/CodeGen/CalcSpillWeights.cpp	275,311,338	F	spill weight: x3 for loop-exit / hinted uses, x1.01 for rematerialisable-hint, x0.5 for rematerialisable
+llvm/include/llvm/CodeGen/TargetLowering.h	1378	F	switch: bit-test clusters worth it for <=3 destinations with >= 6 compares
+llvm/lib/Analysis/BlockFrequencyInfoImpl.cpp	220	C	> 128 successor weights collapsed
+llvm/lib/Analysis/ConstraintSystem.cpp	117	C	500 constraints cap
+llvm/lib/Analysis/ScalarEvolution.cpp	912,13390,13391	C	binomial K > 1000 gives up; cache sizes
+llvm/lib/Analysis/ValueTracking.cpp	517,3493	C	scan 15 instructions; PHI with > 4 inputs skipped
+llvm/lib/Analysis/LoopAccessAnalysis.cpp	1772,1778,1779,1788	F	store-to-load forwarding conflict model: 8 x element size iterations (x86 store buffer) caps the vectorization factor
+llvm/lib/CodeGen/BranchFolding.cpp	647	F	tail merge at -Os: tail length >= 2
+llvm/lib/CodeGen/CodeGenPrepare.cpp	1932	C	inspect 128 users
+llvm/lib/CodeGen/EarlyIfConversion.cpp	922	F	critical-path limit = mispredict penalty / 2 (APARA sched model supplies the penalty)
+llvm/lib/CodeGen/InlineSpiller.cpp	1572	F	spill hoisting: 90 % probability
+llvm/lib/CodeGen/LiveRangeCalc.cpp	280	C	worklist 4
+llvm/lib/CodeGen/MachineBlockPlacement.cpp	799,942,1309,1381,1594,2252,2907	F	block placement probabilities (tail-dup penalty %, 1/2 successor dominance, 50 % post-dom, static likely %, exit bias %, cold 20 %)
+llvm/lib/CodeGen/MachineBlockPlacement.cpp	3440,3459	F	tail merge / ext-TSP only for functions with >= 3 blocks
+llvm/lib/CodeGen/MachineLICM.cpp	765	C	>= 25 successors skipped
+llvm/lib/CodeGen/MachinePipeliner.cpp	2020,2091,2095	F	pipeliner: node-set size <= 2 / MII < 17 / RecMII > 2 ordering heuristics (Hexagon-era)
+llvm/lib/CodeGen/MachineScheduler.cpp	1310	F	register-pressure margin 2 below the limit
+llvm/lib/CodeGen/OptimizePHIs.cpp	107,152	C	PHI cycle 16
+llvm/lib/CodeGen/RegAllocGreedy.cpp	330	F	small register class priority: size < 2 x allocatable registers
+llvm/lib/CodeGen/RegAllocGreedy.cpp	815	F	loop-IV-like split region >= 2 blocks
+llvm/lib/CodeGen/RegAllocGreedy.cpp	1310	F	split threshold for register with hint (%)
+llvm/lib/CodeGen/RegAllocGreedy.cpp	2806	C	candidate array
+llvm/lib/CodeGen/ScheduleDAG.cpp	541	C	topological order update batch 10
+llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp	2297	C	token-factor worklist 1024
+llvm/lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp	764	F	list scheduler: average IPC < 2 when no hazard recogniser
+llvm/lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp	1851	C	queue scan 1000
+llvm/lib/CodeGen/SelectionDAG/ScheduleDAGSDNodes.cpp	239	C	use scan 100
+llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp	11755,11760	F	switch peeling of a dominant case (SwitchPeelThreshold %)
+llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp	11879	F	switch: > 3 clusters -> jump table / bit test search
+llvm/lib/CodeGen/SpillPlacement.cpp	237,343	C	bundle size 100, iteration limit 10 x bundles
+llvm/lib/CodeGen/StackColoring.cpp	1219	F	stack colouring only for >= 2 markers and >= 16 bytes
+llvm/lib/CodeGen/SwitchLoweringUtils.cpp	333	F	bit tests for > 3 destinations only when ranges-only
+llvm/lib/CodeGen/SwitchLoweringUtils.cpp	540	F	binary-search pivot rebalance when one side < 3 clusters
+llvm/lib/CodeGen/TargetLoweringBase.cpp	738,741	F	memcmp expansion: max 8 loads (4 at -Os); memmove stores at -Os 4
+llvm/lib/CodeGen/TargetLoweringBase.cpp	1404	X	x87 f80 register count

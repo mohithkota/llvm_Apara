@@ -1,0 +1,19 @@
+# apara-macros rewriter: learning log (why predictions failed) -- 2026-12-05
+| # | rule / try | predicted | measured | why |
+|---|---|---|---|---|
+| 1 | R1 v1 row x row dot (word gather from the original arrays) on h000 / dm006 | gain | h000 969 -> 1,012 (1,327 without word gather), dm006 12,650 -> 15,962 WORSE | LLVM's vectorizer + -apara-ml-dot ALREADY makes $dot for row x row loops; the rewrite only added gathers. Rule: rewrite only shapes LLVM refuses. |
+| 2 | R1 v2 packed copies + dot (const trip, row/column operands) on h010 | -37 % (hand ladder 1.1) | 3,471 -> 2,247 (-35 %), PASS | as predicted: column operand = LLVM refuses; packed copy built once |
+| 3 | R2 unroll x4 around the dot (independent iterations) on h010 after R1 | -35 % (hand ladder 1.4) | 2,247 -> 1,428, PASS | as predicted (4 independent $dot chains) |
+| 4 | R2 relaxed (allow carried scalars) on dm006 | gain (dot chains independent) | 12,650 -> 15,203 WORSE | inner dot loop has a runtime trip: LLVM vectorized it with remainder; unroll x4 copies loop + remainder. Kept strict. |
+| 5 | R1 + R2 on fresh 10/10/30 (stepsets/rwR1R2_20261205) + 100 earlier programs it changes | gains generalise (dev h010 -59 %) | set: 8 faster / 11 slower; earlier: 29 faster / 46 slower; 1 WRONG (c029) | (a) DEFECT: bounds written with macros (`OH * OH`) were cut from the macro definition ('8') -> packed 8 of 64 rows -> wrong; fixed (src_text: constants folded, else text at the use, else refuse). The t1 PASS label could not see it (it compares compiler vs gcc on the SAME rewritten source) -> rwtable.py judges by the program's own return value. (b) row x row where LLVM already makes $dot (a10: 44 $dot before) -> packing is pure overhead. (c) packing an operand that is used once per row (FIR window x[u+k]: no reuse) costs as much as it saves (a04 +13 %). (d) R2 alone on loops whose dot was NOT rewritten (b02, b05: 0 $dot) -> +80 % instructions, +50 % ticks. Attribution runs R1 / R2 / R1x alone pending. |
+| 6 | attribution: R1 / R2 / R1x alone on 121 changed programs (stepsets/rwR1R2_20261205/attr) | each rule helps | R1 14 gain / 17 loss; R2 36 / 52 (geo x1.053, no subgroup where it pays); R1x 27 / 35 + 1 out of memory (dm008) | R2 DROPPED (unroll pragma = LLVM's cost decision; it copies remainders / bloats). R1x split: 15/15 gains (geo x0.832) when an operand is read by COLUMN; row-only 11 gain / 35 loss (LLVM already makes $dot for rows, or a sliding window has no reuse). |
+| 7 | R1c = R1x + column operand + packed copy <= source size; h010 | keeps h010 gain | 5,650 (worse than original 3,471) | the runtime-row guard was `if (ok) dot else loop` INSIDE the nest: the original loop stayed in the hot body. Fixed by versioning the whole nest once (`if (ok) {nest with $dot} else {original nest}`): 2,140 (orig 3,471, R1 2,247). |
+| 8 | R1c on fresh set rwR1c_20261205 (host check) | all correct | 2 host failures (a08, b06): index `A[r*K + k]` with r = i / N computed in the nest was taken as a fixed offset | DEFECT (also in R1 / R1x): index variables set or declared in the nest -> refuse. After fix 50/50 host-correct. |
+
+## 2026-12-05 rule A (every op -> ap_* macro): LOST 3.5x ML / 2.2x general, 20/20 correct
+Predicted: neutral or small gain (1:1 instructions). Actual: 19/20 slower. Why mispredicted: ap_* are opaque
+intrinsics (only "no memory" is known), so LLVM cannot vectorize / form $dot / reorder through them; plain ops gain
+nothing because the compiler already picks those instructions. The dm001 evidence was about SPECIAL ops ($dot, word
+loads) + restructure, not about spelling every op as a macro. Process error: no one-program imitation before building
+the rule + 20-program batch. Rule: plain macros must be transparent to LLVM (or not emitted); converter emits only
+special ops where they pay; hand-convert + measure ONE program before building any rule.

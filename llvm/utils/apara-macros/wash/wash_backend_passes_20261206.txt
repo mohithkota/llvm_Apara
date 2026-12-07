@@ -1,0 +1,113 @@
+Analyze Machine Code For Garbage Collection
+APARA $u256 load/store merge
+APARA count-down loop counters
+APARA DAG->DAG Pattern Instruction Selection
+APARA decrementing branch (? r != --1)
+APARA loop cost model (analysis)
+APARA .mcode printer
+APARA non-negative compares
+Assignment Tracking Analysis
+Basic Alias Analysis (stateless AA impl)
+Block Frequency Analysis
+Branch Probability Analysis
+Branch Probability Basic Block Placement
+Bundle Machine CFG Edges
+Canonicalize Freeze Instructions in Loops
+Canonicalize natural loops
+CodeGen Prepare
+Constant Hoisting
+Contiguously Lay Out Funclets
+Control Flow Optimizer
+Debug Variable Analysis
+Detect Dead Lanes
+Dominator Tree Construction
+Early If-Conversion
+Early Machine Loop Invariant Code Motion
+Early Tail Duplication
+Eliminate PHI nodes for register allocation
+Expand large div/rem
+Expand large fp convert
+Expand memcmp() to load/stores
+Expand reduction intrinsics
+Expand vector predication intrinsics
+Finalize ISel and expand pseudo-instructions
+Fixup Statepoint Caller Saved
+Free MachineFunction
+Function Alias Analysis Results
+FunctionPass Manager
+Greedy Register Allocator
+Hardware Loop Insertion
+Implement the 'patchable-function' attribute
+Induction Variable Users
+Insert fentry calls
+Insert stack protectors
+Insert XRay ops
+Lazy Block Frequency Analysis
+Lazy Branch Probability Analysis
+Lazy Machine Block Frequency Analysis
+Live DEBUG_VALUE analysis
+Live Interval Analysis
+Live Register Matrix
+Live Stack Slot Analysis
+Live Variable Analysis
+Local Stack Slot Allocation
+Loop Pass Manager
+Loop Strength Reduction
+Lower constant intrinsics
+Lower Garbage Collection Instructions
+Lower invoke and unwind, for unwindless code generators
+Machine Block Frequency Analysis
+Machine code sinking
+Machine Common Subexpression Elimination
+Machine Copy Propagation Pass
+Machine Cycle Info Analysis
+MachineDominator Tree Construction
+Machine InstCombiner
+Machine Instruction Scheduler
+Machine Late Instructions Cleanup Pass
+Machine Loop Invariant Code Motion
+Machine Natural Loop Construction
+Machine Optimization Remark Emitter
+MachinePostDominator Tree Construction
+Machine Sanitizer Binary Metadata
+Machine Trace Metrics
+Merge contiguous icmps into a memcmp
+Merge disjoint stack slots
+ModulePass Manager
+Module Verifier
+Natural Loop Information
+Optimization Remark Emitter
+Optimize machine instruction PHIs
+Partially inline calls to library functions
+Peephole Optimizations
+Post-Dominator Tree Construction
+PostRA Machine Sink
+Post-RA pseudo instruction expansion pass
+Post RA top-down list latency scheduler
+Pre-ISel Intrinsic Lowering
+Prepare callbr
+Process Implicit Definitions
+Prologue/Epilogue Insertion & Frame Finalization
+Register Allocation Pass Scoring
+Register Coalescer
+Remove dead machine instructions
+Remove Redundant DEBUG_VALUE analysis
+Remove unreachable blocks from the CFG
+Remove unreachable machine basic blocks
+Rename Disconnected Subregister Components
+Replace intrinsics with calls to vector library
+Safe Stack instrumentation pass
+Scalar Evolution Analysis
+Scalarize Masked Memory Intrinsics
+Shadow Stack GC Lowering
+Shrink Wrapping analysis
+Slot index numbering
+Spill Code Placement Analysis
+Stack Frame Layout Analysis
+StackMap Liveness Analysis
+Stack Slot Coloring
+Tail Duplication
+TLS Variable Hoist
+Two-Address instruction pass
+Virtual Register Map
+Virtual Register Rewriter

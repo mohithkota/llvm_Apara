@@ -1,0 +1,116 @@
+{
+ "src": "agent/c2_v8/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  88
+ ],
+ "kticks": 2156,
+ "loops": [
+  {
+   "line": 70,
+   "end": 80,
+   "ticks": 1312,
+   "share": 0.608534322820037,
+   "dot": 0,
+   "wordld": 128,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 53,
+   "end": 58,
+   "ticks": 421,
+   "share": 0.19542362399505256,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t v = 0; v < 256; v++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 84,
+   "end": 86,
+   "ticks": 180,
+   "share": 0.08348794063079777,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 81,
+   "end": 82,
+   "ticks": 170,
+   "share": 0.07884972170686456,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 59,
+   "end": 68,
+   "ticks": 44,
+   "share": 0.02040816326530612,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int32_t b = 0; b < 40; b++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 39,
+   "end": 40,
+   "ticks": 5,
+   "share": 0.0024737167594310445,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

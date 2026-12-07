@@ -1,0 +1,99 @@
+{
+ "src": "agent/c2_v7/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  104
+ ],
+ "kticks": 2320,
+ "loops": [
+  {
+   "line": 62,
+   "end": 96,
+   "ticks": 1888,
+   "share": 0.8137931034482758,
+   "dot": 0,
+   "wordld": 128,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 100,
+   "end": 102,
+   "ticks": 180,
+   "share": 0.07758620689655173,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 97,
+   "end": 98,
+   "ticks": 170,
+   "share": 0.07327586206896551,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 51,
+   "end": 60,
+   "ticks": 44,
+   "share": 0.01896551724137931,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int32_t b = 0; b < 40; b++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 39,
+   "end": 40,
+   "ticks": 6,
+   "share": 0.0024425287356321834,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

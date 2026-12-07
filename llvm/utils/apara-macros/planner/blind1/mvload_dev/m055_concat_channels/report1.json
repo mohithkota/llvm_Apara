@@ -1,0 +1,117 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/blind1/mvload_dev/m055_concat_channels/src/m055_concat_channels.c",
+ "kernel": [
+  53,
+  74
+ ],
+ "kernel_mode": "work helpers only: concat",
+ "kernel_warnings": [
+  "left out of the kernel (reference / check / setup by name): reference",
+  "main lines between the markers left out (setup / check loops)"
+ ],
+ "kticks": 734,
+ "loops": [
+  {
+   "line": 27,
+   "end": 32,
+   "ticks": 295,
+   "share": 0.40168029064486827,
+   "dot": 0,
+   "wordld": 101,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int p = 0; p < HW; p++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 29,
+   "end": 30,
+   "ticks": 149,
+   "share": 0.20322434150772023,
+   "dot": 0,
+   "wordld": 51,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < CO; c++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 22,
+   "end": 23,
+   "ticks": 147,
+   "share": 0.20027247956403268,
+   "dot": 0,
+   "wordld": 98,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int p = 0; p < HW; p++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 25,
+   "end": 26,
+   "ticks": 143,
+   "share": 0.19482288828337874,
+   "dot": 0,
+   "wordld": 66,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int p = 0; p < HW; p++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 21,
+   "end": 23,
+   "ticks": 0,
+   "share": 0.0,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < C1; c++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 24,
+   "end": 26,
+   "ticks": 0,
+   "share": 0.0,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < C2; c++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

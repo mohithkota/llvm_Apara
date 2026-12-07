@@ -1,0 +1,25 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/fn03_table/f2_unrolled_table/src/f2_unrolled_table.c",
+ "kernel": [
+  10,
+  16
+ ],
+ "kticks": 4,
+ "loops": [
+  {
+   "line": 14,
+   "end": 15,
+   "ticks": 4,
+   "share": 1.0,
+   "dot": 0,
+   "wordld": 1,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int i = 0; i < 4; i++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  }
+ ]
+}

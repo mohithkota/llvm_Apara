@@ -1,0 +1,246 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/verify_profiler/new/m040_linear_grad_outer/with_prof/src/m040_linear_grad_outer.c",
+ "kernel": [
+  1,
+  78
+ ],
+ "kticks": 8746,
+ "loops": [
+  {
+   "line": 46,
+   "end": 47,
+   "ticks": 5285,
+   "share": 0.6042762405671164,
+   "dot": 0,
+   "wordld": 1226,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 8, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int i = g_i - 1; i >= 0; i--)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 70,
+   "end": 73,
+   "ticks": 1296,
+   "share": 0.14818202606906014,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized: could not determine number of loop iterations",
+    "loop not vectorized"
+   ],
+   "code": "for (int i = 0; i < g_i; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 61,
+   "end": 62,
+   "ticks": 648,
+   "share": 0.07409101303453007,
+   "dot": 0,
+   "wordld": 480,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 8, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int i = 0; i < MAXI; i++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 59,
+   "end": 60,
+   "ticks": 512,
+   "share": 0.058541047335924995,
+   "dot": 0,
+   "wordld": 672,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 8, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int o = 0; o < MAXO; o++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 22,
+   "end": 27,
+   "ticks": 336,
+   "share": 0.03838326091927739,
+   "dot": 0,
+   "wordld": 148,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 8, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int i = 0; i < g_i; i++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 42,
+   "end": 48,
+   "ticks": 270,
+   "share": 0.030871255431054196,
+   "dot": 0,
+   "wordld": 34,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int o = 0; o < g_o; o++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 24,
+   "end": 25,
+   "ticks": 201,
+   "share": 0.022947633203750296,
+   "dot": 0,
+   "wordld": 104,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = 0; b < g_b; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 67,
+   "end": 74,
+   "ticks": 72,
+   "share": 0.008232334781614453,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int o = 0; o < g_o; o++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 21,
+   "end": 31,
+   "ticks": 32,
+   "share": 0.0037045506517265044,
+   "dot": 0,
+   "wordld": 72,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int o = 0; o < g_o; o++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 58,
+   "end": 63,
+   "ticks": 24,
+   "share": 0.002744111593871484,
+   "dot": 0,
+   "wordld": 48,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = 0; b < MAXB; b++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 36,
+   "end": 39,
+   "ticks": 21,
+   "share": 0.002439210305663541,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 8, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int o = 0; o < MAXO; o++) {",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 29,
+   "end": 29,
+   "ticks": 16,
+   "share": 0.0018522753258632522,
+   "dot": 0,
+   "wordld": 36,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = 0; b < g_b; b++) s += Err[b][o];",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 38,
+   "end": 38,
+   "ticks": 11,
+   "share": 0.0012196051528317706,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "Stores SLP vectorized with cost -2 and with tree size 2"
+   ],
+   "code": "for (int i = 0; i < MAXI; i++) DWR[o][i] = 0;",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 41,
+   "end": 50,
+   "ticks": 10,
+   "share": 0.001143379830779785,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "while (b < g_b) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

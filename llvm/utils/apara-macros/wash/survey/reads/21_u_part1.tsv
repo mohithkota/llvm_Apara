@@ -1,0 +1,21 @@
+^llvm/include/llvm/.*\.td$	all	S	TableGen descriptions (value types, intrinsics, target framework)
+clang/lib/CodeGen/ABIInfo.cpp	all	X	homogeneous aggregate / vector ABI rules for ARM / PPC
+clang/lib/CodeGen/ABIInfoImpl.cpp	427	X	128-bit vector ABI
+clang/lib/CodeGen/CGDecl.cpp	1005,1019	F	local initialiser: constant <= 32 bytes stored directly instead of copied from a global
+clang/lib/CodeGen/CGDecl.cpp	1031	F	local initialiser: byte-pattern init <= 64 bytes as stores
+clang/lib/CodeGen/CGExpr.cpp	836	C	cache size
+clang/lib/CodeGen/CGExpr.cpp	6013,6034	N	OpenCL / CUDA FP accuracy
+clang/lib/CodeGen/CGRecordLayoutBuilder.cpp	454	F	bit-field storage unit clipping (fine-grained bit-field access) -- access width chosen for x86/ARM
+clang/lib/CodeGen/CodeGenModule.cpp	229,231,302,303,313,315,974	X	RISC-V ABI FLEN / CFGuard
+clang/lib/CodeGen/CodeGenModule.cpp	2162,2164,2166,2168,2170	N	SPIR kernel arg address spaces
+clang/lib/CodeGen/TargetInfo.cpp	164	X	Windows stack probe
+clang/tools/driver/cc1_main.cpp	all	C	compiler stack sizes
+llvm/include/llvm/Analysis/LazyCallGraph.h	449,579	C	small-size switch to set
+llvm/include/llvm/Analysis/IRSimilarityIdentifier.h	all	N	IR outliner similarity
+llvm/include/llvm/CodeGen/MachineBasicBlock.h	1153	C	liveness neighbourhood 10
+llvm/include/llvm/CodeGen/MachineBranchProbabilityInfo.h	31	S	default edge weight (equal split when no data)
+llvm/include/llvm/CodeGen/MachinePipeliner.h	444	F	default processor-resource count 16 for the pipeliner DFA
+llvm/include/llvm/CodeGen/MachineScheduler.h	648	C	interval cut-off 10
+llvm/include/llvm/CodeGen/RDFGraph.h	all	C	allocator sizes
+llvm/include/llvm/CodeGen/RDFRegisters.h	all	C	set size
+llvm/include/llvm/CodeGen/VLIWMachineScheduler.h	119,120,121,122,170	F	VLIW (Hexagon) scheduler priorities 200 / 50 / 75, scale 10, small block 50 -- used only if APARA selects the VLIW scheduler

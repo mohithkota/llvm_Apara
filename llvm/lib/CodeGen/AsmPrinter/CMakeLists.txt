@@ -1,0 +1,40 @@
+add_llvm_component_library(LLVMAsmPrinter
+  AccelTable.cpp
+  AddressPool.cpp
+  AsmPrinter.cpp
+  AsmPrinterDwarf.cpp
+  AsmPrinterInlineAsm.cpp
+  DbgEntityHistoryCalculator.cpp
+  DebugHandlerBase.cpp
+  DebugLocStream.cpp
+  DIE.cpp
+  DIEHash.cpp
+  DwarfCFIException.cpp
+  DwarfCompileUnit.cpp
+  DwarfDebug.cpp
+  DwarfExpression.cpp
+  DwarfFile.cpp
+  DwarfStringPool.cpp
+  DwarfUnit.cpp
+  EHStreamer.cpp
+  ErlangGCPrinter.cpp
+  OcamlGCPrinter.cpp
+  PseudoProbePrinter.cpp
+
+  DEPENDS
+  intrinsics_gen
+
+  LINK_COMPONENTS
+  Analysis
+  BinaryFormat
+  CodeGen
+  CodeGenTypes
+  Core
+  DebugInfoDWARF
+  MC
+  MCParser
+  Remarks
+  Support
+  Target
+  TargetParser
+  )

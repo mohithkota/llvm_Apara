@@ -1,0 +1,44 @@
+llvm/lib/Transforms/Vectorize/LoadStoreVectorizer.cpp	185	F	stack objects assumed realignable to 4
+llvm/lib/Transforms/Vectorize/LoadStoreVectorizer.cpp	260,1430	C	reorder depth 3, chains tried 64
+llvm/lib/Transforms/Vectorize/LoadStoreVectorizer.cpp	1367	F	element must be <= half a vector register
+llvm/lib/Transforms/Vectorize/LoopVectorizationLegality.cpp	37	F	if-conversion inside the vectorizer on
+llvm/lib/Transforms/Vectorize/LoopVectorizationLegality.cpp	41	F	strided pointer IVs off
+llvm/lib/Transforms/Vectorize/LoopVectorizationLegality.cpp	47	S	hints allow reordering
+llvm/lib/Transforms/Vectorize/LoopVectorizationLegality.cpp	55,59	F	runtime SCEV-check budget 16 / 128 (pragma)
+llvm/lib/Transforms/Vectorize/LoopVectorizationLegality.cpp	82	F	max interleave factor 16
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	179,189	F	epilogue vectorization on, minimum VF 16
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	196	F	vectorizer-min-trip-count 16 (TinyTripCountVectorThreshold)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	202	F	memory runtime-check budget 128
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	261,266,271,277	F	VF pressure invariants off, maximize bandwidth off (APARA TTI overrides shouldMaximizeVectorBandwidth), interleaved accesses off, masked interleaved off
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	288	F	tiny trip count interleave threshold 128
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	317	S	scalable-vector test switch
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	327,350,368,373,379,384	F	interleave / reduction preferences (aggressive IL with scalar pred, small-loop scalar reduction off, nested reduction IC 2, in-loop reductions off, ordered off, predicated select off)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	332	F	small-loop-cost 20: loops cheaper than this get interleaved
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	337,344,360,364	F	block-frequency weighting on, runtime interleave of load/store loops on, IV register heuristic on, conditional store vectorization on
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	400	S	stress test
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	407,410	F	interleave loops on, vectorize loops on (pipeline switches)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	423	F	wider VF for vector call variants on
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	429,432,435	F	runtime-check bypass branch weights 1:127
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	453	F	predicated block executes 1 in 2 iterations (cost scaling)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	2139	F	assumed trip count 2 for epilogue cost
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	5511,5529,5638	F	interleave count: at most TC / (2 x VF); small-loop IC halving
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	6190	F	scalarised predicated memory cost 3,000,000 (forbid)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	6410	F	reduction pattern cost comparison (x2 ext)
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	7447	F	VPlan-native default VF 4
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	9935	F	runtime checks profitable only if trip count >= 10 x check cost / scalar cost
+llvm/lib/Transforms/Vectorize/LoopVectorize.cpp	7340	A	APARA mul-acc in-loop profitability (APARA change in generic code)
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	111	F	SLP on
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	118,120	A	APARA switches (splat broadcast cost, honour APARA lanes)
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	138,142,149	F	horizontal reductions on; start at stores off; identity optimisation on
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	154,170	F	SLP max / min vector register size 128 bits (APARA TTI answers getRegisterBitWidth / getMinVectorRegisterBitWidth -- these are the fallbacks)
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	166	C	schedule budget 100000
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	174	C	recursion depth 12
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	178	F	minimum tree size 3
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	184,193	F	look-ahead depth 2 / root 2 (operand reordering quality)
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	202,207,211,952,1314,5003	C	alias-check limit 10, memory dependence distance 160, min schedule region 16, use limits
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	1270,1275,1277,1281,1283,1285,1688	F	look-ahead operand scores: consecutive loads 4, splat / reversed 3, extracts 4/3, constants 2, scale 10
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	1164,15815	F	min VF = max(2, min vector register / element size)
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	4293,5657,8695	F	reordering / tiny-tree limits 4
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	12996	C	dependence distance 2 x 160
+llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp	14541,14542,14543	F	reduction limits: 4 reduced values min, 4 registers, 128 values max
+llvm/lib/Transforms/Vectorize/VPlanSLP.cpp	40	C	look-ahead 5

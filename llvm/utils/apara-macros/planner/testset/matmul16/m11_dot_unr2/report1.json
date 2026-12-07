@@ -1,0 +1,100 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/matmul16/m11_dot_unr2/src/m11_dot_unr2.c",
+ "kernel": [
+  6,
+  30
+ ],
+ "kticks": 1747,
+ "loops": [
+  {
+   "line": 18,
+   "end": 24,
+   "ticks": 1536,
+   "share": 0.8792215226101889,
+   "dot": 1024,
+   "wordld": 1024,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (j = 0; j < 16; j++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 14,
+   "end": 14,
+   "ticks": 128,
+   "share": 0.07326846021751574,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (k = 0; k < 16; k++) for (j = 0; j < 16; j++) Bt[j*16+k] = B[k*16+j];",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 14,
+   "end": 14,
+   "ticks": 128,
+   "share": 0.07326846021751574,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (k = 0; k < 16; k++) for (j = 0; j < 16; j++) Bt[j*16+k] = B[k*16+j];",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 8,
+   "end": 12,
+   "ticks": 40,
+   "share": 0.02289639381797367,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (i = 0; i < 256; i++) {",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 15,
+   "end": 25,
+   "ticks": 40,
+   "share": 0.02289639381797367,
+   "dot": 0,
+   "wordld": 32,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (i = 0; i < 16; i++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

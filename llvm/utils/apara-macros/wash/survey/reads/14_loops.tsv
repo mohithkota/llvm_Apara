@@ -1,0 +1,62 @@
+^llvm/(lib|include/llvm)/Transforms/Scalar/(LICM|SimpleLoopUnswitch|LoopRotation|IndVarSimplify|LoopStrengthReduce|LoopUnrollPass|LoopUnrollAndJam|LoopDeletion|LoopIdiomRecognize|LoopDistribute|LoopLoadElimination|LoopSink|LoopFlatten|LoopInterchange|LoopSimplifyCFG|LoopInstSimplify|LoopPassManager|LoopVersioningLICM|LoopFuse|LoopDataPrefetch|LoopBoundSplit|LoopPredication|InductiveRangeCheck|LoopTermFold)	all	S	loop passes: structural numbers (2-input PHIs, operand counts, metadata sizes, bit widths) -- exceptions below
+^llvm/lib/Transforms/Scalar/(InductiveRangeCheckElimination|LoopPredication|LoopDataPrefetch|LoopFuse|LoopBoundSplit|LoopVersioningLICM)	all	N	not in the APARA O2 pipeline (IRCE / guards / prefetch / fusion / bound split / versioning-LICM)
+^llvm/lib/Transforms/Scalar/(LoopFlatten|LoopInterchange|LoopUnrollAndJamPass)	all	F	off in the default pipeline (enable-loop-flatten / interchange / unroll-and-jam = false) -- their thresholds (flatten cost 2, interchange caps 100/10, unroll-and-jam 60 / pragma 1024) count as F if switched on
+llvm/lib/Transforms/Scalar/IndVarSimplify.cpp	112	F	use post-increment ranges (on)
+llvm/lib/Transforms/Scalar/IndVarSimplify.cpp	115	F	linear-function test replacement LFTR on (rewrite exit test on a canonical IV)
+llvm/lib/Transforms/Scalar/IndVarSimplify.cpp	119	F	loop predication of exits on
+llvm/lib/Transforms/Scalar/IndVarSimplify.cpp	123	F	IV widening on (i32 IV -> i64): assumes 64-bit addressing is cheap (APARA: word width / sext cost)
+llvm/lib/Transforms/Scalar/IndVarSimplify.cpp	758	C	recursion depth 6
+llvm/lib/Transforms/Scalar/LICM.cpp	116	F	scalar promotion of memory in loops on
+llvm/lib/Transforms/Scalar/LICM.cpp	120	F	control-flow hoisting off
+llvm/lib/Transforms/Scalar/LICM.cpp	124	S	thread-model override (correctness)
+llvm/lib/Transforms/Scalar/LICM.cpp	128	C	max uses traversed 8 (load-only check)
+llvm/lib/Transforms/Scalar/LICM.cpp	133	F	FP reassociation for hoisting: <= 5
+llvm/lib/Transforms/Scalar/LICM.cpp	147,155	C	MemorySSA caps 100 / 250 (promotion gives up on bigger loops: changes code above the cap)
+llvm/lib/Transforms/Scalar/LoopDeletion.cpp	41	F	symbolic execution of the first iteration on
+llvm/lib/Transforms/Scalar/LoopDistribute.cpp	91,97,114	F	loop distribution: off by default; non-if-convertible off
+llvm/lib/Transforms/Scalar/LoopDistribute.cpp	100,105	F	runtime-check budget 8 / 128 (pragma)
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	113,121,129	F	memset / memcpy idiom recognition on
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	136	F	code-size heuristics for idioms on
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	376,384,388,392,396	S	memset_pattern16 shape (Darwin libcall)
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	1776	F	ffs idiom canonical size 6 instructions
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	1860	F	popcount idiom only if target says fast popcount (APARA hook)
+llvm/lib/Transforms/Scalar/LoopIdiomRecognize.cpp	1873	F	popcount idiom only for loop bodies < 20 instructions
+llvm/lib/Transforms/Scalar/LoopLoadElimination.cpp	75	F	runtime-check budget 8
+llvm/lib/Transforms/Scalar/LoopRotation.cpp	34	F	rotation-max-header-size 16 (header duplicated when rotating)
+llvm/lib/Transforms/Scalar/LoopRotation.cpp	38	S	LTO prepare switch
+llvm/lib/Transforms/Scalar/LoopSimplifyCFG.cpp	39	F	terminator folding on
+llvm/lib/Transforms/Scalar/LoopSink.cpp	57,84	F	sink when block frequency < 90 % of preheader
+llvm/lib/Transforms/Scalar/LoopSink.cpp	62	C	max 30 use blocks
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	139,145	C	max IV users 200, salvage size 64
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	149	F	LSR PHI elimination on
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	154	F	lsr-insns-cost: instruction count is the first cost key (on)
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	159	F	narrow search space by experiments off
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	166	F	filter same scaled register on
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	189	C	setup cost depth 7
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	197	F	drop LSR solution if less profitable: off
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	206	S	stress test switch
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	1343	C	setup cost saturates at 65536
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	1414	F	symbolic immediate cost 64
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	1999	F	max IV chains 8
+llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp	3605,3768,3777	C	reassociation depth 3
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	75	S	SCEV forgetting switch
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	95,196,229	F	full-unroll threshold boost up to 400 % (100 % at -Os) when simplification is predicted
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	104	C	analyse at most 10 iterations for the boost
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	138	F	unroll-max-upperbound 8 (unroll by max trip count)
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	143	F	pragma unroll threshold 16384
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	148	F	flat-loop trip count threshold 5 (do not runtime-unroll loops with low trip count)
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	167,171,195	F	unroll threshold 300 at -O3, 150 otherwise
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	198	F	partial unroll threshold 150
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	201	F	default runtime unroll count 8
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	205	F	BEInsns 2 (cost of the backedge per iteration)
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	214	F	unroll-and-jam inner threshold 60
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	748,749,752,810,814	F	full-unroll boost % formula
+llvm/lib/Transforms/Scalar/LoopUnrollPass.cpp	855,1104	S	count < 2 = no unroll
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	86	F	non-trivial unswitch off (O3 turns it on)
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	91	F	unswitch-threshold 50
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	99	F	skip outer-IV conditions off
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	106,110,113	F	unswitch cost multiplier on, sibling divisor 2, 8 unscaled candidates
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	117	N	guards
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	122,129	F	drop implicit null checks off; MSSA threshold 100 (C)
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	131	S	freeze unswitched condition (correctness)
+llvm/lib/Transforms/Scalar/SimpleLoopUnswitch.cpp	139,146	F	inject invariant conditions on, hotness threshold 16

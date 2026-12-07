@@ -1,0 +1,26 @@
+# broad rules first: any later, more specific rule overrides them (apply order = file name order, later wins)
+^clang/include/clang/	all	S	clang headers: AST / Sema / Lex / Basic data structures and tables
+^llvm/tools/	all	S	llc / opt drivers
+^clang/include/clang-c/	all	S	libclang C API enums
+^clang/(lib|include/clang)/(Sema|AST|Lex|Parse|Serialization|Edit|Analysis|Tooling|Index|ExtractAPI|InstallAPI|APINotes|Rewrite|Format|ARCMigrate|CrossTU|DirectoryWatcher|Interpreter|Support)/	all	S	C language front end (parse / type rules / constant evaluation / diagnostics): no code-shape decisions; SmallVector sizes = C
+^clang/lib/(Basic|Frontend|FrontendTool|Driver)/	all	S	front-end infrastructure (remaining rows: parsing, paths, diagnostics)
+^clang/lib/Headers/	all	S	builtin C headers (APARA uses its own apara/ headers; x86 intrinsics headers = X, never included by the APARA toolchain)
+^llvm/(lib|include/llvm)/(Support|ADT|Demangle|Option|BinaryFormat|Object|ObjectYAML|Bitcode|Bitstream|Remarks|TextAPI|AsmParser|IRReader|Linker|Testing|FileCheck|WindowsDriver|WindowsManifest|ToolDrivers|InterfaceStub|Debuginfod|XRay|DebugInfo|DWARFLinker|DWP|DWARFLinkerParallel|ProfileData|LTO|ExecutionEngine|FuzzMutate|MCA|Extensions|Passes/StandardInstrumentations|Config|Plugins|IRPrinter)/	all	S	infrastructure: containers / hashing / file formats / parsing / profiling data -- no code-shape decisions for the compiled program (growth factors, hash mixes, buffer sizes are compiler-internal = C)
+^llvm/(lib|include/llvm)/IR/	all	S	IR core: instruction encodings, operand layout, attributes, DataLayout, verifier, constant folding by language rules
+^llvm/(lib|include/llvm)/CodeGenTypes/	all	S	MVT / LLT value types
+^llvm/(lib|include/llvm)/MC/	all	S	machine-code layer: encodings, fragments, object writing (APARA image is produced by APARAImage)
+^llvm/(lib|include/llvm)/TargetParser/	all	X	CPU name / feature tables for x86, ARM, AArch64, RISCV, CSKY, LoongArch ... (needed by clang driver; APARA unused)
+^llvm/(lib|include/llvm)/Frontend/	all	N	OpenMP / OpenACC / HLSL front-end helpers
+^llvm/lib/Target/RISCV/	all	X	RISCV description kept only to build TargetParser tables
+^llvm/(lib|include/llvm)/Transforms/(Instrumentation|Coroutines|ObjCARC|CFGuard|HipStdPar)/	all	N	not in the APARA pipeline: sanitizers / PGO instrumentation / coroutines (C++) / ObjC / Windows / HIP -- the APARA C subset and driver never schedule them
+^llvm/(lib|include/llvm)/CodeGen/GlobalISel/	all	N	GlobalISel: APARA selects with SelectionDAG (APARATargetMachine has no GlobalISel); not executed
+^clang/lib/StaticAnalyzer/	all	N	static analyzer: not part of compilation
+^clang/lib/CodeGen/Targets/	all	X	per-CPU ABI lowering (x86, ARM, AArch64, AMDGPU ...); APARA ABI is the default/APARA path
+^llvm/lib/CodeGen/MIRParser/	all	S	MIR text
+^llvm/(lib|include/llvm)/Transforms/(InstCombine|AggressiveInstCombine)/	all	S	InstCombine: canonicalising rewrites; numbers are operand indices, bit patterns, FP identities (1.0, 0.5, -1.0), enum masks -- no cost threshold
+^llvm/(lib|include/llvm)/Transforms/Utils/	all	S	transform utilities: IR surgery helpers; numbers are operand indices / PHI sizes / bit widths / math identities (listed exceptions below)
+^llvm/(lib|include/llvm)/Transforms/IPO/	all	S	IPO: structural numbers (operand indices, attribute bit masks, Attributor lattice encodings) -- exceptions below
+^llvm/(lib|include/llvm)/Transforms/Vectorize/	all	S	vectorizers: structural numbers (VF doubling, 2-operand checks, mask halves, PHI sizes) -- exceptions below
+^llvm/(lib|include/llvm)/Transforms/Scalar/	all	S	scalar passes: structural numbers -- exceptions below
+^clang/lib/ASTMatchers/	all	S	AST matchers (tooling)
+^llvm/include/llvm-c/	all	S	LLVM C API enums

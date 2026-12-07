@@ -1,0 +1,58 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/h052_softmax_int/report_test/c2_v1/src/h052_softmax_int.c",
+ "kernel": [
+  13,
+  44
+ ],
+ "kticks": 1475,
+ "loops": [
+  {
+   "line": 14,
+   "end": 43,
+   "ticks": 854,
+   "share": 0.578947368421053,
+   "dot": 0,
+   "wordld": 43,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int r = 0; r < ROWS; r++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 36,
+   "end": 42,
+   "ticks": 388,
+   "share": 0.2631578947368418,
+   "dot": 0,
+   "wordld": 20,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int j = 0; j < N; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 26,
+   "end": 30,
+   "ticks": 233,
+   "share": 0.15789473684210523,
+   "dot": 0,
+   "wordld": 12,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int j = 0; j < N; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  }
+ ]
+}

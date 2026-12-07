@@ -1,0 +1,21 @@
+llvm/lib/CodeGen/MachineBlockPlacement.cpp	1396,1399,3348,3360	F	profile-likely probability (2 x / 150), tail-dup profile % and placement penalty %
+llvm/lib/CodeGen/MachineBlockPlacement.cpp	3542	F	ext-TSP block size = 4 bytes per instruction (x86/ARM encoding assumption; APARA: 8 words per bundle)
+llvm/lib/CodeGen/MachineBranchProbabilityInfo.cpp	65	F	hot edge = static likely %
+llvm/lib/CodeGen/MachineFunction.cpp	1431	C	constant pool merge <= 128 bytes
+llvm/lib/CodeGen/MachinePipeliner.cpp	216	C	circuit search max paths 5
+llvm/lib/CodeGen/MachinePipeliner.cpp	1519	F	pipeliner register-pressure margin %
+llvm/lib/CodeGen/MachineScheduler.cpp	177	C	DFS subtree size 8
+llvm/lib/CodeGen/MachineScheduler.cpp	1836	F	memory-op cluster length 2
+llvm/lib/CodeGen/MachineScheduler.cpp	1933	C	fast clustering threshold
+llvm/lib/CodeGen/MachineScheduler.cpp	3256	F	track register pressure when region > half the integer registers
+llvm/lib/CodeGen/MachineSink.cpp	891	F	split critical edge for sinking: probability threshold %
+llvm/lib/CodeGen/RegAllocEvictionAdvisor.cpp	247	F	eviction: broken hint cost 10
+llvm/lib/CodeGen/RegAllocGreedy.cpp	190	F	split hysteresis 2007/2048
+llvm/lib/CodeGen/RegAllocGreedy.cpp	716	C	bundle group size 8
+llvm/lib/CodeGen/RegisterScavenging.cpp	136	C	scavenging look-ahead 25
+llvm/lib/CodeGen/ScheduleDAGInstrs.cpp	1391	F	subtree classification: >= 4 data successors
+llvm/lib/CodeGen/SelectOptimize.cpp	913,1227,1250,1251,1252	F	select-vs-branch model: cold operand %, mispredict cost /100, predictable path cost (3 x T + F) / 4
+llvm/lib/CodeGen/SelectionDAG/FastISel.cpp	all	N	FastISel (-O0 only)
+llvm/lib/CodeGen/SelectionDAG/InstrEmitter.cpp	38	F	minimum register-class size 4 when constraining
+llvm/lib/CodeGen/SelectionDAG/ResourcePriorityQueue.cpp	377,378,379,380,381,382,383,384	F	VLIW resource priority queue weights (200/50/15/5, 20/10/5, 2) -- only with that scheduler
+llvm/lib/CodeGen/SelectionDAG/ScheduleDAGRRList.cpp	2673	F	ready delay 3

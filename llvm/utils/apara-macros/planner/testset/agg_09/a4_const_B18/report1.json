@@ -1,0 +1,9 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/agg_09/a4_const_B18/src/a4_const_B18.c",
+ "kernel": [
+  12,
+  18
+ ],
+ "kticks": 10,
+ "loops": []
+}

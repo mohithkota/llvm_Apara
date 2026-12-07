@@ -1,0 +1,64 @@
+{
+ "src": "agent/c2_v21/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  219
+ ],
+ "kticks": 1954,
+ "loops": [
+  {
+   "line": 60,
+   "end": 70,
+   "ticks": 1536,
+   "share": 0.7860798362333674,
+   "dot": 0,
+   "wordld": 128,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 47,
+   "end": 52,
+   "ticks": 304,
+   "share": 0.1555783009211873,
+   "dot": 0,
+   "wordld": 16,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t v = 0; v < 256; v++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 53,
+   "end": 58,
+   "ticks": 11,
+   "share": 0.005629477993858751,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (int32_t b = 0; b < 40; b++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

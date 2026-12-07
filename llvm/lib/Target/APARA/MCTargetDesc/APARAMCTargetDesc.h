@@ -1,0 +1,16 @@
+#ifndef LLVM_LIB_TARGET_APARA_MCTARGETDESC_APARAMCTARGETDESC_H
+#define LLVM_LIB_TARGET_APARA_MCTARGETDESC_APARAMCTARGETDESC_H
+
+#include <cstdint>
+
+#define GET_REGINFO_ENUM
+#include "APARAGenRegisterInfo.inc"
+
+#define GET_INSTRINFO_ENUM
+#define GET_INSTRINFO_MC_HELPER_DECLS
+#include "APARAGenInstrInfo.inc"
+
+#define GET_SUBTARGETINFO_ENUM
+#include "APARAGenSubtargetInfo.inc"
+
+#endif

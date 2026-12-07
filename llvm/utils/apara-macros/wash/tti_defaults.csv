@@ -1,0 +1,259 @@
+file,line,hook,returns,tcc,apara_overrides,body_lines
+include/llvm/Analysis/TargetTransformInfoImpl.h,49,getGEPCost,TTI::TCC_Basic | TTI::TCC_Free,TTI::TCC_Basic TTI::TCC_Free,no,9
+include/llvm/Analysis/TargetTransformInfoImpl.h,61,getEstimatedNumberOfCaseClusters,SI.getNumCases(),,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,71,getInliningThresholdMultiplier,1,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,72,getInliningCostBenefitAnalysisSavingsMultiplier,8,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,73,getInliningCostBenefitAnalysisProfitableMultiplier,8,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,76,adjustInliningThreshold,0,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,77,getCallerAllocaCost,0,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,81,getInlinerVectorBonusPercent,150,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,83,getMemcpyCost,TTI::TCC_Expensive,TTI::TCC_Expensive,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,87,getMaxMemIntrinsicInlineSizeThreshold,64,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,97,getSpeculationSlots,0,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,99,getPredictableBranchThreshold,"BranchProbability(99, 100)",,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,103,hasBranchDivergence,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,105,isSourceOfDivergence,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,107,isAlwaysUniform,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,109,isValidAddrSpaceCast,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,113,addrspacesMayAlias,true,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,117,getFlatAddressSpace,-1,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,119,collectFlatAddressOperands,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,124,isNoopAddrSpaceCast,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,125,canHaveNonUndefGlobalInitializerInAddressSpace,AS == 0,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,129,getAssumedAddrSpace,-1,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,131,isSingleThreaded,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,143,isLoweredToCall,false | true,,no,35
+include/llvm/Analysis/TargetTransformInfoImpl.h,179,isHardwareLoopProfitable,false,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,185,preferPredicateOverEpilogue,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,192,instCombineIntrinsic,std::nullopt,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,204,simplifyDemandedVectorEltsIntrinsic,std::nullopt,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,212,getUnrollingPreferences,nums:,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,216,getPeelingPreferences,nums:,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,219,isLegalAddImmediate,false,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,221,isLegalICmpImmediate,false,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,223,isLegalAddressingMode,!BaseGV && BaseOffset == 0 && (Scale == 0 || Scale == 1),,yes,5
+include/llvm/Analysis/TargetTransformInfoImpl.h,231,isLSRCostLess,nums:,,yes,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,238,isNumRegsMajorCostOfLSR,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,240,shouldFoldTerminatingConditionAfterLSR,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,242,isProfitableLSRChainElement,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,244,canMacroFuseCmp,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,246,canSaveCmp,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,253,getPreferredAddressingMode,TTI::AMK_None,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,257,isLegalMaskedStore,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,261,isLegalMaskedLoad,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,265,isLegalNTStore,Alignment >= DataSize && isPowerOf2_32(DataSize),,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,272,isLegalNTLoad,Alignment >= DataSize && isPowerOf2_32(DataSize),,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,279,isLegalBroadcastLoad,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,283,isLegalMaskedScatter,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,287,isLegalMaskedGather,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,291,forceScalarizeMaskedGather,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,295,forceScalarizeMaskedScatter,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,300,isLegalMaskedCompressStore,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,302,isLegalAltInstr,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,307,isLegalMaskedExpandLoad,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,309,enableOrderedReductions,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,311,hasDivRemOp,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,313,hasVolatileVariant,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,317,prefersVectorizedAddressing,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,319,getScalingFactorCost,-1 | 0,,no,7
+include/llvm/Analysis/TargetTransformInfoImpl.h,330,LSRWithInstrQueries,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,332,isTruncateFree,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,334,isProfitableToHoist,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,336,useAA,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,338,isTypeLegal,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,340,getRegUsageForType,1,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,342,shouldBuildLookupTables,true,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,344,shouldBuildLookupTablesForConstant,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,346,shouldBuildRelLookupTables,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,348,useColdCCForColdCall,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,350,getScalarizationOverhead,0,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,364,supportsEfficientVectorElementLoadStore,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,366,supportsTailCalls,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,368,supportsTailCallFor,supportsTailCalls(),,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,372,enableAggressiveInterleaving,false,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,376,enableMemCmpExpansion,{},,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,381,enableSelectOptimize,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,383,shouldTreatInstructionLikeSelect,nums:,,no,8
+include/llvm/Analysis/TargetTransformInfoImpl.h,392,enableInterleavedAccessVectorization,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,394,enableMaskedInterleavedAccessVectorization,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,396,isFPVectorizationPotentiallyUnsafe,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,398,allowsMisalignedMemoryAccesses,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,404,getPopcntSupport,TTI::PSK_Software,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,408,haveFastSqrt,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,410,isExpensiveToSpeculativelyExecute,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,412,isFCmpOrdCheaperThanFCmpZero,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,414,getFPOpCost,TargetTransformInfo::TCC_Basic,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,418,getIntImmCodeSizeCost,0,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,423,getIntImmCost,TTI::TCC_Basic,TTI::TCC_Basic,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,428,getIntImmCostInst,TTI::TCC_Free,TTI::TCC_Free,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,435,getIntImmCostIntrin,TTI::TCC_Free,TTI::TCC_Free,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,441,preferToKeepConstantsAttached,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,446,getNumberOfRegisters,8,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,448,getRegisterClassForType,Vector ? 1 : 0,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,463,getRegisterBitWidth,TypeSize::getFixed(32),,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,467,getMinVectorRegisterBitWidth,128,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,469,getMaxVScale,std::nullopt,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,470,getVScaleForTuning,std::nullopt,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,471,isVScaleKnownToBeAPowerOfTwo,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,478,getMinimumVF,"ElementCount::get(0, IsScalable)",,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,482,getMaximumVF,0,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,483,getStoreMinimumVF,VF,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,485,shouldConsiderAddressTypePromotion,false,,no,4
+include/llvm/Analysis/TargetTransformInfoImpl.h,491,getCacheLineSize,0,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,515,getMinPageSize,{},,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,517,getPrefetchDistance,0,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,518,getMinPrefetchStride,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,523,getMaxPrefetchIterationsAhead,UINT_MAX,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,524,enableWritePrefetching,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,525,shouldPrefetchAddressSpace,!AS,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,527,getMaxInterleaveFactor,1,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,529,getArithmeticInstrCost,1 | 3 | TTI::TCC_Expensive | TTI::TCC_Free | false | true,TTI::TCC_Expensive TTI::TCC_Free,yes,36
+include/llvm/Analysis/TargetTransformInfoImpl.h,570,getAltInstrCost,InstructionCost::getInvalid(),,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,584,getCastInstrCost,0 | 1,,yes,34
+include/llvm/Analysis/TargetTransformInfoImpl.h,622,getExtractWithExtendCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,628,getCFInstrCost,0 | 1,,yes,7
+include/llvm/Analysis/TargetTransformInfoImpl.h,637,getCmpSelInstrCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,644,getVectorInstrCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,651,getVectorInstrCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,657,getReplicationShuffleCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,663,getMemoryOpCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,671,getVPMemoryOpCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,678,getMaskedMemoryOpCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,684,getGatherScatterOpCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,692,getInterleavedMemoryOpCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,699,getIntrinsicInstrCost,0 | 1,,yes,43
+include/llvm/Analysis/TargetTransformInfoImpl.h,744,getCallInstrCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,751,getNumberOfParts,1,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,753,getAddressComputationCost,0,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,758,getArithmeticReductionCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,764,getMinMaxReductionCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,770,getExtendedReductionCost,1,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,777,getMulAccReductionCost,1,,yes,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,783,getCostOfKeepingLiveOverCall,0,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,787,getTgtMemIntrinsic,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,791,getAtomicMemIntrinsicMaxElementSize,0,,no,8
+include/llvm/Analysis/TargetTransformInfoImpl.h,814,getMemcpyLoopResidualLoweringType,nums:8,,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,825,areInlineCompatible,nums:,,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,833,getInlineCallPenalty,DefaultCallPenalty,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,838,areTypesABICompatible,nums:,,no,6
+include/llvm/Analysis/TargetTransformInfoImpl.h,846,isIndexedLoadLegal,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,851,isIndexedStoreLegal,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,856,getLoadStoreVecRegBitWidth,128,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,858,isLegalToVectorizeLoad,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,860,isLegalToVectorizeStore,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,862,isLegalToVectorizeLoadChain,true,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,867,isLegalToVectorizeStoreChain,true,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,872,isLegalToVectorizeReduction,true,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,877,isElementTypeLegalForScalableVector,true,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,879,getLoadVectorFactor,VF,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,885,getStoreVectorFactor,VF,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,891,preferInLoopReduction,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,896,preferPredicatedReductionSelect,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,901,preferEpilogueVectorization,true,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,905,shouldExpandReduction,true,,yes,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,907,getGISelRematGlobalCost,1,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,909,getMinTripCountTailFoldingThreshold,0,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,911,supportsScalableVectors,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,913,enableScalableVectorization,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,915,hasActiveVectorLength,false,,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,927,hasArmWideBranch,false,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,929,getMaxNumArgs,UINT_MAX,,no,1
+include/llvm/Analysis/TargetTransformInfoImpl.h,934,minRequiredElementSize,CI->getValue().getSignificantBits() - 1 | Cast->getSrcTy()->getScalarSizeInBits() | Cast->getSrcTy()->getScalarSizeInBit,,no,53
+include/llvm/Analysis/TargetTransformInfoImpl.h,988,isStridedAccess,Ptr && isa<SCEVAddRecExpr>(Ptr),,no,3
+include/llvm/Analysis/TargetTransformInfoImpl.h,1000,isConstantStridedAccessLessThan,StrideVal.getSExtValue() < MergeDistance | false,,no,10
+include/llvm/Analysis/TargetTransformInfoImpl.h,1026,getGEPCost,!BaseGV ? TTI::TCC_Free : TTI::TCC_Basic | TTI::TCC_Basic | TTI::TCC_Free,TTI::TCC_Basic TTI::TCC_Free,no,75
+include/llvm/Analysis/TargetTransformInfoImpl.h,1104,getPointersChainCost,Cost,TTI::TCC_Free,no,32
+include/llvm/Analysis/TargetTransformInfoImpl.h,1141,getInstructionCost,0 | 4 | CostKind == TTI::TCK_RecipThroughput ? -1 : 1 | CostKind == TTI::TCK_RecipThroughput ? -1 : TTI::TCC_Basic | TTI,TTI::TCC_Basic TTI::TCC_Free,no,269
+include/llvm/Analysis/TargetTransformInfoImpl.h,1413,isExpensiveToSpeculativelyExecute,Cost >= TargetTransformInfo::TCC_Expensive,,no,7
+include/llvm/CodeGen/BasicTTIImpl.h,89,getBroadcastShuffleOverhead,Cost,,no,13
+include/llvm/CodeGen/BasicTTIImpl.h,106,getPermuteShuffleOverhead,Cost,,no,17
+include/llvm/CodeGen/BasicTTIImpl.h,127,getExtractSubvectorOverhead,Cost,,no,22
+include/llvm/CodeGen/BasicTTIImpl.h,155,getInsertSubvectorOverhead,Cost,,no,22
+include/llvm/CodeGen/BasicTTIImpl.h,191,getISDIndexedMode,ISD::POST_DEC | ISD::POST_INC | ISD::PRE_DEC | ISD::PRE_INC | ISD::UNINDEXED,,no,15
+include/llvm/CodeGen/BasicTTIImpl.h,207,getCommonMaskedMemoryOpCost,InstructionCost::getInvalid() | LoadCost + PackingCost + ConditionalCost,,no,49
+include/llvm/CodeGen/BasicTTIImpl.h,263,BaseT,nums:,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,271,allowsMisalignedMemoryAccesses,nums:,,no,5
+include/llvm/CodeGen/BasicTTIImpl.h,279,hasBranchDivergence,false,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,281,isSourceOfDivergence,false,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,283,isAlwaysUniform,false,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,285,isValidAddrSpaceCast,false,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,289,addrspacesMayAlias,true,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,293,getFlatAddressSpace,-1,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,298,collectFlatAddressOperands,false,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,303,isNoopAddrSpaceCast,nums:,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,307,getAssumedAddrSpace,getTLI()->getTargetMachine().getAssumedAddrSpace(V),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,311,isSingleThreaded,nums:,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,326,isLegalAddImmediate,getTLI()->isLegalAddImmediate(imm),,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,330,isLegalICmpImmediate,getTLI()->isLegalICmpImmediate(imm),,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,334,isLegalAddressingMode,"getTLI()->isLegalAddressingMode(DL, AM, Ty, AddrSpace, I)",,yes,8
+include/llvm/CodeGen/BasicTTIImpl.h,345,getPreferredLargeGEPBaseOffset,nums:,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,349,getStoreMinimumVF,"VF | getTLI()->isTruncStoreLegal(LegalizedVT, ValVT) | true",,no,18
+include/llvm/CodeGen/BasicTTIImpl.h,369,isIndexedLoadLegal,"getTLI()->isIndexedLoadLegal(getISDIndexedMode(M), VT)",,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,375,isIndexedStoreLegal,"getTLI()->isIndexedStoreLegal(getISDIndexedMode(M), VT)",,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,381,isLSRCostLess,"TargetTransformInfoImplBase::isLSRCostLess(C1, C2)",,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,385,isNumRegsMajorCostOfLSR,TargetTransformInfoImplBase::isNumRegsMajorCostOfLSR(),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,389,shouldFoldTerminatingConditionAfterLSR,nums:,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,394,isProfitableLSRChainElement,TargetTransformInfoImplBase::isProfitableLSRChainElement(I),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,398,getScalingFactorCost,-1 | 0,,no,10
+include/llvm/CodeGen/BasicTTIImpl.h,411,isTruncateFree,"getTLI()->isTruncateFree(Ty1, Ty2)",,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,415,isProfitableToHoist,getTLI()->isProfitableToHoist(I),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,419,useAA,getST()->useAA(),,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,421,isTypeLegal,getTLI()->isTypeLegal(VT),,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,426,getRegUsageForType,"getTLI()->getNumRegisters(Ty->getContext(), ETy)",,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,431,getGEPCost,nums:,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,437,getEstimatedNumberOfCaseClusters,1 | N,,no,55
+include/llvm/CodeGen/BasicTTIImpl.h,496,shouldBuildLookupTables,nums:,,yes,5
+include/llvm/CodeGen/BasicTTIImpl.h,502,shouldBuildRelLookupTables,false | true,,no,24
+include/llvm/CodeGen/BasicTTIImpl.h,527,haveFastSqrt,nums:,,no,6
+include/llvm/CodeGen/BasicTTIImpl.h,534,isFCmpOrdCheaperThanFCmpZero,true,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,538,getFPOpCost,TargetTransformInfo::TCC_Basic | TargetTransformInfo::TCC_Expensive,,no,9
+include/llvm/CodeGen/BasicTTIImpl.h,548,preferToKeepConstantsAttached,"!getTLI()->isIntDivCheap(VT, Fn.getAttributes()) | false",,no,17
+include/llvm/CodeGen/BasicTTIImpl.h,567,getInliningThresholdMultiplier,1,,yes,1
+include/llvm/CodeGen/BasicTTIImpl.h,568,adjustInliningThreshold,0,,yes,1
+include/llvm/CodeGen/BasicTTIImpl.h,569,getCallerAllocaCost,0,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,573,getInlinerVectorBonusPercent,150,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,575,getUnrollingPreferences,nums:16 18 2 28 32 4 40 64 8,,yes,69
+include/llvm/CodeGen/BasicTTIImpl.h,647,getPeelingPreferences,nums:,,yes,6
+include/llvm/CodeGen/BasicTTIImpl.h,655,isHardwareLoopProfitable,nums:,,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,662,preferPredicateOverEpilogue,BaseT::preferPredicateOverEpilogue(TFI),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,671,instCombineIntrinsic,"BaseT::instCombineIntrinsic(IC, II)",,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,684,simplifyDemandedVectorEltsIntrinsic,nums:,,no,5
+include/llvm/CodeGen/BasicTTIImpl.h,711,getCacheLineSize,getST()->getCacheLineSize(),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,715,getPrefetchDistance,getST()->getPrefetchDistance(),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,719,getMinPrefetchStride,nums:,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,727,getMaxPrefetchIterationsAhead,getST()->getMaxPrefetchIterationsAhead(),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,731,enableWritePrefetching,getST()->enableWritePrefetching(),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,735,shouldPrefetchAddressSpace,getST()->shouldPrefetchAddressSpace(AS),,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,744,getRegisterBitWidth,TypeSize::getFixed(32),,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,748,getMaxVScale,std::nullopt,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,749,getVScaleForTuning,std::nullopt,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,750,isVScaleKnownToBeAPowerOfTwo,false,,no,1
+include/llvm/CodeGen/BasicTTIImpl.h,755,getScalarizationOverhead,Cost | InstructionCost::getInvalid(),,yes,25
+include/llvm/CodeGen/BasicTTIImpl.h,785,getScalarizationOverhead,InstructionCost::getInvalid(),,yes,9
+include/llvm/CodeGen/BasicTTIImpl.h,830,getScalarizationOverhead,Cost,,yes,13
+include/llvm/CodeGen/BasicTTIImpl.h,848,getTypeLegalizationCost,"std::make_pair(Cost, MTy.getSimpleVT()) | std::make_pair(InstructionCost::getInvalid(), VT)",,no,33
+include/llvm/CodeGen/BasicTTIImpl.h,882,getMaxInterleaveFactor,1,,yes,1
+include/llvm/CodeGen/BasicTTIImpl.h,884,getArithmeticInstrCost,DivCost + MulCost + SubCost | InstructionCost::getInvalid() | LT.first * 2 * OpCost | LT.first * OpCost | OpCost,,yes,72
+include/llvm/CodeGen/BasicTTIImpl.h,962,improveShuffleKindFromMask,Kind | TTI::SK_Broadcast | TTI::SK_ExtractSubvector | TTI::SK_InsertSubvector | TTI::SK_Reverse | TTI::SK_Select | TTI::,,no,44
+include/llvm/CodeGen/BasicTTIImpl.h,1010,getShuffleCost,"InstructionCost::getInvalid() | getBroadcastShuffleOverhead(FVT, CostKind) | getPermuteShuffleOverhead(FVT, CostKind)",,yes,24
+include/llvm/CodeGen/BasicTTIImpl.h,1039,getCastInstrCost,0 | 1 | 4 | InstructionCost::getInvalid() | SrcLT.first | SrcLT.first * 1 | SrcLT.first * 2,,yes,156
+include/llvm/CodeGen/BasicTTIImpl.h,1199,getExtractWithExtendCost,nums:,,no,7
+include/llvm/CodeGen/BasicTTIImpl.h,1208,getCFInstrCost,"BaseT::getCFInstrCost(Opcode, CostKind, I)",,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,1213,getCmpSelInstrCost,1 | InstructionCost::getInvalid() | LT.first * 1,,yes,48
+include/llvm/CodeGen/BasicTTIImpl.h,1265,getVectorInstrCost,getRegUsageForType(Val->getScalarType()),,yes,3
+include/llvm/CodeGen/BasicTTIImpl.h,1271,getVectorInstrCost,nums:,,yes,10
+include/llvm/CodeGen/BasicTTIImpl.h,1284,getReplicationShuffleCost,Cost,,no,29
+include/llvm/CodeGen/BasicTTIImpl.h,1362,getMaskedMemoryOpCost,nums:,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,1369,getGatherScatterOpCost,nums:,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,1378,getInterleavedMemoryOpCost,Cost | InstructionCost::getInvalid(),,no,139
+include/llvm/CodeGen/BasicTTIImpl.h,1522,getIntrinsicInstrCost,"0 | BaseT::getIntrinsicInstrCost(ICA, CostKind) | Cost | TargetTransformInfo::TCC_Basic | getTypeBasedIntrinsicInstrCost",,yes,279
+include/llvm/CodeGen/BasicTTIImpl.h,2333,getCallInstrCost,10,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,2339,getNumberOfParts,LT.first.isValid() ? *LT.first.getValue() : 0,,no,4
+include/llvm/CodeGen/BasicTTIImpl.h,2344,getAddressComputationCost,0,,no,3
+include/llvm/CodeGen/BasicTTIImpl.h,2370,getTreeReductionCost,InstructionCost::getInvalid(),,no,59
+include/llvm/CodeGen/BasicTTIImpl.h,2447,getOrderedReductionCost,ExtractCost + ArithCost | InstructionCost::getInvalid(),,no,15
+include/llvm/CodeGen/BasicTTIImpl.h,2464,getArithmeticReductionCost,"getOrderedReductionCost(Opcode, Ty, CostKind) | getTreeReductionCost(Opcode, Ty, CostKind)",,yes,6
+include/llvm/CodeGen/BasicTTIImpl.h,2475,getMinMaxReductionCost,InstructionCost::getInvalid(),,yes,46
+include/llvm/CodeGen/BasicTTIImpl.h,2524,getExtendedReductionCost,RedCost + ExtCost,,no,12
+include/llvm/CodeGen/BasicTTIImpl.h,2540,getMulAccReductionCost,RedCost + MulCost + 2 * ExtCost,,yes,16
+include/llvm/CodeGen/BasicTTIImpl.h,2559,getVectorSplitCost,1,,no,1

@@ -1,0 +1,189 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/verify_profiler/new/m003_batched_matmul_rt/c1_inl/src/m003_batched_matmul_rt.c",
+ "kernel": [
+  1,
+  61
+ ],
+ "kticks": 5317,
+ "loops": [
+  {
+   "line": 50,
+   "end": 57,
+   "ticks": 1732,
+   "share": 0.3258416400225691,
+   "dot": 0,
+   "wordld": 70,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized: could not determine number of loop iterations",
+    "loop not vectorized"
+   ],
+   "code": "for (int i = 0; i < g_d; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 52,
+   "end": 53,
+   "ticks": 1242,
+   "share": 0.23368440850103442,
+   "dot": 0,
+   "wordld": 70,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int k = g_d - 1; k >= 0; k--)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 28,
+   "end": 33,
+   "ticks": 677,
+   "share": 0.12726474829164322,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int j = 0; j < d; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 18,
+   "end": 21,
+   "ticks": 583,
+   "share": 0.10971098990658891,
+   "dot": 0,
+   "wordld": 467,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int j = 0; j < g_d; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 30,
+   "end": 31,
+   "ticks": 548,
+   "share": 0.10312833051219356,
+   "dot": 0,
+   "wordld": 35,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int k = 0; k < d; k++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 17,
+   "end": 21,
+   "ticks": 292,
+   "share": 0.054855494953294455,
+   "dot": 0,
+   "wordld": 233,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int i = 0; i < g_d; i++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 27,
+   "end": 33,
+   "ticks": 105,
+   "share": 0.019747978183186007,
+   "dot": 0,
+   "wordld": 70,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int i = 0; i < d; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 49,
+   "end": 57,
+   "ticks": 75,
+   "share": 0.01410569870227572,
+   "dot": 0,
+   "wordld": 140,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "List vectorization was possible but not beneficial with cost 0 >= 0"
+   ],
+   "code": "for (int j = 0; j < g_d; j++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 16,
+   "end": 21,
+   "ticks": 30,
+   "share": 0.005642279480910287,
+   "dot": 0,
+   "wordld": 95,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = 0; b < g_batch; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 26,
+   "end": 33,
+   "ticks": 15,
+   "share": 0.0028211397404551437,
+   "dot": 0,
+   "wordld": 10,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = 0; b < nb; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 48,
+   "end": 57,
+   "ticks": 6,
+   "share": 0.0011284558961820576,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int b = g_batch - 1; b >= 0; b--)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

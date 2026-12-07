@@ -1,0 +1,9 @@
+^llvm/(lib|include/llvm)/(LineEditor|ObjCopy|TableGen|Target/TargetOptions|Target/TargetMachine\.h)	all	S	tools / TableGen / object copy
+llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp	151	C	max parallel chains 64
+llvm/lib/CodeGen/SelectionDAG/SelectionDAGISel.cpp	2564	C	matcher table scan 8192
+llvm/lib/CodeGen/SwitchLoweringUtils.cpp	66,70	F	jump tables: at least MinJumpTableEntries cases; small = half of it
+llvm/lib/CodeGen/TargetLoweringBase.cpp	1706	F	jump table density % test
+llvm/lib/CodeGen/TargetLoweringBase.cpp	2391,2395	F	rematerialisation cost classes (2 = cheap)
+llvm/lib/CodeGen/TypePromotion.cpp	all	N	TypePromotion (ARM / AArch64 pass, not in APARA pipeline)
+llvm/lib/CodeGen/SpillPlacement.cpp	240	F	spill placement bias scale 1/16
+llvm/lib/CodeGen/SjLjEHPrepare.cpp	all	N	SjLj exceptions

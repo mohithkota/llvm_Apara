@@ -1,0 +1,47 @@
+llvm/include/llvm/Analysis/TargetTransformInfo.h	283	F	TCC_Expensive = 4 "the cost of a div on x86": unit used by every pass when a hook answers "expensive"; APARA: $div latency/slot price (1 div unit, isa_spec)
+llvm/include/llvm/Analysis/TargetTransformInfo.h	311,1067,1699	S	bit-field width / enum values
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	72,74	F	inliner cost-benefit savings / profitable multipliers 8 / 8 (not overridden by APARA TTI)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	81	F	inliner vector bonus 150 % (APARA: no vector unit beyond SWAR -> derive)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	88	F	getMaxMemIntrinsicInlineSizeThreshold 64 bytes: memcpy/memset expanded inline up to this size (APARA: from $ld/$st slots + IMEM)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	100	F	predictable branch = 99 %: select-vs-branch and SimplifyCFG speculation (APARA: branch costs BranchLostSlots, no predictor)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	446	F	default 8 registers (APARA overrides: 28+28 pool)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	464	F	default register width 32 (APARA overrides: WordBits)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	565	F	getMaxPrefetchIterationsAhead / default 3 (APARA: no prefetch -> inert)
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	810,820	S	memcpy loop element type from byte size
+llvm/include/llvm/Analysis/TargetTransformInfoImpl.h	1251	F	default cost 4 for div/rem/call-like instructions in getInstructionCost (TCC_Expensive)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	352,359,361-365	F	interleaved-access legal-VF search halving (vector-only)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	482	F	switch: < 2 cases or < MinimumJumpTableEntries -> no jump table in cost estimate
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	573	F	inliner vector bonus 150 % (BasicTTI copy)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	644	F	unroll: BEInsns = 2 (backedge compare + branch cost assumption)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	745	F	register width 32 default
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	871,906,917	F	arithmetic cost: illegal op x2, float x2 (x86-era guesses; APARA overrides getArithmeticInstrCost)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	983	S	shuffle-mask kind test
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	1119,1133,1325	F	cast / extract default costs 4 and x2 (APARA overrides getCastInstrCost; 1325 = vector-ext default)
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	1748,1765,1768	S	intrinsic argument counts
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	1830	F	single libcall cost 10 for intrinsics lowered to calls
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	2076,2108,2111,2137,2174,2177,2254,2260,2556	F	saturating / overflow / mul-ext intrinsic cost = composition with x2 factors
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	2336	F	getCallInstrCost = 10 (not overridden by APARA): call cost seen by unroller / vectorizer / SimplifyCFG
+llvm/include/llvm/CodeGen/BasicTTIImpl.h	2381,2403,2493	F	reduction cost: tree-halving shape (vector-only)
+llvm/lib/Analysis/InlineAdvisor.cpp	58	F	inline deferral: cold-callsite factor 2
+llvm/lib/Analysis/InlineCost.cpp	57,75	F	inline threshold 225 (APARA sets only a multiplier on it)
+llvm/lib/Analysis/InlineCost.cpp	79	F	inlinehint threshold 325
+llvm/lib/Analysis/InlineCost.cpp	84,115	F	cold callee / cold callsite threshold 45
+llvm/lib/Analysis/InlineCost.cpp	95,102,107	F	cost-benefit: savings multiplier 8, profitable multiplier 4, size allowance 100
+llvm/lib/Analysis/InlineCost.cpp	119,123	F	hot callsite 3000 / locally hot 525
+llvm/lib/Analysis/InlineCost.cpp	127,133,1864	F	cold callsite rel. freq 2 %, hot 60x
+llvm/lib/Analysis/InlineCost.cpp	139	F	InstrCost 5 = cost unit of one IR instruction in the inliner
+llvm/lib/Analysis/InlineCost.cpp	147	F	call penalty 25
+llvm/lib/Analysis/InlineCost.cpp	180	S	string-to-int base 10
+llvm/lib/Analysis/InlineCost.cpp	540,671,709,715,717,723,1154-1156,1163,1199,1244,1349,1350	F	switch / jump-table / load-relative cost formulas (compare tree 3/2 n, JT 4, <=3 clusters)
+llvm/lib/Analysis/InlineCost.cpp	916	F	cost-benefit: entry-count halving
+llvm/lib/Analysis/InlineCost.cpp	999-1004,1301-1304	F	vector bonus kept only if >10 % / >50 % of instructions are vector
+llvm/lib/Analysis/InlineCost.cpp	1330,1334,1335,1932,2013,2014	F	single-basic-block bonus 50 %, vector bonus %
+llvm/lib/Analysis/InlineCost.cpp	1684	S	objectsize intrinsic argument
+llvm/lib/Analysis/InlineCost.cpp	2911,2913	F	call-site cost: up to 8 byval stores x2
+llvm/lib/Analysis/InlineCost.cpp	3214,3218,3229	F	O3 / Oz threshold selection (O3 -> 250, Oz -> 25 via cl::opts above)
+llvm/lib/Analysis/TargetTransformInfo.cpp	45,277	F	predictable-branch-threshold 99 %
+llvm/lib/Passes/OptimizationLevel.cpp	all	S	-O level encodings
+llvm/lib/Passes/PassBuilder.cpp	all	S	pass-text parsing
+llvm/lib/Passes/PassBuilderPipelines.cpp	228	F	pre-inline threshold 75 (PGO pre-inliner)
+llvm/lib/Passes/PassBuilderPipelines.cpp	754	F	pre-inliner hint threshold 325
+llvm/lib/Passes/StandardInstrumentations.cpp	all	S	printing

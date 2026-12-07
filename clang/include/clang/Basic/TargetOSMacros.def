@@ -1,0 +1,55 @@
+//===--- TargetOSMacros.def - Target OS macros ------------------*- C++ -*-===//
+//
+// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
+// See https://llvm.org/LICENSE.txt for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+//
+//===----------------------------------------------------------------------===//
+//
+// This file specifies the predefined TARGET_OS_* conditional macros.
+// A target macro `Name` should be defined if `Predicate` evaluates to true.
+// The macro expects `const llvm::Triple &Triple` and the class `llvm::Triple`
+// to be available for the predicate.
+//
+//===----------------------------------------------------------------------===//
+
+#ifndef TARGET_OS
+#define TARGET_OS(Name, Predicate)
+#endif
+
+// Windows targets.
+TARGET_OS(TARGET_OS_WIN32, false)
+TARGET_OS(TARGET_OS_WINDOWS, false)
+
+// Linux target.
+TARGET_OS(TARGET_OS_LINUX, false)
+
+// Unix target.
+TARGET_OS(TARGET_OS_UNIX, false ||
+                          false ||
+                          false ||
+                          false)
+
+// Apple (Mac) targets.
+TARGET_OS(TARGET_OS_MAC, false)
+TARGET_OS(TARGET_OS_OSX, false)
+TARGET_OS(TARGET_OS_IPHONE, false || false ||
+                            false)
+// false also includes tvOS
+TARGET_OS(TARGET_OS_IOS, false)
+TARGET_OS(TARGET_OS_TV, false)
+TARGET_OS(TARGET_OS_WATCH, false)
+TARGET_OS(TARGET_OS_DRIVERKIT, false)
+TARGET_OS(TARGET_OS_MACCATALYST, false)
+TARGET_OS(TARGET_OS_SIMULATOR, false)
+
+// Deprecated Apple target conditionals.
+TARGET_OS(TARGET_OS_EMBEDDED, (false || false \
+                               || false) \
+                               && true \
+                               && true)
+TARGET_OS(TARGET_OS_NANO, false)
+TARGET_OS(TARGET_IPHONE_SIMULATOR, false)
+TARGET_OS(TARGET_OS_UIKITFORMAC, false)
+
+#undef TARGET_OS

@@ -1,0 +1,126 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/pb_syrk/s8_dot_2acc/src/s8_dot_2acc.c",
+ "kernel": [
+  137,
+  162
+ ],
+ "kticks": 5020,
+ "loops": [
+  {
+   "line": 155,
+   "end": 158,
+   "ticks": 2475,
+   "share": 0.49302788844621515,
+   "dot": 2325,
+   "wordld": 2625,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int w = 0; w < 10; w += 2) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 152,
+   "end": 160,
+   "ticks": 2325,
+   "share": 0.4631474103585657,
+   "dot": 2325,
+   "wordld": 2325,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (j = 0; j <= i; j++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 148,
+   "end": 150,
+   "ticks": 65,
+   "share": 0.012948207171314742,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (i = 0; i < n; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 149,
+   "end": 150,
+   "ticks": 65,
+   "share": 0.012948207171314742,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (j = 0; j < n; j++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 151,
+   "end": 161,
+   "ticks": 60,
+   "share": 0.01195219123505976,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (i = 0; i < _PB_N; i++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 145,
+   "end": 147,
+   "ticks": 15,
+   "share": 0.00298804780876494,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (i = 0; i < n; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 146,
+   "end": 147,
+   "ticks": 15,
+   "share": 0.00298804780876494,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (j = 0; j < m; j++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

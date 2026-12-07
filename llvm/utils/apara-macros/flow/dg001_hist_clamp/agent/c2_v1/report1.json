@@ -1,0 +1,61 @@
+{
+ "src": "agent/c2_v1/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  91
+ ],
+ "kticks": 11048,
+ "loops": [
+  {
+   "line": 43,
+   "end": 85,
+   "ticks": 10838,
+   "share": 0.9809920347574221,
+   "dot": 0,
+   "wordld": 128,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 87,
+   "end": 89,
+   "ticks": 180,
+   "share": 0.016292541636495295,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 39,
+   "end": 40,
+   "ticks": 6,
+   "share": 0.0005430847212165098,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

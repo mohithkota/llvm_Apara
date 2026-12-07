@@ -1,0 +1,42 @@
+{
+ "src": "agent/c2_vo_01342_2/src/dg009_bit_ops.c",
+ "kernel": [
+  23,
+  176
+ ],
+ "kticks": 1095,
+ "loops": [
+  {
+   "line": 25,
+   "end": 170,
+   "ticks": 1056,
+   "share": 0.9643835616438357,
+   "dot": 256,
+   "wordld": 304,
+   "pack": 128,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t k = 0; k < N / 2; k += 8) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 172,
+   "end": 173,
+   "ticks": 0,
+   "share": 0.0,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t m = 0; m < N / 8; m++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

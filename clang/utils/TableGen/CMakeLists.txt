@@ -1,0 +1,25 @@
+set(LLVM_LINK_COMPONENTS Support)
+
+add_tablegen(clang-tblgen CLANG
+  DESTINATION "${CLANG_TOOLS_INSTALL_DIR}"
+  EXPORT Clang
+  ASTTableGen.cpp
+  ClangASTNodesEmitter.cpp
+  ClangASTPropertiesEmitter.cpp
+  ClangAttrEmitter.cpp
+  ClangCommentCommandInfoEmitter.cpp
+  ClangCommentHTMLNamedCharacterReferenceEmitter.cpp
+  ClangCommentHTMLTagsEmitter.cpp
+  ClangDataCollectorsEmitter.cpp
+  ClangDiagnosticsEmitter.cpp
+  ClangOpcodesEmitter.cpp
+  ClangOpenCLBuiltinEmitter.cpp
+  ClangOptionDocEmitter.cpp
+  ClangSACheckersEmitter.cpp
+  ClangSyntaxEmitter.cpp
+  ClangTypeNodesEmitter.cpp
+  TableGen.cpp
+  )
+
+
+set_target_properties(clang-tblgen PROPERTIES FOLDER "Clang tablegenning")

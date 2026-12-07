@@ -1,0 +1,125 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/dg003_crc16_blocks/report_test/c2_v1/src/dg003_crc16_blocks.c",
+ "kernel": [
+  40,
+  75
+ ],
+ "kticks": 3008,
+ "loops": [
+  {
+   "line": 60,
+   "end": 68,
+   "ticks": 1161,
+   "share": 0.3859707446808511,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t j = 0; j < NBYTES / 4; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 42,
+   "end": 48,
+   "ticks": 1048,
+   "share": 0.3484042553191489,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int32_t i = 0; i < 256; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 53,
+   "end": 56,
+   "ticks": 518,
+   "share": 0.1722074468085107,
+   "dot": 0,
+   "wordld": 49,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NBLK; b++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 51,
+   "end": 57,
+   "ticks": 259,
+   "share": 0.08610372340425534,
+   "dot": 0,
+   "wordld": 25,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < BLK; i++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 70,
+   "end": 73,
+   "ticks": 10,
+   "share": 0.0033244680851063826,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t i = NBYTES & ~3; i < NBYTES; i++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 58,
+   "end": 58,
+   "ticks": 7,
+   "share": 0.002327127659574468,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NBLK; b++) g_crc[b] = c[b];",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 50,
+   "end": 50,
+   "ticks": 0,
+   "share": 0.0,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NBLK; b++) c[b] = 0xFFFFu;",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

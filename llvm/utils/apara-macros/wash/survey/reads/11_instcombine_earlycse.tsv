@@ -1,0 +1,30 @@
+llvm/include/llvm/Transforms/InstCombine/InstCombiner.h	143,144,147,148	S	operand "complexity" rank used to put operands in canonical order (constant right)
+llvm/lib/Transforms/AggressiveInstCombine/AggressiveInstCombine.cpp	47	C	scan cap 64 instructions (load combining)
+llvm/lib/Transforms/AggressiveInstCombine/AggressiveInstCombine.cpp	895	C	patterned-load folding only for globals <= 4096 bytes
+llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp	83,516	C	FAdd factorisation coefficient / addend caps
+llvm/lib/Transforms/InstCombine/InstCombineCalls.cpp	88	N	guard widening (guards not used)
+llvm/lib/Transforms/InstCombine/InstCombineCalls.cpp	159	F	memcpy/memmove of <= 8 bytes (power of 2) -> one integer load/store: assumes 8-byte registers (APARA: WordBits / widest legal $ld)
+llvm/lib/Transforms/InstCombine/InstCombineCalls.cpp	275,276	F	memset of <= 8 bytes -> one integer store (same register-width assumption)
+llvm/lib/Transforms/InstCombine/InstCombineCalls.cpp	728	X	NEON tbl1
+llvm/lib/Transforms/InstCombine/InstCombineCompares.cpp	274,280	C	compare against constant-table load: tracks <= 64 elements
+llvm/lib/Transforms/InstCombine/InstCombineCompares.cpp	440	C	GEP-as-offset exploration cap 100
+llvm/lib/Transforms/InstCombine/InstCombineInternal.h	44	C	negator small-size storage
+llvm/lib/Transforms/InstCombine/InstCombineLoadStoreAlloca.cpp	35	C	copied-from-constant users cap 300
+llvm/lib/Transforms/InstCombine/InstCombineLoadStoreAlloca.cpp	41	F	pipeline switch: separate InferAlignment pass on
+llvm/lib/Transforms/InstCombine/InstCombineLoadStoreAlloca.cpp	1407	C	store: look back 6 instructions for a dead store
+llvm/lib/Transforms/InstCombine/InstCombineMulDivRem.cpp	1256	C	log2 recursion depth 6
+llvm/lib/Transforms/InstCombine/InstCombineNegator.cpp	88	F	negator on
+llvm/lib/Transforms/InstCombine/InstCombinePHI.cpp	31	C	max PHIs 512
+llvm/lib/Transforms/InstCombine/InstCombinePHI.cpp	987,1006	C	dead-PHI-cycle / equal-PHI search 16
+llvm/lib/Transforms/InstCombine/InstCombineSimplifyDemanded.cpp	31	S	verify-known-bits debug switch
+llvm/lib/Transforms/InstCombine/InstCombineSimplifyDemanded.cpp	1394	C	depth 10
+llvm/lib/Transforms/InstCombine/InstCombineVectorOps.cpp	899,1086,1156,1754	C	search depth / predecessor caps
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	135	F	(instcombine-code-sinking) sink instructions to their single user block: on
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	138	C	sink only with <= 32 users
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	142	C	max array size 1024 for alloca folding
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	153	S	lower dbg.declare (debug info)
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	4037	C	freeze recurrence cap 32
+llvm/lib/Transforms/InstCombine/InstructionCombining.cpp	4813,4815	S	iteration count reporting
+llvm/lib/Transforms/Scalar/EarlyCSE.cpp	all	S	commutative intrinsic operand indices / hashing
+llvm/lib/Transforms/Scalar/EarlyCSE.cpp	77	C	MemorySSA optimisation cap 500
+llvm/lib/Transforms/Scalar/EarlyCSE.cpp	82	S	debug hash

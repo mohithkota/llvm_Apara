@@ -1,0 +1,115 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/verify_profiler/new/g039_particles_bounce_rt/c1_inl/src/g039_particles_bounce_rt.c",
+ "kernel": [
+  1,
+  125
+ ],
+ "kticks": 258700,
+ "loops": [
+  {
+   "line": 43,
+   "end": 69,
+   "ticks": 150700,
+   "share": 0.58252802473908,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int i = 0; i < g_np; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 93,
+   "end": 101,
+   "ticks": 78750,
+   "share": 0.30440664862775413,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "while (s < g_steps) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 88,
+   "end": 109,
+   "ticks": 1200,
+   "share": 0.004638577502899111,
+   "dot": 0,
+   "wordld": 100,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "while (i < g_np) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 42,
+   "end": 70,
+   "ticks": 1000,
+   "share": 0.003865481252415926,
+   "dot": 0,
+   "wordld": 200,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int s = 0; s < g_steps; s++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 27,
+   "end": 37,
+   "ticks": 636,
+   "share": 0.0024598517060828626,
+   "dot": 0,
+   "wordld": 182,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int i = 0; i < g_np; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 120,
+   "end": 121,
+   "ticks": 86,
+   "share": 0.0003311428939569646,
+   "dot": 0,
+   "wordld": 97,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (int i = 0; i < g_np; i++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  }
+ ]
+}

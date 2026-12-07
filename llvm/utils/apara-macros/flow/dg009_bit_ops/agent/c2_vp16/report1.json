@@ -1,0 +1,27 @@
+{
+ "src": "agent/c2_vp16/src/dg009_bit_ops.c",
+ "kernel": [
+  23,
+  477
+ ],
+ "kticks": 255,
+ "loops": [
+  {
+   "line": 25,
+   "end": 474,
+   "ticks": 248,
+   "share": 0.9725490196078431,
+   "dot": 0,
+   "wordld": 80,
+   "pack": 64,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t k = 0; k < N / 2; k += 16) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  }
+ ]
+}

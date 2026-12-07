@@ -1,0 +1,174 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/pb_syrk/s9_dot_j2/src/s9_dot_j2.c",
+ "kernel": [
+  137,
+  173
+ ],
+ "kticks": 5125,
+ "loops": [
+  {
+   "line": 155,
+   "end": 164,
+   "ticks": 2715,
+   "share": 0.5297560975609756,
+   "dot": 2700,
+   "wordld": 4200,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (j = 0; j + 1 <= i; j += 2) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 158,
+   "end": 161,
+   "ticks": 1710,
+   "share": 0.3336585365853659,
+   "dot": 1800,
+   "wordld": 2700,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int w = 0; w < 10; w++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 165,
+   "end": 171,
+   "ticks": 245,
+   "share": 0.04780487804878049,
+   "dot": 100,
+   "wordld": 225,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (; j <= i; j++) {",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 154,
+   "end": 154,
+   "ticks": 150,
+   "share": 0.02926829268292683,
+   "dot": 0,
+   "wordld": 150,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int w = 0; w < 10; w++) ra[w] = ap_ld_be64(&A[i][2*w]);",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 151,
+   "end": 172,
+   "ticks": 90,
+   "share": 0.0175609756097561,
+   "dot": 0,
+   "wordld": 120,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (i = 0; i < _PB_N; i++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 148,
+   "end": 150,
+   "ticks": 65,
+   "share": 0.012682926829268294,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (i = 0; i < n; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 149,
+   "end": 150,
+   "ticks": 65,
+   "share": 0.012682926829268294,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (j = 0; j < n; j++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 168,
+   "end": 169,
+   "ticks": 55,
+   "share": 0.010731707317073172,
+   "dot": 50,
+   "wordld": 75,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int w = 0; w < 10; w++)",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 145,
+   "end": 147,
+   "ticks": 15,
+   "share": 0.002926829268292683,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (i = 0; i < n; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 146,
+   "end": 147,
+   "ticks": 15,
+   "share": 0.002926829268292683,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (j = 0; j < m; j++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+llvm/lib/CodeGen/RegAllocScore.cpp	all	N	ML register-allocation scoring weights (training only)
+llvm/lib/Transforms/Utils/SizeOpts.cpp	all	N	profile-guided size optimisation (no profile for APARA)
+llvm/lib/Transforms/Vectorize/VectorCombine.cpp	50,54	F	vector-combine on; binop-extract-shuffle on
+llvm/lib/Transforms/Vectorize/VectorCombine.cpp	58	C	scan 30 instructions
+llvm/lib/Transforms/IPO/CalledValuePropagation.cpp	39	C	4 functions per value
+llvm/lib/Transforms/Utils/UnifyLoopExits.cpp	35	C	32 booleans

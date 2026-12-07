@@ -1,0 +1,98 @@
+{
+ "src": "agent/c2_v2/src/dg001_hist_clamp.c",
+ "kernel": [
+  38,
+  114
+ ],
+ "kticks": 2875,
+ "loops": [
+  {
+   "line": 61,
+   "end": 103,
+   "ticks": 2560,
+   "share": 0.8904347826086957,
+   "dot": 0,
+   "wordld": 384,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t i = 0; i < NPIX; i += 8) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 110,
+   "end": 112,
+   "ticks": 180,
+   "share": 0.06260869565217392,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t b = 1; b < NB; b++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 104,
+   "end": 108,
+   "ticks": 70,
+   "share": 0.02434782608695652,
+   "dot": 0,
+   "wordld": 80,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: instruction cannot be vectorized",
+    "loop not vectorized"
+   ],
+   "code": "for (int32_t k = 0; k < 40; k += 4) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 51,
+   "end": 60,
+   "ticks": 30,
+   "share": 0.010434782608695653,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial",
+    "interleaved loop (interleaved count: 2)"
+   ],
+   "code": "for (int32_t b = 0; b < 40; b++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 39,
+   "end": 40,
+   "ticks": 7,
+   "share": 0.002434782608695652,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int32_t b = 0; b < NB; b++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

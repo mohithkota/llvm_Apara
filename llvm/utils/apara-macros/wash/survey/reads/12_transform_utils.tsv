@@ -1,0 +1,35 @@
+^llvm/(lib|include/llvm)/Transforms/Utils/(SampleProfile|AMDGPUEmitPrintf|ASanStackFrameLayout|GuardUtils|MisExpect|SanitizerStats|MemoryTaggingSupport|EntryExitInstrumenter|Debugify|CanonicalizeFreeze|LowerGlobalDtors|InstrumentationSupport|MoveAutoInit|SymbolRewriter|Coro)	all	N	profile / GPU printf / sanitizer / guards / auto-init: not used for APARA programs
+llvm/include/llvm/Transforms/Utils/CodeLayout.h	all	F	ext-TSP layout model (i-cache entries 16, cache size 2048, chain 128, distance / frequency powers 0.25) -- x86 i-cache model; APARA: IMEM, no i-cache
+llvm/lib/Transforms/Utils/CodeLayout.cpp	57,64,70,74,78,82,86,90,94,98,104,110,115,1297	F	ext-TSP block placement switch (off) + jump weights (0.1 / 1.0 / 1.05), forward / backward distances 1024 / 640, chain sizes -- x86 i-cache / fall-through tuning
+llvm/lib/Transforms/Utils/BasicBlockUtils.cpp	57	C	deopt / unreachable successor check depth 8
+llvm/lib/Transforms/Utils/BuildLibCalls.cpp	1276,1279,1280	X	x86-32 regparm attributes
+llvm/lib/Transforms/Utils/Evaluator.cpp	422	C	global-ctor evaluator memset cap 64 KiB
+llvm/lib/Transforms/Utils/InlineFunction.cpp	85,91	F	inliner: convert noalias params to metadata (on), use noalias intrinsics (on)
+llvm/lib/Transforms/Utils/InlineFunction.cpp	100	S	debug switch
+llvm/lib/Transforms/Utils/InlineFunction.cpp	107	C	attribute propagation window 4 instructions
+llvm/lib/Transforms/Utils/Local.cpp	109,116	C	PHI CSE small-size 32, bit-part recursion 48
+llvm/lib/Transforms/Utils/Local.cpp	2231,2232	S	debug-info salvage caps
+llvm/lib/Transforms/Utils/LoopPeel.cpp	58	F	unroll-allow-peeling: on
+llvm/lib/Transforms/Utils/LoopPeel.cpp	64	F	peel loops with profile-based count: off
+llvm/lib/Transforms/Utils/LoopPeel.cpp	68	F	unroll-peel-max-count 7
+llvm/lib/Transforms/Utils/LoopPeel.cpp	76	F	advanced peeling: on (disable = false)
+llvm/lib/Transforms/Utils/LoopPeel.cpp	354	C	compare-elimination recursion depth 4
+llvm/lib/Transforms/Utils/LoopPeel.cpp	532	F	peel only if 2 x loop size <= threshold
+llvm/lib/Transforms/Utils/LoopRotationUtils.cpp	51	F	multi-rotate off
+llvm/lib/Transforms/Utils/LoopRotationUtils.cpp	56	F	zero-trip-count branch weights 1:127 (assumed probability)
+llvm/lib/Transforms/Utils/LoopSimplify.cpp	564	C	separate nested loops only with < 8 backedges
+llvm/lib/Transforms/Utils/LoopUnroll.cpp	88,96,98,106,108	F	unroll switches: runtime remainder as epilogue (off -> prologue), verify-domtree / -loopinfo (S), ...
+llvm/lib/Transforms/Utils/LoopUnrollRuntime.cpp	52,56	F	runtime unroll of multi-exit loops off; other exit predictable off
+llvm/lib/Transforms/Utils/LoopUnrollRuntime.cpp	63,68	F	unrolled-header / epilogue branch weights 1:127
+llvm/lib/Transforms/Utils/LoopUnrollRuntime.cpp	403,408	F	epilogue loop backedge weight estimate
+llvm/lib/Transforms/Utils/LoopUnrollRuntime.cpp	490	F	multi-exit runtime unroll only with <= 2 exiting blocks
+llvm/lib/Transforms/Utils/LoopUnrollRuntime.cpp	969	F	unroll-by-2 remainder: simplify the epilogue into straight code
+llvm/lib/Transforms/Utils/LoopVersioning.cpp	36	S	annotate versioned accesses noalias (correctness of the versioned copy)
+llvm/lib/Transforms/Utils/PredicateInfo.cpp	43	C	max conditions per branch 8
+llvm/lib/Transforms/Utils/SCCPSolver.cpp	37,1158	C	range-extension cap 10, PHI with > 64 inputs skipped
+llvm/lib/Transforms/Utils/ScalarEvolutionExpander.cpp	40	F	scev-cheap-expansion-budget 4: max cost of code IndVars / LSR / runtime unroll may emit to materialise a SCEV
+llvm/lib/Transforms/Utils/ScalarEvolutionExpander.cpp	222,323	C	reuse-scan limit 6
+llvm/lib/Transforms/Utils/SimplifyIndVar.cpp	223	F	2 x cheap expansion budget for making an IV compare loop-invariant
+llvm/lib/Transforms/Utils/SimplifyLibCalls.cpp	45,53,68,85	N	hot/cold operator new (C++)
+llvm/lib/Transforms/Utils/SimplifyLibCalls.cpp	892	F	strncpy with N > 128 not turned into memcpy (code size)
+llvm/lib/Transforms/Utils/SimplifyLibCalls.cpp	1443	F	memchr: bitmask trick only with <= 2 non-contiguous ranges

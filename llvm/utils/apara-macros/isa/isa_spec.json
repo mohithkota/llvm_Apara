@@ -1,0 +1,6324 @@
+{
+ "rows": [
+  {
+   "name": "__apara_add_i8",
+   "asm": "+ $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_i16",
+   "asm": "+ $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_i32",
+   "asm": "+ $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_i64",
+   "asm": "+ $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_u8",
+   "asm": "+ $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_u16",
+   "asm": "+ $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_u32",
+   "asm": "+ $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_u64",
+   "asm": "+ $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_i4",
+   "asm": "+ $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_u4",
+   "asm": "+ $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_f4",
+   "asm": "+ $rd ($f4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f4",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_f8",
+   "asm": "+ $rd ($f8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_f16",
+   "asm": "+ $rd ($f16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_f32",
+   "asm": "+ $rd ($f32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_add_f64",
+   "asm": "+ $rd ($f64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_i8",
+   "asm": "- $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_i16",
+   "asm": "- $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_i32",
+   "asm": "- $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_i64",
+   "asm": "- $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_u8",
+   "asm": "- $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_u16",
+   "asm": "- $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_u32",
+   "asm": "- $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_u64",
+   "asm": "- $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_i4",
+   "asm": "- $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_u4",
+   "asm": "- $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_f4",
+   "asm": "- $rd ($f4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f4",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_f8",
+   "asm": "- $rd ($f8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_f16",
+   "asm": "- $rd ($f16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_f32",
+   "asm": "- $rd ($f32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_sub_f64",
+   "asm": "- $rd ($f64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_i8",
+   "asm": "* $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_i16",
+   "asm": "* $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_i32",
+   "asm": "* $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_i64",
+   "asm": "* $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_u8",
+   "asm": "* $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_u16",
+   "asm": "* $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_u32",
+   "asm": "* $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_u64",
+   "asm": "* $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_i4",
+   "asm": "* $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_u4",
+   "asm": "* $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_f4",
+   "asm": "* $rd ($f4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f4",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_f8",
+   "asm": "* $rd ($f8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_f16",
+   "asm": "* $rd ($f16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_f32",
+   "asm": "* $rd ($f32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_mul_f64",
+   "asm": "* $rd ($f64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_i8",
+   "asm": "/ $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_i16",
+   "asm": "/ $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_i32",
+   "asm": "/ $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_i64",
+   "asm": "/ $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_u8",
+   "asm": "/ $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_u16",
+   "asm": "/ $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_u32",
+   "asm": "/ $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_u64",
+   "asm": "/ $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_i4",
+   "asm": "/ $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_u4",
+   "asm": "/ $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_f32",
+   "asm": "/ $rd ($f32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_div_f64",
+   "asm": "/ $rd ($f64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_i8",
+   "asm": "| $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_i16",
+   "asm": "| $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_i32",
+   "asm": "| $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_i64",
+   "asm": "| $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_u8",
+   "asm": "| $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_u16",
+   "asm": "| $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_u32",
+   "asm": "| $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_u64",
+   "asm": "| $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_i4",
+   "asm": "| $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_or_u4",
+   "asm": "| $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_i8",
+   "asm": "& $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_i16",
+   "asm": "& $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_i32",
+   "asm": "& $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_i64",
+   "asm": "& $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_u8",
+   "asm": "& $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_u16",
+   "asm": "& $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_u32",
+   "asm": "& $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_u64",
+   "asm": "& $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_i4",
+   "asm": "& $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_and_u4",
+   "asm": "& $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_i8",
+   "asm": "^ $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_i16",
+   "asm": "^ $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_i32",
+   "asm": "^ $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_i64",
+   "asm": "^ $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_u8",
+   "asm": "^ $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_u16",
+   "asm": "^ $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_u32",
+   "asm": "^ $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_u64",
+   "asm": "^ $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_i4",
+   "asm": "^ $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_xor_u4",
+   "asm": "^ $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_i8",
+   "asm": "~| $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_i16",
+   "asm": "~| $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_i32",
+   "asm": "~| $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_i64",
+   "asm": "~| $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_u8",
+   "asm": "~| $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_u16",
+   "asm": "~| $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_u32",
+   "asm": "~| $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_u64",
+   "asm": "~| $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_i4",
+   "asm": "~| $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_nor_u4",
+   "asm": "~| $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_i8",
+   "asm": "~& $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_i16",
+   "asm": "~& $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_i32",
+   "asm": "~& $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_i64",
+   "asm": "~& $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_u8",
+   "asm": "~& $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_u16",
+   "asm": "~& $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_u32",
+   "asm": "~& $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_u64",
+   "asm": "~& $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_i4",
+   "asm": "~& $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_nand_u4",
+   "asm": "~& $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_i8",
+   "asm": "~^ $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_i16",
+   "asm": "~^ $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_i32",
+   "asm": "~^ $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_i64",
+   "asm": "~^ $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_u8",
+   "asm": "~^ $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_u16",
+   "asm": "~^ $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_u32",
+   "asm": "~^ $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_u64",
+   "asm": "~^ $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_i4",
+   "asm": "~^ $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_xnor_u4",
+   "asm": "~^ $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_i8",
+   "asm": "<< $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_i16",
+   "asm": "<< $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_i32",
+   "asm": "<< $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_i64",
+   "asm": "<< $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_u8",
+   "asm": "<< $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_u16",
+   "asm": "<< $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_u32",
+   "asm": "<< $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_u64",
+   "asm": "<< $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_i4",
+   "asm": "<< $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_shl_u4",
+   "asm": "<< $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_i8",
+   "asm": ">> $rd ($i8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_i16",
+   "asm": ">> $rd ($i16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_i32",
+   "asm": ">> $rd ($i32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_i64",
+   "asm": ">> $rd ($i64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_u8",
+   "asm": ">> $rd ($u8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_u16",
+   "asm": ">> $rd ($u16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_u32",
+   "asm": ">> $rd ($u32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_u64",
+   "asm": ">> $rd ($u64) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_i4",
+   "asm": ">> $rd ($i4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "i4",
+   "note": ""
+  },
+  {
+   "name": "__apara_shr_u4",
+   "asm": ">> $rd ($u4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "alu",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_addi_i8",
+   "asm": "+ $rd ($i8) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "i8",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_i16",
+   "asm": "+ $rd ($i16) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "i16",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_i32",
+   "asm": "+ $rd ($i32) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "i32",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_i64",
+   "asm": "+ $rd ($i64) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "i64",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_u8",
+   "asm": "+ $rd ($u8) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "u8",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_u16",
+   "asm": "+ $rd ($u16) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "u16",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_u32",
+   "asm": "+ $rd ($u32) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "u32",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_u64",
+   "asm": "+ $rd ($u64) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "u64",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_i4",
+   "asm": "+ $rd ($i4) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "i4",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_addi_u4",
+   "asm": "+ $rd ($u4) $rs1 $imm",
+   "ops": "ri",
+   "res": "r",
+   "group": "alu-imm",
+   "type": "u4",
+   "note": "imm in [-512, 511]"
+  },
+  {
+   "name": "__apara_fsqrt_f32",
+   "asm": "$fsqrt $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_fsqrt_f64",
+   "asm": "$fsqrt $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "alu-float",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vi8",
+   "asm": "$v + $rd ($vi8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vi8",
+   "asm": "$v + $rd ($vi8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vi16",
+   "asm": "$v + $rd ($vi16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vi16",
+   "asm": "$v + $rd ($vi16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vi32",
+   "asm": "$v + $rd ($vi32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vi32",
+   "asm": "$v + $rd ($vi32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vu8",
+   "asm": "$v + $rd ($vu8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vu8",
+   "asm": "$v + $rd ($vu8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vu16",
+   "asm": "$v + $rd ($vu16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vu16",
+   "asm": "$v + $rd ($vu16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vu32",
+   "asm": "$v + $rd ($vu32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vu32",
+   "asm": "$v + $rd ($vu32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vf4",
+   "asm": "$v + $rd ($vf4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vf4",
+   "asm": "$v + $rd ($vf4) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vf8",
+   "asm": "$v + $rd ($vf8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vf8",
+   "asm": "$v + $rd ($vf8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vf16",
+   "asm": "$v + $rd ($vf16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vf16",
+   "asm": "$v + $rd ($vf16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_vf32",
+   "asm": "$v + $rd ($vf32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vadd_rep_vf32",
+   "asm": "$v + $rd ($vf32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vi8",
+   "asm": "$v - $rd ($vi8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vi8",
+   "asm": "$v - $rd ($vi8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vi16",
+   "asm": "$v - $rd ($vi16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vi16",
+   "asm": "$v - $rd ($vi16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vi32",
+   "asm": "$v - $rd ($vi32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vi32",
+   "asm": "$v - $rd ($vi32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vu8",
+   "asm": "$v - $rd ($vu8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vu8",
+   "asm": "$v - $rd ($vu8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vu16",
+   "asm": "$v - $rd ($vu16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vu16",
+   "asm": "$v - $rd ($vu16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vu32",
+   "asm": "$v - $rd ($vu32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vu32",
+   "asm": "$v - $rd ($vu32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vf4",
+   "asm": "$v - $rd ($vf4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vf4",
+   "asm": "$v - $rd ($vf4) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vf8",
+   "asm": "$v - $rd ($vf8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vf8",
+   "asm": "$v - $rd ($vf8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vf16",
+   "asm": "$v - $rd ($vf16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vf16",
+   "asm": "$v - $rd ($vf16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_vf32",
+   "asm": "$v - $rd ($vf32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vsub_rep_vf32",
+   "asm": "$v - $rd ($vf32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vi8",
+   "asm": "$v * $rd ($vi8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vi8",
+   "asm": "$v * $rd ($vi8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vi16",
+   "asm": "$v * $rd ($vi16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vi16",
+   "asm": "$v * $rd ($vi16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vi32",
+   "asm": "$v * $rd ($vi32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vi32",
+   "asm": "$v * $rd ($vi32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vu8",
+   "asm": "$v * $rd ($vu8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vu8",
+   "asm": "$v * $rd ($vu8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vu16",
+   "asm": "$v * $rd ($vu16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vu16",
+   "asm": "$v * $rd ($vu16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vu32",
+   "asm": "$v * $rd ($vu32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vu32",
+   "asm": "$v * $rd ($vu32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vf4",
+   "asm": "$v * $rd ($vf4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vf4",
+   "asm": "$v * $rd ($vf4) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vf8",
+   "asm": "$v * $rd ($vf8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vf8",
+   "asm": "$v * $rd ($vf8) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vf16",
+   "asm": "$v * $rd ($vf16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vf16",
+   "asm": "$v * $rd ($vf16) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_vf32",
+   "asm": "$v * $rd ($vf32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vmul_rep_vf32",
+   "asm": "$v * $rd ($vf32) $rs1 $rs2 $replicate",
+   "ops": "rr",
+   "res": "r",
+   "group": "valu",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vi4",
+   "asm": "$vreduce + $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vi4",
+   "asm": "$vreduce $max $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vi4",
+   "asm": "$vreduce $min $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vi8",
+   "asm": "$vreduce + $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vi8",
+   "asm": "$vreduce $max $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vi8",
+   "asm": "$vreduce $min $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vi16",
+   "asm": "$vreduce + $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vi16",
+   "asm": "$vreduce $max $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vi16",
+   "asm": "$vreduce $min $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vi32",
+   "asm": "$vreduce + $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vi32",
+   "asm": "$vreduce $max $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vi32",
+   "asm": "$vreduce $min $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vu4",
+   "asm": "$vreduce + $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vu4",
+   "asm": "$vreduce $max $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vu4",
+   "asm": "$vreduce $min $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vu8",
+   "asm": "$vreduce + $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vu8",
+   "asm": "$vreduce $max $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vu8",
+   "asm": "$vreduce $min $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vu16",
+   "asm": "$vreduce + $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vu16",
+   "asm": "$vreduce $max $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vu16",
+   "asm": "$vreduce $min $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vu32",
+   "asm": "$vreduce + $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vu32",
+   "asm": "$vreduce $max $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vu32",
+   "asm": "$vreduce $min $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vf4",
+   "asm": "$vreduce + $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vf4",
+   "asm": "$vreduce $max $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vf4",
+   "asm": "$vreduce $min $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vf8",
+   "asm": "$vreduce + $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vf8",
+   "asm": "$vreduce $max $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vf8",
+   "asm": "$vreduce $min $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vf16",
+   "asm": "$vreduce + $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vf16",
+   "asm": "$vreduce $max $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vf16",
+   "asm": "$vreduce $min $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_add_vf32",
+   "asm": "$vreduce + $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_max_vf32",
+   "asm": "$vreduce $max $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_min_vf32",
+   "asm": "$vreduce $min $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_mul_vi32",
+   "asm": "$vreduce * $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_mul_vu32",
+   "asm": "$vreduce * $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vreduce_mul_vf32",
+   "asm": "$vreduce * $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vreduce",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vi4",
+   "asm": "$dot $rd ($vi4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vi8",
+   "asm": "$dot $rd ($vi8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vi16",
+   "asm": "$dot $rd ($vi16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vi32",
+   "asm": "$dot $rd ($vi32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vu4",
+   "asm": "$dot $rd ($vu4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vu8",
+   "asm": "$dot $rd ($vu8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vu16",
+   "asm": "$dot $rd ($vu16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vu32",
+   "asm": "$dot $rd ($vu32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vf4",
+   "asm": "$dot $rd ($vf4) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vf8",
+   "asm": "$dot $rd ($vf8) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vf16",
+   "asm": "$dot $rd ($vf16) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_vf32",
+   "asm": "$dot $rd ($vf32) $rs1 $rs2",
+   "ops": "rr",
+   "res": "r",
+   "group": "dot",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_dot_acc_vi4",
+   "asm": "$dot $accumulate $rd ($vi4) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi4",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vi8",
+   "asm": "$dot $accumulate $rd ($vi8) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi8",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vi16",
+   "asm": "$dot $accumulate $rd ($vi16) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi16",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vi32",
+   "asm": "$dot $accumulate $rd ($vi32) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vi32",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vu4",
+   "asm": "$dot $accumulate $rd ($vu4) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu4",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vu8",
+   "asm": "$dot $accumulate $rd ($vu8) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu8",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vu16",
+   "asm": "$dot $accumulate $rd ($vu16) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu16",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_dot_acc_vu32",
+   "asm": "$dot $accumulate $rd ($vu32) $rs1 $rs2",
+   "ops": "arr",
+   "res": "r",
+   "group": "dot",
+   "type": "vu32",
+   "note": "rd tied to acc"
+  },
+  {
+   "name": "__apara_abs_vi4",
+   "asm": "$abs $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vi8",
+   "asm": "$abs $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vi16",
+   "asm": "$abs $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vi32",
+   "asm": "$abs $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vu4",
+   "asm": "$abs $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vu8",
+   "asm": "$abs $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vu16",
+   "asm": "$abs $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vu32",
+   "asm": "$abs $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vf4",
+   "asm": "$abs $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vf8",
+   "asm": "$abs $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vf16",
+   "asm": "$abs $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_vf32",
+   "asm": "$abs $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_u4",
+   "asm": "$abs $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "u4",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_u8",
+   "asm": "$abs $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_u16",
+   "asm": "$abs $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_u32",
+   "asm": "$abs $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_f4",
+   "asm": "$abs $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "f4",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_f8",
+   "asm": "$abs $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_f16",
+   "asm": "$abs $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_f32",
+   "asm": "$abs $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_abs_f64",
+   "asm": "$abs $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "abs",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_cast_i8_from_i8",
+   "asm": "$cast ($i8) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_i8",
+   "asm": "$cast ($i16) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_i8",
+   "asm": "$cast ($i32) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_i8",
+   "asm": "$cast ($i64) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_i8",
+   "asm": "$cast ($u8) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_i8",
+   "asm": "$cast ($u16) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_i8",
+   "asm": "$cast ($u32) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_i8",
+   "asm": "$cast ($u64) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_i8",
+   "asm": "$cast ($f4) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_i8",
+   "asm": "$cast ($f8) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_i8",
+   "asm": "$cast ($f16) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_i8",
+   "asm": "$cast ($f32) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_i8",
+   "asm": "$cast ($f64) $rd ($i8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i8->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_i16",
+   "asm": "$cast ($i8) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_i16",
+   "asm": "$cast ($i16) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_i16",
+   "asm": "$cast ($i32) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_i16",
+   "asm": "$cast ($i64) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_i16",
+   "asm": "$cast ($u8) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_i16",
+   "asm": "$cast ($u16) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_i16",
+   "asm": "$cast ($u32) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_i16",
+   "asm": "$cast ($u64) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_i16",
+   "asm": "$cast ($f4) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_i16",
+   "asm": "$cast ($f8) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_i16",
+   "asm": "$cast ($f16) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_i16",
+   "asm": "$cast ($f32) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_i16",
+   "asm": "$cast ($f64) $rd ($i16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i16->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_i32",
+   "asm": "$cast ($i8) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_i32",
+   "asm": "$cast ($i16) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_i32",
+   "asm": "$cast ($i32) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_i32",
+   "asm": "$cast ($i64) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_i32",
+   "asm": "$cast ($u8) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_i32",
+   "asm": "$cast ($u16) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_i32",
+   "asm": "$cast ($u32) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_i32",
+   "asm": "$cast ($u64) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_i32",
+   "asm": "$cast ($f4) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_i32",
+   "asm": "$cast ($f8) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_i32",
+   "asm": "$cast ($f16) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_i32",
+   "asm": "$cast ($f32) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_i32",
+   "asm": "$cast ($f64) $rd ($i32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i32->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_i64",
+   "asm": "$cast ($i8) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_i64",
+   "asm": "$cast ($i16) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_i64",
+   "asm": "$cast ($i32) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_i64",
+   "asm": "$cast ($i64) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_i64",
+   "asm": "$cast ($u8) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_i64",
+   "asm": "$cast ($u16) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_i64",
+   "asm": "$cast ($u32) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_i64",
+   "asm": "$cast ($u64) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_i64",
+   "asm": "$cast ($f4) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_i64",
+   "asm": "$cast ($f8) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_i64",
+   "asm": "$cast ($f16) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_i64",
+   "asm": "$cast ($f32) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_i64",
+   "asm": "$cast ($f64) $rd ($i64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i64->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_u8",
+   "asm": "$cast ($i8) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_u8",
+   "asm": "$cast ($i16) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_u8",
+   "asm": "$cast ($i32) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_u8",
+   "asm": "$cast ($i64) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_u8",
+   "asm": "$cast ($u8) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_u8",
+   "asm": "$cast ($u16) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_u8",
+   "asm": "$cast ($u32) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_u8",
+   "asm": "$cast ($u64) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_u8",
+   "asm": "$cast ($f4) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_u8",
+   "asm": "$cast ($f8) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_u8",
+   "asm": "$cast ($f16) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_u8",
+   "asm": "$cast ($f32) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_u8",
+   "asm": "$cast ($f64) $rd ($u8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u8->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_u16",
+   "asm": "$cast ($i8) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_u16",
+   "asm": "$cast ($i16) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_u16",
+   "asm": "$cast ($i32) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_u16",
+   "asm": "$cast ($i64) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_u16",
+   "asm": "$cast ($u8) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_u16",
+   "asm": "$cast ($u16) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_u16",
+   "asm": "$cast ($u32) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_u16",
+   "asm": "$cast ($u64) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_u16",
+   "asm": "$cast ($f4) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_u16",
+   "asm": "$cast ($f8) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_u16",
+   "asm": "$cast ($f16) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_u16",
+   "asm": "$cast ($f32) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_u16",
+   "asm": "$cast ($f64) $rd ($u16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u16->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_u32",
+   "asm": "$cast ($i8) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_u32",
+   "asm": "$cast ($i16) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_u32",
+   "asm": "$cast ($i32) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_u32",
+   "asm": "$cast ($i64) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_u32",
+   "asm": "$cast ($u8) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_u32",
+   "asm": "$cast ($u16) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_u32",
+   "asm": "$cast ($u32) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_u32",
+   "asm": "$cast ($u64) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_u32",
+   "asm": "$cast ($f4) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_u32",
+   "asm": "$cast ($f8) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_u32",
+   "asm": "$cast ($f16) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_u32",
+   "asm": "$cast ($f32) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_u32",
+   "asm": "$cast ($f64) $rd ($u32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u32->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_u64",
+   "asm": "$cast ($i8) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_u64",
+   "asm": "$cast ($i16) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_u64",
+   "asm": "$cast ($i32) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_u64",
+   "asm": "$cast ($i64) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_u64",
+   "asm": "$cast ($u8) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_u64",
+   "asm": "$cast ($u16) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_u64",
+   "asm": "$cast ($u32) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_u64",
+   "asm": "$cast ($u64) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_u64",
+   "asm": "$cast ($f4) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_u64",
+   "asm": "$cast ($f8) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_u64",
+   "asm": "$cast ($f16) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_u64",
+   "asm": "$cast ($f32) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_u64",
+   "asm": "$cast ($f64) $rd ($u64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u64->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_i4",
+   "asm": "$cast ($i8) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_i4",
+   "asm": "$cast ($i16) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_i4",
+   "asm": "$cast ($i32) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_i4",
+   "asm": "$cast ($i64) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_i4",
+   "asm": "$cast ($u8) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_i4",
+   "asm": "$cast ($u16) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_i4",
+   "asm": "$cast ($u32) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_i4",
+   "asm": "$cast ($u64) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_i4",
+   "asm": "$cast ($f4) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_i4",
+   "asm": "$cast ($f8) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_i4",
+   "asm": "$cast ($f16) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_i4",
+   "asm": "$cast ($f32) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_i4",
+   "asm": "$cast ($f64) $rd ($i4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "i4->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_u4",
+   "asm": "$cast ($i8) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_u4",
+   "asm": "$cast ($i16) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_u4",
+   "asm": "$cast ($i32) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_u4",
+   "asm": "$cast ($i64) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_u4",
+   "asm": "$cast ($u8) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_u4",
+   "asm": "$cast ($u16) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_u4",
+   "asm": "$cast ($u32) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_u4",
+   "asm": "$cast ($u64) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_u4",
+   "asm": "$cast ($f4) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_u4",
+   "asm": "$cast ($f8) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_u4",
+   "asm": "$cast ($f16) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_u4",
+   "asm": "$cast ($f32) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_u4",
+   "asm": "$cast ($f64) $rd ($u4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "u4->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_f4",
+   "asm": "$cast ($i8) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_f4",
+   "asm": "$cast ($i16) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_f4",
+   "asm": "$cast ($i32) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_f4",
+   "asm": "$cast ($i64) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_f4",
+   "asm": "$cast ($u8) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_f4",
+   "asm": "$cast ($u16) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_f4",
+   "asm": "$cast ($u32) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_f4",
+   "asm": "$cast ($u64) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_f4",
+   "asm": "$cast ($f4) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_f4",
+   "asm": "$cast ($f8) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_f4",
+   "asm": "$cast ($f16) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_f4",
+   "asm": "$cast ($f32) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_f4",
+   "asm": "$cast ($f64) $rd ($f4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f4->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_f8",
+   "asm": "$cast ($i8) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_f8",
+   "asm": "$cast ($i16) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_f8",
+   "asm": "$cast ($i32) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_f8",
+   "asm": "$cast ($i64) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_f8",
+   "asm": "$cast ($u8) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_f8",
+   "asm": "$cast ($u16) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_f8",
+   "asm": "$cast ($u32) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_f8",
+   "asm": "$cast ($u64) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_f8",
+   "asm": "$cast ($f4) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_f8",
+   "asm": "$cast ($f8) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_f8",
+   "asm": "$cast ($f16) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_f8",
+   "asm": "$cast ($f32) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_f8",
+   "asm": "$cast ($f64) $rd ($f8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f8->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_f16",
+   "asm": "$cast ($i8) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_f16",
+   "asm": "$cast ($i16) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_f16",
+   "asm": "$cast ($i32) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_f16",
+   "asm": "$cast ($i64) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_f16",
+   "asm": "$cast ($u8) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_f16",
+   "asm": "$cast ($u16) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_f16",
+   "asm": "$cast ($u32) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_f16",
+   "asm": "$cast ($u64) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_f16",
+   "asm": "$cast ($f4) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_f16",
+   "asm": "$cast ($f8) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_f16",
+   "asm": "$cast ($f16) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_f16",
+   "asm": "$cast ($f32) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_f16",
+   "asm": "$cast ($f64) $rd ($f16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f16->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_f32",
+   "asm": "$cast ($i8) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_f32",
+   "asm": "$cast ($i16) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_f32",
+   "asm": "$cast ($i32) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_f32",
+   "asm": "$cast ($i64) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_f32",
+   "asm": "$cast ($u8) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_f32",
+   "asm": "$cast ($u16) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_f32",
+   "asm": "$cast ($u32) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_f32",
+   "asm": "$cast ($u64) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_f32",
+   "asm": "$cast ($f4) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_f32",
+   "asm": "$cast ($f8) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_f32",
+   "asm": "$cast ($f16) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_f32",
+   "asm": "$cast ($f32) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_f32",
+   "asm": "$cast ($f64) $rd ($f32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f32->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i8_from_f64",
+   "asm": "$cast ($i8) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->i8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i16_from_f64",
+   "asm": "$cast ($i16) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->i16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i32_from_f64",
+   "asm": "$cast ($i32) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->i32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_i64_from_f64",
+   "asm": "$cast ($i64) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->i64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u8_from_f64",
+   "asm": "$cast ($u8) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->u8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u16_from_f64",
+   "asm": "$cast ($u16) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->u16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u32_from_f64",
+   "asm": "$cast ($u32) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->u32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_u64_from_f64",
+   "asm": "$cast ($u64) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->u64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f4_from_f64",
+   "asm": "$cast ($f4) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->f4",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f8_from_f64",
+   "asm": "$cast ($f8) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->f8",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f16_from_f64",
+   "asm": "$cast ($f16) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->f16",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f32_from_f64",
+   "asm": "$cast ($f32) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->f32",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_cast_f64_from_f64",
+   "asm": "$cast ($f64) $rd ($f64) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "cast",
+   "type": "f64->f64",
+   "note": "int->int: source extension only (destination width ignored, ISA 10.3)"
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vi4",
+   "asm": "$cast ($vi4) $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi4->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vi4",
+   "asm": "$cast ($vi8) $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi4->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vi4",
+   "asm": "$cast ($vu4) $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi4->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vi4",
+   "asm": "$cast ($vu8) $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi4->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf8_from_vi4",
+   "asm": "$cast ($vf8) $rd ($vi4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi4->vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vi8",
+   "asm": "$cast ($vi4) $rd ($vi8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi8->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vi8",
+   "asm": "$cast ($vi8) $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi8->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vi8",
+   "asm": "$cast ($vi16) $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi8->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vi8",
+   "asm": "$cast ($vu4) $rd ($vi8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi8->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vi8",
+   "asm": "$cast ($vu8) $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi8->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vi8",
+   "asm": "$cast ($vu16) $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi8->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vi8",
+   "asm": "$cast ($vf16) $rd ($vi8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi8->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vi16",
+   "asm": "$cast ($vi8) $rd ($vi16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi16->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vi16",
+   "asm": "$cast ($vi16) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi16->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vi16",
+   "asm": "$cast ($vi32) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi16->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vi16",
+   "asm": "$cast ($vu8) $rd ($vi16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi16->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vi16",
+   "asm": "$cast ($vu16) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi16->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vi16",
+   "asm": "$cast ($vu32) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi16->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vi16",
+   "asm": "$cast ($vf16) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi16->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vi16",
+   "asm": "$cast ($vf32) $rd ($vi16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vi16->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vi32",
+   "asm": "$cast ($vi16) $rd ($vi32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi32->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vi32",
+   "asm": "$cast ($vi32) $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi32->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vi32",
+   "asm": "$cast ($vu16) $rd ($vi32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi32->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vi32",
+   "asm": "$cast ($vu32) $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi32->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vi32",
+   "asm": "$cast ($vf32) $rd ($vi32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vi32->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vu4",
+   "asm": "$cast ($vi4) $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu4->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vu4",
+   "asm": "$cast ($vi8) $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu4->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vu4",
+   "asm": "$cast ($vu4) $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu4->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vu4",
+   "asm": "$cast ($vu8) $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu4->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf8_from_vu4",
+   "asm": "$cast ($vf8) $rd ($vu4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu4->vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vu8",
+   "asm": "$cast ($vi4) $rd ($vu8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu8->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vu8",
+   "asm": "$cast ($vi8) $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu8->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vu8",
+   "asm": "$cast ($vi16) $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu8->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vu8",
+   "asm": "$cast ($vu4) $rd ($vu8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu8->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vu8",
+   "asm": "$cast ($vu8) $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu8->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vu8",
+   "asm": "$cast ($vu16) $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu8->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vu8",
+   "asm": "$cast ($vf16) $rd ($vu8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu8->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vu16",
+   "asm": "$cast ($vi8) $rd ($vu16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu16->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vu16",
+   "asm": "$cast ($vi16) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu16->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vu16",
+   "asm": "$cast ($vi32) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu16->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vu16",
+   "asm": "$cast ($vu8) $rd ($vu16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu16->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vu16",
+   "asm": "$cast ($vu16) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu16->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vu16",
+   "asm": "$cast ($vu32) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu16->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vu16",
+   "asm": "$cast ($vf16) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu16->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vu16",
+   "asm": "$cast ($vf32) $rd ($vu16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vu16->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vu32",
+   "asm": "$cast ($vi16) $rd ($vu32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu32->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vu32",
+   "asm": "$cast ($vi32) $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu32->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vu32",
+   "asm": "$cast ($vu16) $rd ($vu32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu32->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vu32",
+   "asm": "$cast ($vu32) $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu32->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vu32",
+   "asm": "$cast ($vf32) $rd ($vu32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vu32->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vf4",
+   "asm": "$cast ($vi4) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf4->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vf4",
+   "asm": "$cast ($vi8) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf4->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vf4",
+   "asm": "$cast ($vu4) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf4->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vf4",
+   "asm": "$cast ($vu8) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf4->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf4_from_vf4",
+   "asm": "$cast ($vf4) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf4->vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf8_from_vf4",
+   "asm": "$cast ($vf8) $rd ($vf4) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf4->vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi4_from_vf8",
+   "asm": "$cast ($vi4) $rd ($vf8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vi4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vf8",
+   "asm": "$cast ($vi8) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vf8",
+   "asm": "$cast ($vi16) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf8->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu4_from_vf8",
+   "asm": "$cast ($vu4) $rd ($vf8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vu4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vf8",
+   "asm": "$cast ($vu8) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vf8",
+   "asm": "$cast ($vu16) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf8->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf4_from_vf8",
+   "asm": "$cast ($vf4) $rd ($vf8) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vf4",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf8_from_vf8",
+   "asm": "$cast ($vf8) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf8->vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vf8",
+   "asm": "$cast ($vf16) $rd ($vf8) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf8->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi8_from_vf16",
+   "asm": "$cast ($vi8) $rd ($vf16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vi8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vf16",
+   "asm": "$cast ($vi16) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vf16",
+   "asm": "$cast ($vi32) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf16->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu8_from_vf16",
+   "asm": "$cast ($vu8) $rd ($vf16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vu8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vf16",
+   "asm": "$cast ($vu16) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vf16",
+   "asm": "$cast ($vu32) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf16->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf8_from_vf16",
+   "asm": "$cast ($vf8) $rd ($vf16) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vf8",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vf16",
+   "asm": "$cast ($vf16) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf16->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vf16",
+   "asm": "$cast ($vf32) $rd ($vf16) $rs1",
+   "ops": "r",
+   "res": "p2",
+   "group": "vcast",
+   "type": "vf16->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi16_from_vf32",
+   "asm": "$cast ($vi16) $rd ($vf32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vi16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vi32_from_vf32",
+   "asm": "$cast ($vi32) $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vi32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu16_from_vf32",
+   "asm": "$cast ($vu16) $rd ($vf32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vu16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vu32_from_vf32",
+   "asm": "$cast ($vu32) $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vu32",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf16_from_vf32",
+   "asm": "$cast ($vf16) $rd ($vf32) $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vf16",
+   "note": ""
+  },
+  {
+   "name": "__apara_vcast_vf32_from_vf32",
+   "asm": "$cast ($vf32) $rd ($vf32) $rs1",
+   "ops": "r",
+   "res": "r",
+   "group": "vcast",
+   "type": "vf32->vf32",
+   "note": ""
+  },
+  {
+   "name": "__apara_ld_i8",
+   "asm": "$ld ($i8) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_i8",
+   "asm": "$st ($i8) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "i8",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_i8",
+   "asm": "$ld ($i8) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "i8",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_i16",
+   "asm": "$ld ($i16) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_i16",
+   "asm": "$st ($i16) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "i16",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_i16",
+   "asm": "$ld ($i16) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "i16",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_i32",
+   "asm": "$ld ($i32) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_i32",
+   "asm": "$st ($i32) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "i32",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_i32",
+   "asm": "$ld ($i32) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "i32",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_i64",
+   "asm": "$ld ($i64) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_i64",
+   "asm": "$st ($i64) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "i64",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_i64",
+   "asm": "$ld ($i64) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "i64",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_u8",
+   "asm": "$ld ($u8) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u8",
+   "asm": "$st ($u8) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "u8",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_u8",
+   "asm": "$ld ($u8) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "u8",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_u16",
+   "asm": "$ld ($u16) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u16",
+   "asm": "$st ($u16) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "u16",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_u16",
+   "asm": "$ld ($u16) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "u16",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_u32",
+   "asm": "$ld ($u32) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u32",
+   "asm": "$st ($u32) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "u32",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_u32",
+   "asm": "$ld ($u32) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "u32",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_u64",
+   "asm": "$ld ($u64) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u64",
+   "asm": "$st ($u64) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "u64",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_u64",
+   "asm": "$ld ($u64) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "u64",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_f8",
+   "asm": "$ld ($f8) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_f8",
+   "asm": "$st ($f8) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "f8",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_f8",
+   "asm": "$ld ($f8) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "f8",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_f16",
+   "asm": "$ld ($f16) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_f16",
+   "asm": "$st ($f16) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "f16",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_f16",
+   "asm": "$ld ($f16) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "f16",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_f32",
+   "asm": "$ld ($f32) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_f32",
+   "asm": "$st ($f32) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "f32",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_f32",
+   "asm": "$ld ($f32) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "f32",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_f64",
+   "asm": "$ld ($f64) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_f64",
+   "asm": "$st ($f64) [$rs1 + $imm] $rs2",
+   "ops": "mr",
+   "res": "-",
+   "group": "mem",
+   "type": "f64",
+   "note": ""
+  },
+  {
+   "name": "__apara_ldpi_f64",
+   "asm": "$ld ($f64) $rd [$rs1 + $rs2 ++$n]",
+   "ops": "mpi",
+   "res": "r",
+   "group": "mem-postinc",
+   "type": "f64",
+   "note": "n in [-16, 15]"
+  },
+  {
+   "name": "__apara_ld_u128",
+   "asm": "$ld ($u128) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "p2",
+   "group": "mem",
+   "type": "u128",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u128",
+   "asm": "$st ($u128) [$rs1 + $imm] $rs2",
+   "ops": "mp2",
+   "res": "-",
+   "group": "mem",
+   "type": "u128",
+   "note": ""
+  },
+  {
+   "name": "__apara_ld_u256",
+   "asm": "$ld ($u256) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "p4",
+   "group": "mem",
+   "type": "u256",
+   "note": ""
+  },
+  {
+   "name": "__apara_st_u256",
+   "asm": "$st ($u256) [$rs1 + $imm] $rs2",
+   "ops": "mp4",
+   "res": "-",
+   "group": "mem",
+   "type": "u256",
+   "note": ""
+  },
+  {
+   "name": "__apara_ld_be64",
+   "asm": "$ld ($u64) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u64",
+   "note": "big-endian 64-bit word from a byte array (aligned): the legal form of the pointer-cast word load"
+  },
+  {
+   "name": "__apara_ld_be32",
+   "asm": "$ld ($u32) $rd [$rs1 + $imm]",
+   "ops": "m",
+   "res": "r",
+   "group": "mem",
+   "type": "u32",
+   "note": "big-endian 32-bit word from bytes"
+  },
+  {
+   "name": "__apara_set",
+   "asm": "$set $rd $idx $imm",
+   "ops": "ii",
+   "res": "r",
+   "group": "bits",
+   "type": "-",
+   "note": "one 16-bit field"
+  },
+  {
+   "name": "__apara_slice",
+   "asm": "$slice $rd $hi $lo $rs1",
+   "ops": "rii",
+   "res": "r",
+   "group": "bits",
+   "type": "-",
+   "note": ""
+  },
+  {
+   "name": "__apara_pack_64_32",
+   "asm": "$pack 64 $rd 32 $rs1",
+   "ops": "p2",
+   "res": "r",
+   "group": "bits",
+   "type": "-",
+   "note": "2 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_pack_64_16",
+   "asm": "$pack 64 $rd 16 $rs1",
+   "ops": "p4",
+   "res": "r",
+   "group": "bits",
+   "type": "-",
+   "note": "4 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_pack_64_8",
+   "asm": "$pack 64 $rd 8 $rs1",
+   "ops": "p8",
+   "res": "r",
+   "group": "bits",
+   "type": "-",
+   "note": "8 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_pack_128_64",
+   "asm": "$pack 128 $rd 64 $rs1",
+   "ops": "p2",
+   "res": "p2",
+   "group": "bits",
+   "type": "-",
+   "note": "2 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_pack_256_64",
+   "asm": "$pack 256 $rd 64 $rs1",
+   "ops": "p4",
+   "res": "p4",
+   "group": "bits",
+   "type": "-",
+   "note": "4 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_pack_128_32",
+   "asm": "$pack 128 $rd 32 $rs1",
+   "ops": "p4",
+   "res": "p2",
+   "group": "bits",
+   "type": "-",
+   "note": "4 source registers, first = most significant"
+  },
+  {
+   "name": "__apara_cmov_eq_i8",
+   "asm": "$cmov ? ($i8) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_i16",
+   "asm": "$cmov ? ($i16) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_i32",
+   "asm": "$cmov ? ($i32) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_i64",
+   "asm": "$cmov ? ($i64) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_u8",
+   "asm": "$cmov ? ($u8) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_u16",
+   "asm": "$cmov ? ($u16) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_u32",
+   "asm": "$cmov ? ($u32) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_i4",
+   "asm": "$cmov ? ($i4) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_u4",
+   "asm": "$cmov ? ($u4) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_f4",
+   "asm": "$cmov ? ($f4) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_f8",
+   "asm": "$cmov ? ($f8) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_f16",
+   "asm": "$cmov ? ($f16) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_f32",
+   "asm": "$cmov ? ($f32) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_eq_f64",
+   "asm": "$cmov ? ($f64) $rt == $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_i8",
+   "asm": "$cmov ? ($i8) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_i16",
+   "asm": "$cmov ? ($i16) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_i32",
+   "asm": "$cmov ? ($i32) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_i64",
+   "asm": "$cmov ? ($i64) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_u8",
+   "asm": "$cmov ? ($u8) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_u16",
+   "asm": "$cmov ? ($u16) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_u32",
+   "asm": "$cmov ? ($u32) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_i4",
+   "asm": "$cmov ? ($i4) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_u4",
+   "asm": "$cmov ? ($u4) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_f4",
+   "asm": "$cmov ? ($f4) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_f8",
+   "asm": "$cmov ? ($f8) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_f16",
+   "asm": "$cmov ? ($f16) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_f32",
+   "asm": "$cmov ? ($f32) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_gt_f64",
+   "asm": "$cmov ? ($f64) $rt > $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_i8",
+   "asm": "$cmov ? ($i8) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_i16",
+   "asm": "$cmov ? ($i16) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_i32",
+   "asm": "$cmov ? ($i32) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_i64",
+   "asm": "$cmov ? ($i64) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_u8",
+   "asm": "$cmov ? ($u8) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_u16",
+   "asm": "$cmov ? ($u16) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_u32",
+   "asm": "$cmov ? ($u32) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_i4",
+   "asm": "$cmov ? ($i4) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_u4",
+   "asm": "$cmov ? ($u4) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_f4",
+   "asm": "$cmov ? ($f4) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_f8",
+   "asm": "$cmov ? ($f8) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_f16",
+   "asm": "$cmov ? ($f16) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_f32",
+   "asm": "$cmov ? ($f32) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_lt_f64",
+   "asm": "$cmov ? ($f64) $rt < $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_i8",
+   "asm": "$cmov ? ($i8) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_i16",
+   "asm": "$cmov ? ($i16) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_i32",
+   "asm": "$cmov ? ($i32) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_i64",
+   "asm": "$cmov ? ($i64) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_u8",
+   "asm": "$cmov ? ($u8) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_u16",
+   "asm": "$cmov ? ($u16) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_u32",
+   "asm": "$cmov ? ($u32) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_i4",
+   "asm": "$cmov ? ($i4) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_u4",
+   "asm": "$cmov ? ($u4) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_f4",
+   "asm": "$cmov ? ($f4) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_f8",
+   "asm": "$cmov ? ($f8) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_f16",
+   "asm": "$cmov ? ($f16) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_f32",
+   "asm": "$cmov ? ($f32) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ge_f64",
+   "asm": "$cmov ? ($f64) $rt >= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_i8",
+   "asm": "$cmov ? ($i8) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_i16",
+   "asm": "$cmov ? ($i16) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_i32",
+   "asm": "$cmov ? ($i32) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_i64",
+   "asm": "$cmov ? ($i64) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_u8",
+   "asm": "$cmov ? ($u8) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_u16",
+   "asm": "$cmov ? ($u16) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_u32",
+   "asm": "$cmov ? ($u32) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_i4",
+   "asm": "$cmov ? ($i4) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_u4",
+   "asm": "$cmov ? ($u4) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_f4",
+   "asm": "$cmov ? ($f4) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_f8",
+   "asm": "$cmov ? ($f8) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_f16",
+   "asm": "$cmov ? ($f16) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_f32",
+   "asm": "$cmov ? ($f32) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_le_f64",
+   "asm": "$cmov ? ($f64) $rt <= $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_i8",
+   "asm": "$cmov ? ($i8) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_i16",
+   "asm": "$cmov ? ($i16) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_i32",
+   "asm": "$cmov ? ($i32) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_i64",
+   "asm": "$cmov ? ($i64) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_u8",
+   "asm": "$cmov ? ($u8) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_u16",
+   "asm": "$cmov ? ($u16) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_u32",
+   "asm": "$cmov ? ($u32) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_i4",
+   "asm": "$cmov ? ($i4) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "i4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_u4",
+   "asm": "$cmov ? ($u4) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "u4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_f4",
+   "asm": "$cmov ? ($f4) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f4",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_f8",
+   "asm": "$cmov ? ($f8) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f8",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_f16",
+   "asm": "$cmov ? ($f16) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f16",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_f32",
+   "asm": "$cmov ? ($f32) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f32",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  },
+  {
+   "name": "__apara_cmov_ne_f64",
+   "asm": "$cmov ? ($f64) $rt != $rd $rs1",
+   "ops": "trf",
+   "res": "r",
+   "group": "cmov",
+   "type": "f64",
+   "note": "rd = (rt cond 0) ? rs1 : old rd"
+  }
+ ],
+ "excluded": [
+  {
+   "what": "/ on f4 f8 f16",
+   "why": "simulator crashes (X)"
+  },
+  {
+   "what": "bitwise / shifts on floats",
+   "why": "X"
+  },
+  {
+   "what": "scalar $max / $min",
+   "why": "not executable (X), use compare + $cmov"
+  },
+  {
+   "what": "$v on vi4 / vu4",
+   "why": "wrong values (W)"
+  },
+  {
+   "what": "$vreduce & | ^ ~^",
+   "why": "refused by the assembler"
+  },
+  {
+   "what": "$dot $accumulate on vf*",
+   "why": "accumulator ignored (W): add separately"
+  },
+  {
+   "what": "$abs on i4..i64, u64",
+   "why": "wrong values (W): per-lane split of a scalar"
+  },
+  {
+   "what": "$cmov on u64 tests, vector / u128 / u256 tests",
+   "why": "W / ~"
+  },
+  {
+   "what": "control: ? $goto, $call, $return, $halt, $null",
+   "why": "not data operations: C control flow stays C (if / for / calls)"
+  }
+ ]
+}

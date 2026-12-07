@@ -1,0 +1,39 @@
+#include <apara_c.h>
+static const unsigned long long cA[40]={0x0ULL, 0xffffffffffffffffULL, 0x8000000000000000ULL, 0x7fffffffffffffffULL, 0x102030405060708ULL, 0x8080808080808080ULL, 0x7f7f7f7f7f7f7f7fULL, 0xff00ff00ff00ffULL, 0xf0f0f0f0f0f0f0f0ULL, 0x8000800080008000ULL, 0x7fff7fff7fff7fffULL, 0x8000000080000000ULL, 0x7fffffff7fffffffULL, 0xffffffff00000001ULL, 0x8888888888888888ULL, 0x7777777777777777ULL, 0x1ULL, 0xba824d79846cb045ULL, 0x6a33c2115af82c34ULL, 0xa40537544c973ad8ULL, 0xc5fa369e8a35a0c0ULL, 0xe898a70370f33527ULL, 0x68ba2c81385f7714ULL, 0x40646c220aedf656ULL, 0xc3232360355b3a34ULL, 0x3e8a175fea2cc9eeULL, 0x162d759febd4e6c9ULL, 0x2a69a0c3ad869206ULL, 0xa7f1a60145d7b685ULL, 0x9685a3bd8ca39a6aULL, 0xaa843096ce6b3c04ULL, 0xeca2b1f5cb5ddeaaULL, 0xc0d350eb0cd61f92ULL, 0x3a2593bdfd4becaaULL, 0xd9c39862cfebe360ULL, 0x92e3a2999be59486ULL, 0xb29d4b06dc3441f7ULL, 0xc0b6e56b0eed8d9bULL, 0xe6b75480258b73f1ULL, 0xc94e69fdabb4e563ULL};
+static const unsigned long long cB[40]={0xcbd1f0f857cc7e8bULL, 0xa9f5c0e1a170ec2dULL, 0xeb9f68c3b29fddb7ULL, 0x5e0c60d4e0770bdfULL, 0xa92330e327c59d8ULL, 0xf4c3d49f6e07754cULL, 0x7cf2b379f37b8fedULL, 0xfc991bd5741f1d1fULL, 0xa186dfa603a4a9eaULL, 0xc4ed4cb2137cb8a0ULL, 0xc6824fa0810153b9ULL, 0xbcb2d4ac3678ea50ULL, 0xa24bad446869a909ULL, 0x5bade4f735c691dULL, 0xd4afd5c506524f4aULL, 0x96cebfbd1e9d3fcdULL, 0xef661983f4a279efULL, 0xe4b0e07ea0c5ea8fULL, 0xaaf8c1e499e0af8eULL, 0x51c7caaf6e3c4ed2ULL, 0x331a6c6cdbbf5af4ULL, 0xb1fe2f40950128fbULL, 0x46cf0918e243adb9ULL, 0x27b011f60e7231faULL, 0xc545810e6093fac2ULL, 0xcfbe0aa4facb57b3ULL, 0x90e0ea0a70a66de3ULL, 0x9c95252e5a0f1caULL, 0xfeffad1b76393e68ULL, 0xe999ee99e21f9e99ULL, 0xfc768d0bafa11c26ULL, 0x92cb9038314e15adULL, 0xb2985d9d0dbe2bdfULL, 0xa17bbec723aad95bULL, 0xc329738e5bc3c056ULL, 0x835ca59be45f539cULL, 0x99ba020a8e29b992ULL, 0xcc38275d90ee4d7fULL, 0x5b339b21d3062a66ULL, 0xa0f6c833001747ccULL};
+ap_word A[40],B[40];
+ap_word R_i8_u32[40];
+ap_word R_i16_u32[40];
+ap_word R_i32_u32[40];
+ap_word R_i64_u32[40];
+ap_word R_u8_u32[40];
+ap_word R_u16_u32[40];
+ap_word R_u32_u32[40];
+ap_word R_u64_u32[40];
+ap_word R_i8_u64[40];
+ap_word R_i16_u64[40];
+ap_word R_i32_u64[40];
+ap_word R_i64_u64[40];
+ap_word R_u8_u64[40];
+ap_word R_u16_u64[40];
+ap_word R_u32_u64[40];
+ap_word R_u64_u64[40];
+int main(void){
+ for(int i=0;i<40;i++){A[i]=(ap_word)cA[i];B[i]=(ap_word)cB[i];}
+ for(int i=0;i<40;i++){R_i8_u32[i]=ap_cast_i8_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_i16_u32[i]=ap_cast_i16_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_i32_u32[i]=ap_cast_i32_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_i64_u32[i]=ap_cast_i64_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_u8_u32[i]=ap_cast_u8_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_u16_u32[i]=ap_cast_u16_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_u32_u32[i]=ap_cast_u32_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_u64_u32[i]=ap_cast_u64_from_u32(A[i]);}
+ for(int i=0;i<40;i++){R_i8_u64[i]=ap_cast_i8_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_i16_u64[i]=ap_cast_i16_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_i32_u64[i]=ap_cast_i32_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_i64_u64[i]=ap_cast_i64_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_u8_u64[i]=ap_cast_u8_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_u16_u64[i]=ap_cast_u16_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_u32_u64[i]=ap_cast_u32_from_u64(A[i]);}
+ for(int i=0;i<40;i++){R_u64_u64[i]=ap_cast_u64_from_u64(A[i]);}
+ return 0;}

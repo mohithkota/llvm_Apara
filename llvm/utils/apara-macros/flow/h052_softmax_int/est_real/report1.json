@@ -1,0 +1,79 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/h052_softmax_int/est_real/src/h052_softmax_int.c",
+ "kernel": [
+  12,
+  30
+ ],
+ "kticks": 6525,
+ "loops": [
+  {
+   "line": 23,
+   "end": 28,
+   "ticks": 3500,
+   "share": 0.5363984674329502,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int j = 0; j < N; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 18,
+   "end": 22,
+   "ticks": 2250,
+   "share": 0.3448275862068966,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int j = 0; j < N; j++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 15,
+   "end": 16,
+   "ticks": 675,
+   "share": 0.10344827586206896,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1"
+   ],
+   "code": "for (int j = 1; j < N; j++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 13,
+   "end": 29,
+   "ticks": 100,
+   "share": 0.01532567049808429,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int r = 0; r < ROWS; r++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

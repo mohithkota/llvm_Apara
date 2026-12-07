@@ -1,0 +1,78 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/testset/matmul16/m1_u16_plain/src/m1_u16_plain.c",
+ "kernel": [
+  6,
+  23
+ ],
+ "kticks": 843,
+ "loops": [
+  {
+   "line": 14,
+   "end": 18,
+   "ticks": 512,
+   "share": 0.6073546856465006,
+   "dot": 0,
+   "wordld": 171,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (k = 0; k < 16; k++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 16,
+   "end": 17,
+   "ticks": 272,
+   "share": 0.32265717674970346,
+   "dot": 0,
+   "wordld": 85,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (j = 0; j < 16; j++)",
+   "hot": true,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 8,
+   "end": 12,
+   "ticks": 40,
+   "share": 0.04744958481613286,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": true,
+   "remarks": [
+    "the cost-model indicates that interleaving is not beneficial",
+    "vectorized loop (vectorization width: 4, interleaved count: 1)",
+    "loop not vectorized: vectorization and interleaving are explicitly disabled, or the loop has already been vectorized"
+   ],
+   "code": "for (i = 0; i < 256; i++) {",
+   "hot": false,
+   "failed": false,
+   "selected": false
+  },
+  {
+   "line": 13,
+   "end": 18,
+   "ticks": 16,
+   "share": 0.018979833926453145,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (i = 0; i < 16; i++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

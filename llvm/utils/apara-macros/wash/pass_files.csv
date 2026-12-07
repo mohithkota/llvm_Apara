@@ -1,0 +1,188 @@
+stage,pass,class,files
+middle,adce,ADCEPass,lib/Transforms/Scalar/ADCE.cpp
+middle,aggressive-instcombine,AggressiveInstCombinePass,lib/Transforms/AggressiveInstCombine/AggressiveInstCombine.cpp
+middle,alignment-from-assumptions,AlignmentFromAssumptionsPass,lib/Transforms/Scalar/AlignmentFromAssumptions.cpp
+middle,always-inline,AlwaysInlinerPass,lib/Transforms/IPO/AlwaysInliner.cpp
+middle,annotation2metadata,Annotation2MetadataPass,lib/Transforms/IPO/Annotation2Metadata.cpp
+middle,APARAAlignGlobalsPass,,lib/Target/APARA/APARAAlignGlobals.cpp;lib/Target/APARA/APARATargetMachine.cpp
+middle,APARABranchIC1Pass,,lib/Target/APARA/APARAAccumPlan.cpp;lib/Target/APARA/APARATargetMachine.cpp
+middle,APARADecidePass,,lib/Target/APARA/APARADecide.cpp;lib/Target/APARA/APARATargetMachine.cpp
+middle,APARAVaStartPass,,lib/Target/APARA/APARATargetMachine.cpp;lib/Target/APARA/APARAVaStart.cpp
+middle,bdce,BDCEPass,lib/Transforms/Scalar/BDCE.cpp
+middle,called-value-propagation,CalledValuePropagationPass,lib/Transforms/IPO/CalledValuePropagation.cpp
+middle,cgscc,,?
+middle,constmerge,ConstantMergePass,lib/Transforms/IPO/ConstantMerge.cpp
+middle,constraint-elimination,ConstraintEliminationPass,lib/Transforms/Scalar/ConstraintElimination.cpp
+middle,coro-cleanup,CoroCleanupPass,lib/Transforms/Coroutines/CoroCleanup.cpp
+middle,coro-early,CoroEarlyPass,lib/Transforms/Coroutines/CoroEarly.cpp
+middle,coro-elide,CoroElidePass,lib/Transforms/Coroutines/CoroElide.cpp
+middle,coro-split,CoroSplitPass,lib/Transforms/Coroutines/CoroSplit.cpp
+middle,correlated-propagation,CorrelatedValuePropagationPass,lib/Transforms/Scalar/CorrelatedValuePropagation.cpp
+middle,deadargelim,DeadArgumentEliminationPass,lib/Transforms/IPO/DeadArgumentElimination.cpp
+middle,declare-to-assign,llvm,lib/Transforms/IPO/WholeProgramDevirt.cpp
+middle,div-rem-pairs,DivRemPairsPass,lib/Transforms/Scalar/DivRemPairs.cpp
+middle,dse,DSEPass,lib/Transforms/Scalar/DeadStoreElimination.cpp
+middle,early-cse,EarlyCSEPass,lib/Transforms/Scalar/EarlyCSE.cpp
+middle,elim-avail-extern,EliminateAvailableExternallyPass,lib/Transforms/IPO/ElimAvailExtern.cpp
+middle,forceattrs,ForceFunctionAttrsPass,lib/Transforms/IPO/ForceFunctionAttrs.cpp
+middle,function,,?
+middle,function-attrs,PostOrderFunctionAttrsPass,lib/Transforms/IPO/FunctionAttrs.cpp
+middle,globaldce,GlobalDCEPass,lib/Transforms/IPO/GlobalDCE.cpp
+middle,globalopt,GlobalOptPass,lib/Transforms/IPO/GlobalOpt.cpp
+middle,gvn,GVNPass,lib/Transforms/Scalar/GVN.cpp
+middle,indvars,IndVarSimplifyPass,lib/Transforms/Scalar/IndVarSimplify.cpp
+middle,infer-alignment,InferAlignmentPass,lib/Transforms/Scalar/InferAlignment.cpp
+middle,inferattrs,InferFunctionAttrsPass,lib/Transforms/IPO/InferFunctionAttrs.cpp
+middle,inject-tli-mappings,InjectTLIMappings,lib/Transforms/Utils/InjectTLIMappings.cpp
+middle,instcombine,InstCombinePass,lib/Transforms/InstCombine/InstructionCombining.cpp
+middle,instsimplify,InstSimplifyPass,lib/Transforms/Scalar/InstSimplifyPass.cpp
+middle,ipsccp,IPSCCPPass,lib/Transforms/IPO/SCCP.cpp
+middle,jump-threading,JumpThreadingPass,lib/Transforms/Scalar/JumpThreading.cpp
+middle,libcalls-shrinkwrap,LibCallsShrinkWrapPass,lib/Transforms/Utils/LibCallsShrinkWrap.cpp
+middle,licm,LICMPass,lib/Transforms/Scalar/LICM.cpp
+middle,loop,,?
+middle,loop-deletion,LoopDeletionPass,lib/Transforms/Scalar/LoopDeletion.cpp
+middle,loop-distribute,LoopDistributePass,lib/Transforms/Scalar/LoopDistribute.cpp
+middle,loop-load-elim,LoopLoadEliminationPass,lib/Transforms/Scalar/LoopLoadElimination.cpp
+middle,loop-mssa,,?
+middle,loop-rotate,LoopRotatePass,lib/Transforms/Scalar/LoopRotation.cpp
+middle,loop-simplifycfg,LoopSimplifyCFGPass,lib/Transforms/Scalar/LoopSimplifyCFG.cpp
+middle,loop-sink,LoopSinkPass,lib/Transforms/Scalar/LoopSink.cpp
+middle,loop-unroll,LoopUnrollPass,lib/Transforms/Scalar/LoopUnrollPass.cpp
+middle,loop-unroll-full,LoopFullUnrollPass,lib/Transforms/Scalar/LoopUnrollPass.cpp
+middle,loop-vectorize,LoopVectorizePass,lib/Transforms/Vectorize/LoopVectorize.cpp
+middle,lower-constant-intrinsics,LowerConstantIntrinsicsPass,lib/Transforms/Scalar/LowerConstantIntrinsics.cpp
+middle,memcpyopt,MemCpyOptPass,lib/Transforms/Scalar/MemCpyOptimizer.cpp
+middle,mldst-motion,MergedLoadStoreMotionPass,lib/Transforms/Scalar/MergedLoadStoreMotion.cpp
+middle,move-auto-init,MoveAutoInitPass,lib/Transforms/Utils/MoveAutoInit.cpp
+middle,openmp-opt,OpenMPOptPass,lib/Transforms/IPO/OpenMPOpt.cpp
+middle,openmp-opt-cgscc,OpenMPOptCGSCCPass,lib/Transforms/IPO/OpenMPOpt.cpp
+middle,print,PrintModulePass,?
+middle,reassociate,ReassociatePass,lib/Transforms/Scalar/Reassociate.cpp
+middle,recompute-globalsaa,RecomputeGlobalsAAPass,lib/Analysis/GlobalsModRef.cpp
+middle,rel-lookup-table-converter,RelLookupTableConverterPass,lib/Transforms/Utils/RelLookupTableConverter.cpp
+middle,require,,?
+middle,rpo-function-attrs,ReversePostOrderFunctionAttrsPass,lib/Transforms/IPO/FunctionAttrs.cpp
+middle,sccp,SCCPPass,lib/Transforms/Scalar/SCCP.cpp
+middle,simple-loop-unswitch,SimpleLoopUnswitchPass,lib/Transforms/Scalar/SimpleLoopUnswitch.cpp
+middle,simplifycfg,SimplifyCFGPass,lib/Transforms/Scalar/SimplifyCFGPass.cpp
+middle,slp-vectorizer,SLPVectorizerPass,lib/Transforms/Vectorize/SLPVectorizer.cpp
+middle,speculative-execution,SpeculativeExecutionPass,lib/Transforms/Scalar/SpeculativeExecution.cpp
+middle,sroa,SROAPass,lib/Transforms/Scalar/SROA.cpp
+middle,tailcallelim,TailCallElimPass,lib/Transforms/Scalar/TailRecursionElimination.cpp
+middle,transform-warning,WarnMissedTransformationsPass,lib/Transforms/Scalar/WarnMissedTransforms.cpp
+middle,vector-combine,VectorCombinePass,lib/Transforms/Vectorize/VectorCombine.cpp
+middle,verify,VerifierAnalysis,?
+backend,Analyze Machine Code For Garbage Collection,,lib/CodeGen/GCRootLowering.cpp
+backend,APARA $u256 load/store merge,,lib/Target/APARA/APARALoadStoreMerge.cpp
+backend,APARA count-down loop counters,,lib/Target/APARA/APARACountdownLoops.cpp
+backend,APARA DAG->DAG Pattern Instruction Selection,,lib/Target/APARA/APARAISelDAGToDAG.cpp
+backend,APARA decrementing branch (? r != --1),,lib/Target/APARA/APARADecBranch.cpp
+backend,APARA loop cost model (analysis),,lib/Target/APARA/APARALoopCost.cpp
+backend,APARA .mcode printer,,lib/Target/APARA/APARAAsmPrinter.cpp
+backend,APARA non-negative compares,,lib/Target/APARA/APARANonNegCmp.cpp
+backend,Assignment Tracking Analysis,,lib/CodeGen/AssignmentTrackingAnalysis.cpp
+backend,Basic Alias Analysis (stateless AA impl),,lib/Analysis/BasicAliasAnalysis.cpp
+backend,Block Frequency Analysis,,lib/Analysis/BlockFrequencyInfo.cpp
+backend,Branch Probability Analysis,,lib/Analysis/BranchProbabilityInfo.cpp
+backend,Branch Probability Basic Block Placement,,lib/CodeGen/MachineBlockPlacement.cpp
+backend,Bundle Machine CFG Edges,,lib/CodeGen/EdgeBundles.cpp
+backend,Canonicalize Freeze Instructions in Loops,,lib/Transforms/Utils/CanonicalizeFreezeInLoops.cpp
+backend,Canonicalize natural loops,,lib/Transforms/Utils/LoopSimplify.cpp
+backend,CodeGen Prepare,,lib/CodeGen/CodeGenPrepare.cpp
+backend,Constant Hoisting,,lib/Transforms/Scalar/ConstantHoisting.cpp
+backend,Contiguously Lay Out Funclets,,lib/CodeGen/FuncletLayout.cpp
+backend,Control Flow Optimizer,,lib/CodeGen/BranchFolding.cpp
+backend,Debug Variable Analysis,,lib/CodeGen/LiveDebugVariables.cpp
+backend,Detect Dead Lanes,,lib/CodeGen/DetectDeadLanes.cpp
+backend,Dominator Tree Construction,,?
+backend,Early If-Conversion,,lib/CodeGen/EarlyIfConversion.cpp
+backend,Early Machine Loop Invariant Code Motion,,lib/CodeGen/MachineLICM.cpp
+backend,Early Tail Duplication,,lib/CodeGen/TailDuplication.cpp
+backend,Eliminate PHI nodes for register allocation,,lib/CodeGen/PHIElimination.cpp
+backend,Expand large div/rem,,lib/CodeGen/ExpandLargeDivRem.cpp
+backend,Expand large fp convert,,lib/CodeGen/ExpandLargeFpConvert.cpp
+backend,Expand memcmp() to load/stores,,lib/CodeGen/ExpandMemCmp.cpp
+backend,Expand reduction intrinsics,,lib/CodeGen/ExpandReductions.cpp
+backend,Expand vector predication intrinsics,,lib/CodeGen/ExpandVectorPredication.cpp
+backend,Finalize ISel and expand pseudo-instructions,,lib/CodeGen/FinalizeISel.cpp
+backend,Fixup Statepoint Caller Saved,,lib/CodeGen/FixupStatepointCallerSaved.cpp
+backend,Free MachineFunction,,lib/CodeGen/MachineModuleInfo.cpp
+backend,Function Alias Analysis Results,,lib/Analysis/AliasAnalysis.cpp
+backend,FunctionPass Manager,,?
+backend,Greedy Register Allocator,,lib/CodeGen/RegAllocGreedy.cpp;lib/CodeGen/RegAllocGreedy.h
+backend,Hardware Loop Insertion,,lib/CodeGen/HardwareLoops.cpp
+backend,Implement the 'patchable-function' attribute,,lib/CodeGen/PatchableFunction.cpp
+backend,Induction Variable Users,,lib/Analysis/IVUsers.cpp
+backend,Insert fentry calls,,lib/CodeGen/FEntryInserter.cpp
+backend,Insert stack protectors,,lib/CodeGen/StackProtector.cpp
+backend,Insert XRay ops,,lib/CodeGen/XRayInstrumentation.cpp
+backend,Lazy Block Frequency Analysis,,lib/Analysis/LazyBlockFrequencyInfo.cpp
+backend,Lazy Branch Probability Analysis,,lib/Analysis/LazyBranchProbabilityInfo.cpp
+backend,Lazy Machine Block Frequency Analysis,,lib/CodeGen/LazyMachineBlockFrequencyInfo.cpp
+backend,Live DEBUG_VALUE analysis,,lib/CodeGen/LiveDebugValues/LiveDebugValues.cpp
+backend,Live Interval Analysis,,lib/CodeGen/LiveIntervals.cpp
+backend,Live Register Matrix,,lib/CodeGen/LiveRegMatrix.cpp
+backend,Live Stack Slot Analysis,,lib/CodeGen/LiveStacks.cpp
+backend,Live Variable Analysis,,lib/CodeGen/LiveVariables.cpp
+backend,Local Stack Slot Allocation,,lib/CodeGen/LocalStackSlotAllocation.cpp
+backend,Loop Pass Manager,,include/llvm/Analysis/LoopPass.h
+backend,Loop Strength Reduction,,lib/Transforms/Scalar/LoopStrengthReduce.cpp
+backend,Lower constant intrinsics,,lib/Transforms/Scalar/LowerConstantIntrinsics.cpp
+backend,Lower Garbage Collection Instructions,,lib/CodeGen/GCRootLowering.cpp
+backend,"Lower invoke and unwind, for unwindless code generators",,lib/Transforms/Utils/LowerInvoke.cpp
+backend,Machine Block Frequency Analysis,,lib/CodeGen/MachineBlockFrequencyInfo.cpp
+backend,Machine code sinking,,lib/CodeGen/MachineSink.cpp
+backend,Machine Common Subexpression Elimination,,lib/CodeGen/MachineCSE.cpp
+backend,Machine Copy Propagation Pass,,lib/CodeGen/MachineCopyPropagation.cpp
+backend,Machine Cycle Info Analysis,,lib/CodeGen/MachineCycleAnalysis.cpp
+backend,MachineDominator Tree Construction,,lib/CodeGen/MachineDominators.cpp
+backend,Machine InstCombiner,,lib/CodeGen/MachineCombiner.cpp
+backend,Machine Instruction Scheduler,,lib/CodeGen/MachineScheduler.cpp
+backend,Machine Late Instructions Cleanup Pass,,lib/CodeGen/MachineLateInstrsCleanup.cpp
+backend,Machine Loop Invariant Code Motion,,lib/CodeGen/MachineLICM.cpp
+backend,Machine Natural Loop Construction,,lib/CodeGen/MachineLoopInfo.cpp
+backend,Machine Optimization Remark Emitter,,lib/CodeGen/MachineOptimizationRemarkEmitter.cpp
+backend,MachinePostDominator Tree Construction,,lib/CodeGen/MachinePostDominators.cpp
+backend,Machine Sanitizer Binary Metadata,,lib/CodeGen/SanitizerBinaryMetadata.cpp
+backend,Machine Trace Metrics,,lib/CodeGen/MachineTraceMetrics.cpp
+backend,Merge contiguous icmps into a memcmp,,lib/Transforms/Scalar/MergeICmps.cpp
+backend,Merge disjoint stack slots,,lib/CodeGen/StackColoring.cpp
+backend,ModulePass Manager,,?
+backend,Module Verifier,,?
+backend,Natural Loop Information,,lib/Analysis/LoopInfo.cpp
+backend,Optimization Remark Emitter,,lib/Analysis/OptimizationRemarkEmitter.cpp
+backend,Optimize machine instruction PHIs,,lib/CodeGen/OptimizePHIs.cpp
+backend,Partially inline calls to library functions,,lib/Transforms/Scalar/PartiallyInlineLibCalls.cpp
+backend,Peephole Optimizations,,lib/CodeGen/PeepholeOptimizer.cpp
+backend,Post-Dominator Tree Construction,,lib/Analysis/PostDominators.cpp
+backend,PostRA Machine Sink,,lib/CodeGen/MachineSink.cpp
+backend,Post-RA pseudo instruction expansion pass,,lib/CodeGen/ExpandPostRAPseudos.cpp
+backend,Post RA top-down list latency scheduler,,lib/CodeGen/PostRASchedulerList.cpp
+backend,Pre-ISel Intrinsic Lowering,,lib/CodeGen/PreISelIntrinsicLowering.cpp
+backend,Prepare callbr,,lib/CodeGen/CallBrPrepare.cpp
+backend,Process Implicit Definitions,,lib/CodeGen/ProcessImplicitDefs.cpp
+backend,Prologue/Epilogue Insertion & Frame Finalization,,lib/CodeGen/PrologEpilogInserter.cpp
+backend,Register Allocation Pass Scoring,,lib/CodeGen/MLRegAllocEvictAdvisor.cpp
+backend,Register Coalescer,,lib/CodeGen/RegisterCoalescer.cpp
+backend,Remove dead machine instructions,,lib/CodeGen/DeadMachineInstructionElim.cpp
+backend,Remove Redundant DEBUG_VALUE analysis,,lib/CodeGen/RemoveRedundantDebugValues.cpp
+backend,Remove unreachable blocks from the CFG,,lib/CodeGen/UnreachableBlockElim.cpp
+backend,Remove unreachable machine basic blocks,,lib/CodeGen/UnreachableBlockElim.cpp
+backend,Rename Disconnected Subregister Components,,lib/CodeGen/RenameIndependentSubregs.cpp
+backend,Replace intrinsics with calls to vector library,,lib/CodeGen/ReplaceWithVeclib.cpp
+backend,Safe Stack instrumentation pass,,lib/CodeGen/SafeStack.cpp
+backend,Scalar Evolution Analysis,,lib/Analysis/ScalarEvolution.cpp
+backend,Scalarize Masked Memory Intrinsics,,lib/Transforms/Scalar/ScalarizeMaskedMemIntrin.cpp
+backend,Shadow Stack GC Lowering,,lib/CodeGen/ShadowStackGCLowering.cpp
+backend,Shrink Wrapping analysis,,lib/CodeGen/ShrinkWrap.cpp
+backend,Slot index numbering,,lib/CodeGen/SlotIndexes.cpp
+backend,Spill Code Placement Analysis,,lib/CodeGen/SpillPlacement.cpp
+backend,Stack Frame Layout Analysis,,lib/CodeGen/StackFrameLayoutAnalysisPass.cpp
+backend,StackMap Liveness Analysis,,lib/CodeGen/StackMapLivenessAnalysis.cpp
+backend,Stack Slot Coloring,,lib/CodeGen/StackSlotColoring.cpp
+backend,Tail Duplication,,lib/CodeGen/TailDuplication.cpp
+backend,TLS Variable Hoist,,lib/Transforms/Scalar/TLSVariableHoist.cpp
+backend,Two-Address instruction pass,,lib/CodeGen/TwoAddressInstructionPass.cpp
+backend,Virtual Register Map,,lib/CodeGen/VirtRegMap.cpp
+backend,Virtual Register Rewriter,,lib/CodeGen/VirtRegMap.cpp

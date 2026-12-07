@@ -1,0 +1,184 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/flow/verify_profiler/new/m045_quant_per_channel/with_prof/src/m045_quant_per_channel.c",
+ "kernel": [
+  1,
+  90
+ ],
+ "kticks": 9942,
+ "loops": [
+  {
+   "line": 28,
+   "end": 36,
+   "ticks": 2411,
+   "share": 0.24247301012539388,
+   "dot": 0,
+   "wordld": 8,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is beneficial but is explicitly disabled or interleave count is set to 1",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (int n = 0; n < N; n++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 82,
+   "end": 85,
+   "ticks": 2400,
+   "share": 0.24140012070006034,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized: could not determine number of loop iterations",
+    "loop not vectorized"
+   ],
+   "code": "for (int n = 0; n < N; n++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 55,
+   "end": 64,
+   "ticks": 2326,
+   "share": 0.23397930217483617,
+   "dot": 0,
+   "wordld": 1140,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is beneficial but is explicitly disabled or interleave count is set to 1",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (n = N - 1; n >= 0; n--) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 73,
+   "end": 74,
+   "ticks": 960,
+   "share": 0.09656004828002414,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is not beneficial and is explicitly disabled or interleave count is set to 1",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "for (int n = 0; n < N; n++)",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 21,
+   "end": 24,
+   "ticks": 952,
+   "share": 0.09575538121102393,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is beneficial but is explicitly disabled or interleave count is set to 1",
+    "interleaved loop (interleaved count: 8)"
+   ],
+   "code": "for (int n = 0; n < N; n++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  },
+  {
+   "line": 46,
+   "end": 50,
+   "ticks": 522,
+   "share": 0.05250452625226312,
+   "dot": 0,
+   "wordld": 6,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "the cost-model indicates that vectorization is not beneficial",
+    "the cost-model indicates that interleaving is beneficial but is explicitly disabled or interleave count is set to 1",
+    "interleaved loop (interleaved count: 4)"
+   ],
+   "code": "while (n < N) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 43,
+   "end": 66,
+   "ticks": 160,
+   "share": 0.016070989516976227,
+   "dot": 0,
+   "wordld": 30,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = C - 1; c >= 0; c--) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 19,
+   "end": 38,
+   "ticks": 117,
+   "share": 0.011801783678669615,
+   "dot": 0,
+   "wordld": 56,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < C; c++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 79,
+   "end": 86,
+   "ticks": 64,
+   "share": 0.0064373365520016095,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < C; c++) {",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  },
+  {
+   "line": 72,
+   "end": 74,
+   "ticks": 24,
+   "share": 0.0024140012070006035,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [],
+   "code": "for (int c = 0; c < C; c++)",
+   "hot": false,
+   "failed": true,
+   "selected": false
+  }
+ ]
+}

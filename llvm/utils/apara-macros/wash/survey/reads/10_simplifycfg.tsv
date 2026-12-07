@@ -1,0 +1,25 @@
+llvm/lib/Transforms/Scalar/SimplifyCFGPass.cpp	56,60,65,69,73,77	F	SimplifyCFG option switches (keep loops, switch->icmp, switch->lookup table, forward switch cond, hoist / sink common insts): which CFG rewrites are on; pipelines set them per position
+llvm/lib/Transforms/Scalar/SimplifyCFGPass.cpp	90	S	needs >= 2 blocks to merge returns
+llvm/lib/Transforms/Scalar/SimplifyCFGPass.cpp	240	C	convergence assert
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	105	F	phi-node-folding-threshold 2: speculate at most 2 x TCC_Basic per PHI when folding a branch into select (if-conversion budget, x86)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	110	F	two-entry-phi-node-folding-threshold 4: max cost speculated when turning an if-diamond into selects
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	116,126	F	hoist / sink common instructions on
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	121	C	hoist-common-skip-limit 20 (scan cap)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	130,134,140	F	hoist / merge conditional stores (on, on, aggressive off)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	145	F	speculate one expensive instruction (on)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	150	C	max-speculation-depth 10 (recursion cap of dominated-by check)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	156	F	max-small-block-size 10: block small enough to thread through (FoldCondBranchOnValueKnownInPredecessor)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	163	F	branch-fold-threshold 2: bonus instructions allowed when folding a branch into its predecessor (FoldBranchToCommonDest)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	169	F	branch-fold-common-dest vector multiplier 2
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	175	N	merge compatible invokes (exceptions)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	179	F	max-switch-cases-per-result 16 (switch -> select)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	319,1078,1089,1443,1444,1543,1584,1587,2233,2452,2551,2565,2569,2728,3260,3455,3993,4008,4100,4108,4241,4574,4859,5745,6034,6096,6228,6673,6900,6903,7223,7582	S	structural counts (2 successors / 2 incoming values / bit widths / flags)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	685	F	switch-from-icmp-chain: constant range span > 8 values -> do not build the comparison set
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	779	C	switch with >= 128 predecessor edges skipped (compile time)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	2805	C	isSafeToSpeculateStore looks back 9 instructions
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	2889	F	speculation budget = 2 x PHINodeFoldingThreshold x TCC_Basic
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	3496,4426	F	fold two-entry PHI / cond-branch-to-cond-branch only with <= 2 PHIs
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	5550,5551	S	branch weights halving to fit 32 bits
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	6400,6402,6405	F	switch density >= 40 % for lookup tables / range reduction
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	6583,6659,6763	F	switch -> lookup table: >= 3 / >= 4 cases, table padded to >= 8 (APARA: shouldBuildLookupTables=false -> inert unless that changes)
+llvm/lib/Transforms/Utils/SimplifyCFG.cpp	6869,6969	F	ReduceSwitchRange / switch of powers of two: >= 4 cases

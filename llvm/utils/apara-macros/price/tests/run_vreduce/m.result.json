@@ -1,0 +1,9 @@
+{
+ "objects": 10,
+ "leaves": 336,
+ "words": 164,
+ "return_value": 0,
+ "reference_model": "LP64 (native gcc)",
+ "skipped": [],
+ "status_rule": "apara-cc reports PASS_WITH_SKIPS (not PASS) when `skipped` is not empty (H24)"
+}

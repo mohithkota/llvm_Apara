@@ -1,0 +1,32 @@
+{
+ "src": "/home/mohithkota/llvm_src/llvm-project-18.1.3.src/llvm/utils/apara-macros/planner/blind1/mvload_dev/m047_sat_int16/src/m047_sat_int16.c",
+ "kernel": [
+  63,
+  79
+ ],
+ "kernel_mode": "work helpers only: narrow",
+ "kernel_warnings": [
+  "main lines between the markers left out (setup / check loops)"
+ ],
+ "kticks": 12611,
+ "loops": [
+  {
+   "line": 20,
+   "end": 30,
+   "ticks": 12607,
+   "share": 0.9996828165886924,
+   "dot": 0,
+   "wordld": 0,
+   "pack": 0,
+   "vectorized": false,
+   "remarks": [
+    "loop not vectorized: value that could not be identified as reduction is used outside the loop",
+    "loop not vectorized"
+   ],
+   "code": "for (int i = 0; i < N; i++) {",
+   "hot": true,
+   "failed": true,
+   "selected": true
+  }
+ ]
+}

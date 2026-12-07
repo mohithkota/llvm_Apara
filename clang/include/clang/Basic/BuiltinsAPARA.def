@@ -1,0 +1,92 @@
+//===--- BuiltinsAPARA.def - APARA-C builtins: one per instruction x type ------*- C++ -*-===//
+// APARA-C macro layer (branch apara-c-macros-20261205): __builtin_apara_<op>_<type> for EVERY (instruction, data type)
+// pair the APARA hardware executes correctly. Each maps to int_apara_<op>_<type> (llvm/IR/IntrinsicsAPARA.td,
+// ClangBuiltin) and is selected to exactly that instruction. Types: LLi = 64-bit register value, V2LLi / V4LLi =
+// register pair / quad, I = integer constant expression (immediate field).
+//===--------------------------------------------------------------------------------------===//
+#if defined(BUILTIN) && !defined(TARGET_BUILTIN)
+#   define TARGET_BUILTIN(ID, TYPE, ATTRS, FEATURE) BUILTIN(ID, TYPE, ATTRS)
+#endif
+
+#define AP_INT(M, op) M(op, i8) M(op, i16) M(op, i32) M(op, i64) M(op, u8) M(op, u16) M(op, u32) M(op, u64) M(op, i4) M(op, u4)
+#define AP_FLT(M, op) M(op, f4) M(op, f8) M(op, f16) M(op, f32) M(op, f64)
+#define AP_VEC(M, op) M(op, vi4) M(op, vi8) M(op, vi16) M(op, vi32) M(op, vu4) M(op, vu8) M(op, vu16) M(op, vu32) \
+                      M(op, vf4) M(op, vf8) M(op, vf16) M(op, vf32)
+#define AP_VEC3(M, op) M(op, vi8) M(op, vi16) M(op, vi32) M(op, vu8) M(op, vu16) M(op, vu32) \
+                       M(op, vf4) M(op, vf8) M(op, vf16) M(op, vf32)
+#define AP_IVEC(M, op) M(op, vi4) M(op, vi8) M(op, vi16) M(op, vi32) M(op, vu4) M(op, vu8) M(op, vu16) M(op, vu32)
+#define AP_R1(op, t) BUILTIN(__builtin_apara_##op##_##t, "LLiLLi", "nc")
+#define AP_R2(op, t) BUILTIN(__builtin_apara_##op##_##t, "LLiLLiLLi", "nc")
+#define AP_R3(op, t) BUILTIN(__builtin_apara_##op##_##t, "LLiLLiLLiLLi", "nc")
+
+// ---- scalar ALU
+AP_INT(AP_R2, add) AP_INT(AP_R2, sub) AP_INT(AP_R2, mul) AP_INT(AP_R2, div) AP_INT(AP_R2, or) AP_INT(AP_R2, and)
+AP_INT(AP_R2, xor) AP_INT(AP_R2, nor) AP_INT(AP_R2, nand) AP_INT(AP_R2, xnor) AP_INT(AP_R2, shl) AP_INT(AP_R2, shr)
+AP_FLT(AP_R2, add) AP_FLT(AP_R2, sub) AP_FLT(AP_R2, mul)
+AP_R2(div, f32) AP_R2(div, f64) AP_R1(fsqrt, f32) AP_R1(fsqrt, f64)
+#define AP_ADDI(op, t) BUILTIN(__builtin_apara_##op##_##t, "LLiLLiILLi", "nc")
+AP_INT(AP_ADDI, addi)
+// ---- $v + - * [$replicate]
+AP_VEC3(AP_R2, vadd) AP_VEC3(AP_R2, vsub) AP_VEC3(AP_R2, vmul)
+AP_VEC3(AP_R2, vadd_rep) AP_VEC3(AP_R2, vsub_rep) AP_VEC3(AP_R2, vmul_rep)
+// ---- $vreduce
+AP_VEC(AP_R1, vreduce_add) AP_VEC(AP_R1, vreduce_max) AP_VEC(AP_R1, vreduce_min)
+AP_R1(vreduce_mul, vi32) AP_R1(vreduce_mul, vu32) AP_R1(vreduce_mul, vf32)
+// ---- $dot [$accumulate]
+AP_VEC(AP_R2, dot) AP_IVEC(AP_R3, dot_acc)
+// ---- $abs
+AP_VEC(AP_R1, abs) AP_R1(abs, u4) AP_R1(abs, u8) AP_R1(abs, u16) AP_R1(abs, u32) AP_FLT(AP_R1, abs)
+// ---- scalar $cast <dest> from <src>
+#define AP_CD(s, d) BUILTIN(__builtin_apara_cast_##d##_from_##s, "LLiLLi", "nc")
+#define AP_CS(s) AP_CD(s, i8) AP_CD(s, i16) AP_CD(s, i32) AP_CD(s, i64) AP_CD(s, u8) AP_CD(s, u16) AP_CD(s, u32) \
+                 AP_CD(s, u64) AP_CD(s, f4) AP_CD(s, f8) AP_CD(s, f16) AP_CD(s, f32) AP_CD(s, f64)
+AP_CS(i8) AP_CS(i16) AP_CS(i32) AP_CS(i64) AP_CS(u8) AP_CS(u16) AP_CS(u32) AP_CS(u64) AP_CS(i4) AP_CS(u4)
+AP_CS(f4) AP_CS(f8) AP_CS(f16) AP_CS(f32) AP_CS(f64)
+// ---- vector $cast: same width, widening (-> pair), narrowing (pair -> 1)
+#define AP_VS(fd, fs, w) BUILTIN(__builtin_apara_vcast_##fd##w##_from_##fs##w, "LLiLLi", "nc")
+#define AP_VW(fd, fs, a, b) BUILTIN(__builtin_apara_vcast_##fd##b##_from_##fs##a, "V2LLiLLi", "nc") \
+                            BUILTIN(__builtin_apara_vcast_##fd##a##_from_##fs##b, "LLiLLiLLi", "nc")
+#define AP_VC(fd, fs) AP_VS(fd, fs, 4) AP_VS(fd, fs, 8) AP_VS(fd, fs, 16) AP_VS(fd, fs, 32) \
+                      AP_VW(fd, fs, 4, 8) AP_VW(fd, fs, 8, 16) AP_VW(fd, fs, 16, 32)
+AP_VC(vi, vi) AP_VC(vi, vu) AP_VC(vi, vf) AP_VC(vu, vi) AP_VC(vu, vu) AP_VC(vu, vf) AP_VC(vf, vi) AP_VC(vf, vu) AP_VC(vf, vf)
+// ---- memory
+#define AP_MEM(t) BUILTIN(__builtin_apara_ld_##t, "LLivC*", "n") BUILTIN(__builtin_apara_st_##t, "vv*LLi", "n") \
+                  BUILTIN(__builtin_apara_ldpi_##t, "LLivC*LLi*ILLi", "n")
+AP_MEM(i8) AP_MEM(i16) AP_MEM(i32) AP_MEM(i64) AP_MEM(u8) AP_MEM(u16) AP_MEM(u32) AP_MEM(u64)
+AP_MEM(f8) AP_MEM(f16) AP_MEM(f32) AP_MEM(f64)
+BUILTIN(__builtin_apara_ld_u128, "V2LLivC*", "n")
+BUILTIN(__builtin_apara_st_u128, "vv*V2LLi", "n")
+BUILTIN(__builtin_apara_ld_u256, "V4LLivC*", "n")
+BUILTIN(__builtin_apara_st_u256, "vv*V4LLi", "n")
+// ---- untyped
+BUILTIN(__builtin_apara_set, "LLiILLiILLi", "nc")
+BUILTIN(__builtin_apara_slice, "LLiLLiILLiILLi", "nc")
+BUILTIN(__builtin_apara_pack_64_32, "LLiLLiLLi", "nc")
+BUILTIN(__builtin_apara_pack_64_16, "LLiV4LLi", "nc")
+BUILTIN(__builtin_apara_pack_128_32, "V2LLiV4LLi", "nc")
+// ---- $cmov (test, x, old)
+#define AP_CMT(op, t) AP_R3(op, t)
+#define AP_CMOV(c) AP_CMT(cmov_##c, i8) AP_CMT(cmov_##c, i16) AP_CMT(cmov_##c, i32) AP_CMT(cmov_##c, i64) \
+  AP_CMT(cmov_##c, u8) AP_CMT(cmov_##c, u16) AP_CMT(cmov_##c, u32) AP_CMT(cmov_##c, i4) AP_CMT(cmov_##c, u4) \
+  AP_CMT(cmov_##c, f4) AP_CMT(cmov_##c, f8) AP_CMT(cmov_##c, f16) AP_CMT(cmov_##c, f32) AP_CMT(cmov_##c, f64)
+AP_CMOV(eq) AP_CMOV(gt) AP_CMOV(lt) AP_CMOV(ge) AP_CMOV(le) AP_CMOV(ne)
+
+#undef AP_INT
+#undef AP_FLT
+#undef AP_VEC
+#undef AP_VEC3
+#undef AP_IVEC
+#undef AP_R1
+#undef AP_R2
+#undef AP_R3
+#undef AP_ADDI
+#undef AP_CD
+#undef AP_CS
+#undef AP_VS
+#undef AP_VW
+#undef AP_VC
+#undef AP_MEM
+#undef AP_CMT
+#undef AP_CMOV
+#undef BUILTIN
+#undef TARGET_BUILTIN

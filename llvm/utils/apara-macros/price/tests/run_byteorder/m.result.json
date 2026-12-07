@@ -1,0 +1,12 @@
+{
+ "objects": 9,
+ "leaves": 24,
+ "words": 9,
+ "return_value": 0,
+ "reference_model": "LP64 (native gcc) big-endian (s390x-linux-gnu, qemu-user)",
+ "skipped": [
+  "ap__E: not in the compiler layout",
+  "ap__M: not in the compiler layout"
+ ],
+ "status_rule": "apara-cc reports PASS_WITH_SKIPS (not PASS) when `skipped` is not empty (H24)"
+}

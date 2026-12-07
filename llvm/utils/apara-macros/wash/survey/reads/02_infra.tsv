@@ -1,0 +1,3 @@
+^llvm/(lib|include/llvm)/(ADT|Support)/.*(DenseMap|SmallPtrSet|SparseSet|SparseMultiSet|Allocator|FoldingSet|StringMap|SmallVector|BitVector|Hashing|DenseMapInfo|xxhash|SHA|MD5|BLAKE3|PointerIntPair|GenericDomTree)	all	C	container growth / hashing / allocator: compiler speed & memory only
+^llvm/(lib|include/llvm)/TargetParser/(Triple|Host|SubtargetFeature)	all	S	triple parsing (APARA triple lives here too)
+^llvm/include/llvm/IR/Intrinsics(AArch64|AMDGPU|ARM|BPF|DirectX|Hexagon|LoongArch|Mips|NVVM|PowerPC|RISCV|SPIRV|SystemZ|VE|WebAssembly|X86|XCore)	all	X	other-CPU intrinsic definitions

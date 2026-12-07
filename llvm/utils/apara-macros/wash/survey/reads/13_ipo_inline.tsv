@@ -1,0 +1,33 @@
+^llvm/(lib|include/llvm)/Transforms/IPO/(SampleProfile|MemProf|PartialInlining|HotColdSplitting|IROutliner|WholeProgramDevirt|LowerTypeTests|OpenMPOpt|FunctionImport|ThinLTO|SampleContextTracker|PseudoProbe|EmbedBitcode|BlockExtractor|ExtractGV|LoopExtractor|SyntheticCount|ModuleInliner|CrossDSOCFI|ExpandVariadics|ElimAvailExtern)	all	N	PGO / LTO / OpenMP / outlining / CFI passes: not in the APARA O2 pipeline (or no-op on APARA single-module programs)
+^llvm/(lib|include/llvm)/Transforms/IPO/(Attributor|AttributorAttributes)	all	N	Attributor: not in the default O2 pipeline
+^llvm/lib/Analysis/(InlineSizeEstimatorAnalysis|MLInlineAdvisor|InlineSizeEstimator|ReleaseModeModelRunner|DevelopmentModeInlineAdvisor|TFLiteUtils|TrainingLogger|ModelUnderTrainingRunner|NoInferenceModelRunner|InteractiveModelRunner)	all	X	ML inliner model features / pretrained-model plumbing (not built with a model: TFLITE / AOT off) -- the only "pretrained" code in tree
+llvm/include/llvm/Analysis/InlineCost.h	38	F	-Os inline threshold 50
+llvm/include/llvm/Analysis/InlineCost.h	41	F	-Oz inline threshold 5
+llvm/include/llvm/Analysis/InlineCost.h	44	F	-O3 inline threshold 250
+llvm/include/llvm/Analysis/InlineCost.h	48	F	indirect-call bonus threshold 100
+llvm/include/llvm/Analysis/InlineCost.h	49	F	loop penalty 25 (a call inside a loop of the callee)
+llvm/include/llvm/Analysis/InlineCost.h	50	F	last call to a static function bonus 15000
+llvm/include/llvm/Analysis/InlineCost.h	51	F	coldcc penalty 2000
+llvm/include/llvm/Analysis/InlineCost.h	54	C	recursive-caller alloca budget 1024 bytes (stack growth guard)
+llvm/include/llvm/Analysis/InlineCost.h	57	C	dynamic alloca inline limit 64 KiB
+llvm/include/llvm/Transforms/IPO/ArgumentPromotion.h	27	F	argument promotion: at most 2 elements per pointer argument (by-value split)
+llvm/lib/Analysis/CallGraphSCCPass.cpp	48	C	devirtualisation iterations 4
+llvm/lib/Analysis/CallGraphSCCPass.cpp	406	S	refresh cadence
+llvm/lib/Analysis/InlineAdvisor.cpp	43,49,61	F	inline deferral off; remarks (S)
+llvm/lib/Analysis/InlineCost.cpp	66,71,168,173	S	inline compatibility / debug switches
+llvm/lib/Analysis/InlineCost.cpp	88	F	cost-benefit (PGO) inline analysis off
+llvm/lib/Analysis/FunctionPropertiesAnalysis.cpp	all	S	feature counters for the ML inliner / remarks (no decision in the default inliner)
+llvm/lib/Analysis/GlobalsModRef.cpp	55	S	unsafe alias results off (correctness)
+llvm/lib/Analysis/GlobalsModRef.cpp	650,761	C	escape-analysis depth 4
+llvm/lib/Transforms/IPO/FunctionAttrs.cpp	92	S	nonnull argument propagation (correct inference)
+llvm/lib/Transforms/IPO/FunctionSpecialization.cpp	33,38,43,50,55,60,65,69,74,79,84,92,895,898,901	F	function specialisation (IPSCCP): max 3 clones, min function size 300, max size growth 3x, min savings 20 % size / 40 % latency, inlining bonus 300 % -- clone-a-function-per-constant-argument heuristics
+llvm/lib/Transforms/IPO/GlobalDCE.cpp	34	S	virtual function elimination (C++)
+llvm/lib/Transforms/IPO/GlobalOpt.cpp	97	F	coldcc for cold functions: off
+llvm/lib/Transforms/IPO/GlobalOpt.cpp	100,1726	F	cold call site = < 2 % relative frequency
+llvm/lib/Transforms/IPO/GlobalOpt.cpp	123,1379	C	scan limits 20 / 100
+llvm/lib/Transforms/IPO/GlobalOpt.cpp	526	F	SRA of a global only into <= 16 parts
+llvm/lib/Transforms/IPO/GlobalOpt.cpp	1084	F	heap-to-global: allocation < 2048 bytes only
+llvm/lib/Transforms/IPO/Inliner.cpp	74	F	intra-SCC cost multiplier 2 (recursive inlining damping)
+llvm/lib/Transforms/IPO/Inliner.cpp	88,93	S	printing
+llvm/lib/Transforms/IPO/MergeFunctions.cpp	162,168	S	debug switches
+llvm/lib/Transforms/IPO/SCCP.cpp	47	C	function-specialisation iterations 10

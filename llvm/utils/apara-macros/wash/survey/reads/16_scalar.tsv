@@ -1,0 +1,37 @@
+^llvm/lib/Transforms/Scalar/(CallSiteSplitting|DFAJumpThreading|Float2Int|GVNHoist|GVNSink|NewGVN|LowerMatrixIntrinsics|PlaceSafepoints|RewriteStatepointsForGC|LoopRerollPass|InferAddressSpaces|GuardWidening|LowerGuardIntrinsic|LowerWidenableCondition|MakeGuardsExplicit|NaryReassociate|StraightLineStrengthReduce|SeparateConstOffsetFromGEP|StructurizeCFG|Scalarizer|FlattenCFG|LowerAtomicPass|WarnMissedTransforms|AnnotationRemarks|LoopAccessAnalysisPrinter|TLSVariableHoist)	all	N	not in the APARA pipeline (O3-only / GPU / GC / guards / matrix / NewGVN ...)
+llvm/include/llvm/Transforms/Scalar/Reassociate.h	82	C	global reassociation limit 10
+llvm/lib/Transforms/Scalar/ADCE.cpp	66	F	ADCE removes control flow (on)
+llvm/lib/Transforms/Scalar/ADCE.cpp	70	F	ADCE removes loops (off)
+llvm/lib/Transforms/Scalar/ConstantHoisting.cpp	81	F	constant hoisting uses block frequency (on)
+llvm/lib/Transforms/Scalar/ConstantHoisting.cpp	87	F	hoist GEP constant expressions (off)
+llvm/lib/Transforms/Scalar/ConstantHoisting.cpp	427	S	32-bit offset representable
+llvm/lib/Transforms/Scalar/ConstantHoisting.cpp	579	C	range search window 100
+llvm/lib/Transforms/Scalar/ConstraintElimination.cpp	56	C	max rows 500
+llvm/lib/Transforms/Scalar/CorrelatedValuePropagation.cpp	51	F	canonicalise signed compares to unsigned when operands are non-negative (on) -- APARA: has signed / unsigned compares at equal cost?
+llvm/lib/Transforms/Scalar/DeadStoreElimination.cpp	111,116	F	partial overwrite tracking / shortening stores (on)
+llvm/lib/Transforms/Scalar/DeadStoreElimination.cpp	120,124,129,135,146,153	C	MemorySSA scan 150, walk 90, partial stores 5, defs per block 5000, other-block step cost 5, path checks 50
+llvm/lib/Transforms/Scalar/DeadStoreElimination.cpp	164	C	optimise MemorySSA (on)
+llvm/lib/Transforms/Scalar/GVN.cpp	107	F	GVN partial redundancy elimination on
+llvm/lib/Transforms/Scalar/GVN.cpp	113	A	APARA switch gvn-pre-skip-iv-step (APARA change in generic code)
+llvm/lib/Transforms/Scalar/GVN.cpp	115,117	F	load PRE on, load PRE inside loops on
+llvm/lib/Transforms/Scalar/GVN.cpp	120	F	split backedge for load PRE off
+llvm/lib/Transforms/Scalar/GVN.cpp	121	S	memory dependence on
+llvm/lib/Transforms/Scalar/GVN.cpp	124,129,135,140	C	max deps 100, block speculations 600, visited insts 100, insts per block 100
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	91	F	jump-threading-threshold 6 (instructions duplicated per threaded block)
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	98	F	implication search threshold 3
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	102	F	max 76 PHIs in a block to duplicate
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	108	F	thread across loop headers off
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	223	S	profile weight halves
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	308	F	threshold 3 when optimizing for size
+llvm/lib/Transforms/Scalar/JumpThreading.cpp	459,463,503	F	duplication cost bonuses: indirectbr 6 / switch 8, call costs +3
+llvm/lib/Transforms/Scalar/LowerExpectIntrinsic.cpp	49	F	__builtin_expect likely weight 2000 : 1
+llvm/lib/Transforms/Scalar/MergeICmps.cpp	111,114,124	F	memset profitability for merged stores: >= 4 stores or >= 16 bytes (MemCpyOpt) -- see file
+llvm/lib/Transforms/Scalar/MemCpyOptimizer.cpp	111,114,124	F	turn adjacent stores into memset: >= 4 stores or >= 16 bytes, never for 2
+llvm/lib/Transforms/Scalar/MergedLoadStoreMotion.cpp	103	C	compile-time control 250
+llvm/lib/Transforms/Scalar/Reassociate.cpp	78	F	reassociate geps / use-cse-local ordering switch on
+llvm/lib/Transforms/Scalar/SpeculativeExecution.cpp	82	F	speculative execution: hoist blocks costing <= 7
+llvm/lib/Transforms/Scalar/SpeculativeExecution.cpp	92	F	... with <= 5 instructions not hoisted
+llvm/lib/Transforms/Scalar/SpeculativeExecution.cpp	98	X	only-if-divergent-target (GPU)
+llvm/lib/Transforms/Scalar/SROA.cpp	4989	C	bit-vector size cap 1024
+llvm/lib/Transforms/Scalar/Reassociate.cpp	1830,1854	F	build a power tree only when the factor power sum >= 4
+llvm/lib/Transforms/Scalar/Reassociate.cpp	1947	F	multiply factorisation only with >= 4 operands
